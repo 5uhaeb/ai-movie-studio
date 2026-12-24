@@ -17,6 +17,10 @@ All eight share a consistent style: clean linework, flat cel shading, plain back
 
 Rudrani's blue matters most: cobalt blue is Adrian's power color, and hers is gold.
 
+## Director decision
+
+Fix the images; the approved designs stay as they are. The director runs the corrections for Jake, Adrian, Ji-ho, Rudrani, Marcus and Jioraa, then sends the results for a second review. KRON and K'darr still need an explicit approval.
+
 ## Correction prompts
 
 Use each with its image as the input, if the service supports image editing.
