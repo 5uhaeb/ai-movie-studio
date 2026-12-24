@@ -17,3 +17,14 @@ projects/*/exports/**
 *.safetensors
 *.ckpt
 *.pt
+
+# KRON ep01: generated media stays local; only folder placeholders are tracked
+projects/kron-last-light-ep01/raw_clips/*
+projects/kron-last-light-ep01/audio/*
+projects/kron-last-light-ep01/bible/*.png
+projects/kron-last-light-ep01/bible/*.jpg
+projects/kron-last-light-ep01/bible/*.jpeg
+projects/kron-last-light-ep01/bible/*.webp
+!projects/kron-last-light-ep01/raw_clips/.gitkeep
+!projects/kron-last-light-ep01/audio/.gitkeep
+!projects/kron-last-light-ep01/exports/.gitkeep

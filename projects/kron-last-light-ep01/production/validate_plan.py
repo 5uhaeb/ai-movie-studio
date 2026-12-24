@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""Check the KRON ep01 plan. shotlist.json is the source; movie.json is derived.
+
+python projects/kron-last-light-ep01/production/validate_plan.py          check only
+python projects/kron-last-light-ep01/production/validate_plan.py --sync   rebuild movie.json, then check
+"""
+import json
+from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+TOP = {'title', 'episode', 'width', 'height', 'fps', 'narrative_duration_sec', 'opening_title_duration_sec',
+       'end_credits_duration_sec', 'transition_overlap_total_sec', 'estimated_final_duration_sec',
+       'approval_status', 'shots'}
+SHOT = {'shot_id', 'duration_sec', 'shot_type', 'camera_movement', 'subject_action', 'lighting',
+        'voiceover_text', 'video_prompt', 'characters', 'location', 'elemental_color', 'action_beats',
+        'sound_design_notes', 'continuity_checks', 'reference_requirements', 'expected_clip_path'}
+LOCK = {'KRON': 'KRON', "K'darr": 'KDARR', 'Jioraa': 'JIORAA', "K'rolak": 'KROLAK', 'Vaelen': 'VAELEN',
+        'Rygor': 'RYGOR', 'Jake Moreno': 'JAKE', 'Adrian Vale': 'ADRIAN', 'Han Ji-ho': 'JIHO',
+        'Rudrani Varma': 'RUDRANI', 'Marcus Cole': 'MARCUS', 'Child apparition': 'CHILD'}
+# Per shot: environment locks, exact cast, words that prove the required beat is present.
+PLAN = [
+    (['ENV_FLAGSHIP'], ['Vaelen', 'Rygor', "K'rolak"], ['filing']),
+    (['ENV_SANCTUM'], ['Jioraa'], ['tear freezes']),
+    (['ENV_RIDGE'], ['KRON', "K'darr"], ['wrenches the scepter away']),
+    (['ENV_RIDGE'], ['KRON', "K'darr", 'Child apparition'], ['opens the fist', 'crying child']),
+    (['ENV_RIDGE'], ['KRON', "K'darr", 'Child apparition'], ['milky white', 'from behind']),
+    (['ENV_RIDGE'], ['KRON'], ['Five separate lights', 'Earth']),
+    (['ENV_NYC'], ['Jake Moreno'], ['pour into the hilt']),
+    (['ENV_VALE'], ['Adrian Vale'], ['column of rain', 'trident']),
+    (['ENV_SEOUL', 'DIMMING'], ['Han Ji-ho'], ['twin-pronged blade spins', 'wind']),
+    (['ENV_HYDERABAD', 'DIMMING'], ['Rudrani Varma'], ['two hammers', 'crack splits']),
+    (['ENV_LONDON'], ['Marcus Cole', 'KRON'], ['broom crumbles to ash', 'javelin', 'vision of KRON']),
+    (['ENV_ORBIT'], [], ['widens', 'tear', 'Earth']),
+]
+COLORS = {7: 'crimson red', 8: 'cobalt blue', 9: 'emerald green', 10: 'radiant gold', 11: 'pure white'}
+
+
+def derive(plan, old=None):
+    assets = {s['id']: s.get('asset') for s in (old or {}).get('shots', [])}
+    return {**{k: plan[k] for k in ('title', 'style', 'width', 'height', 'fps')},
+            'shots': [{'id': s['shot_id'], 'duration': s['duration_sec'], 'description': s['subject_action'],
+                       'prompt': s['video_prompt'], 'asset': assets.get(s['shot_id'])} for s in plan['shots']]}
+
+
+def check(plan, movie, locks):
+    errors = []
+
+    def need(ok, message):
+        if not ok:
+            errors.append(message)
+
+    need(TOP <= plan.keys(), f'missing top-level fields: {sorted(TOP - plan.keys())}')
+    shots = plan.get('shots', [])
+    for shot in shots:
+        need(SHOT <= shot.keys(), f'{shot.get("shot_id")}: missing {sorted(SHOT - shot.keys())}')
+    need([s.get('shot_id') for s in shots] == [f'shot_{i:02}' for i in range(1, 13)],
+         'IDs must be shot_01 through shot_12 in order')
+    if errors:
+        return errors
+    need((plan['width'], plan['height'], plan['fps']) == (1920, 1080, 24), 'format must be 1920x1080 at 24fps')
+
+    for number, (shot, (envs, cast, words)) in enumerate(zip(shots, PLAN), 1):
+        sid, prompt, length = shot['shot_id'], shot['video_prompt'], shot['duration_sec']
+        need(6 <= length <= 10, f'{sid}: duration outside 6-10s')
+        need(all(shot[k] for k in SHOT - {'voiceover_text', 'characters'}), f'{sid}: empty field')
+        need(shot['expected_clip_path'] == f'raw_clips/{sid}.mp4', f'{sid}: wrong clip path')
+        need(shot['characters'] == cast, f'{sid}: cast differs from the brief')
+        for key in ['STYLE', 'NEGATIVE', *envs, *(LOCK[c] for c in cast)]:
+            need(locks[key].rstrip('.') in prompt, f'{sid}: missing lock {key}')
+        for name in LOCK.keys() - set(cast):
+            need(name not in prompt, f'{sid}: absent character {name} is in the prompt')
+        for word in words:
+            need(word in prompt, f'{sid}: required beat missing: {word}')
+        need('previous shot' not in prompt.lower(), f'{sid}: prompt is not self-contained')
+        beats, clock = shot['action_beats'], 0
+        for beat in beats:
+            need(beat['start_sec'] == clock and beat['end_sec'] > clock, f'{sid}: beats have a gap or overlap')
+            clock = beat['end_sec']
+            need(beat['action'] in prompt, f'{sid}: beat is not in the prompt')
+        need(clock == length, f'{sid}: beats do not fill the shot')
+        if number in COLORS:
+            own = prompt.replace(locks['KRON'], '')
+            need(shot['elemental_color'] == COLORS[number], f'{sid}: wrong elemental color')
+            for color in COLORS.values():
+                need((color in own) == (color == COLORS[number]), f'{sid}: power color error: {color}')
+    for number in (6, 12):
+        for color in COLORS.values():
+            need(color in shots[number - 1]['elemental_color'] and color in shots[number - 1]['video_prompt'],
+                 f'shot_{number:02}: missing {color}')
+
+    narrative = sum(s['duration_sec'] for s in shots)
+    overlap = plan['transition_overlap_total_sec']
+    final = narrative + plan['opening_title_duration_sec'] + plan['end_credits_duration_sec'] - overlap
+    need(plan['narrative_duration_sec'] == narrative, 'narrative total is wrong')
+    need(sum(t['overlap_sec'] for t in plan.get('transitions', [])) == overlap, 'transition total is wrong')
+    need(plan['estimated_final_duration_sec'] == final, 'final duration is wrong')
+    need(90 <= final <= 120, 'final duration outside 90-120s')
+    need(movie == derive(plan, movie), 'movie.json is out of date; run with --sync')
+    return errors
+
+
+def main():
+    plan = json.loads((ROOT / 'shotlist.json').read_text(encoding='utf-8'))
+    path = ROOT / 'movie.json'
+    movie = json.loads(path.read_text(encoding='utf-8')) if path.exists() else None
+    if '--sync' in sys.argv[1:]:
+        movie = derive(plan, movie)
+        path.write_text(json.dumps(movie, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+        print('Rebuilt movie.json from shotlist.json')
+    bible = (ROOT / 'bible/continuity.md').read_text(encoding='utf-8')
+    errors = check(plan, movie, dict(re.findall(r'^> LOCK (\w+): (.+)$', bible, re.M)))
+    for error in errors:
+        print('FAIL', error)
+    if errors:
+        sys.exit(1)
+    print(f'PASS: 12 shots, {plan["narrative_duration_sec"]}s narrative, {plan["estimated_final_duration_sec"]}s final')
+
+
+if __name__ == '__main__':
+    main()
