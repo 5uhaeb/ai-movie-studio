@@ -10,8 +10,7 @@ HOW TO READ THIS FILE
   awareness and are kept out of the neutral reference prompts.
 - [LOCKED] comes from the approved continuity bible.
 - [NEW] is a Phase 2 proposal. It is not canon until you approve it.
-- [[DOUBLE BRACKETS]] mark a facial decision that is yours. Replace the whole
-  bracket, using Part 1, before using that prompt. Do not paste it unfilled.
+- Every prompt can be pasted as written. Part 1 lists what is still open.
 
 HOW TO GENERATE
 1. Make the FACE image first and approve it.
@@ -26,57 +25,11 @@ HOW TO GENERATE
 PART 1 - DECISIONS FOR THE DIRECTOR
 ==============================================================================
 
-A. EARTH CHARACTERS: UNRESOLVED FACIAL DESIGN (blocks their prompts)
-Nothing below has been chosen. Fill in every line.
-
-JAKE MORENO, 21
-  Already locked: lean, dark tousled hair, tired eyes
-  [ ] Skin tone: ________
-  [ ] Face shape and jaw: ________
-  [ ] Eye color and eye shape: ________
-  [ ] Brows and nose: ________
-  [ ] Marks, scars or none: ________
-  [ ] Stubble or clean-shaven: ________
-
-ADRIAN VALE, 23
-  Already locked: composed, clean-cut short hair
-  [ ] Skin tone: ________
-  [ ] Face shape and jaw: ________
-  [ ] Eye color and eye shape: ________
-  [ ] Brows and nose: ________
-  [ ] Marks, scars or none: ________
-  [ ] Hair color: ________
-  [ ] Exact haircut: ________
-
-HAN JI-HO, 22
-  Already locked: short black hair
-  [ ] Skin tone: ________
-  [ ] Face shape and jaw: ________
-  [ ] Eye color and eye shape: ________
-  [ ] Brows and nose: ________
-  [ ] Marks, scars or none: ________
-  [ ] Fringe or forehead visible: ________
-
-RUDRANI VARMA, 19
-  Already locked: expressive face, dark hair tied back
-  [ ] Skin tone: ________
-  [ ] Face shape and jaw: ________
-  [ ] Eye color and eye shape: ________
-  [ ] Brows and nose: ________
-  [ ] Marks, scars or none: ________
-  [ ] Hair tied as braid, bun or ponytail: ________
-  [ ] Any jewelry or bindi, or none: ________
-
-MARCUS COLE, 30s
-  Already locked: unhurried, neat short hair
-  [ ] Skin tone: ________
-  [ ] Face shape and jaw: ________
-  [ ] Eye color and eye shape: ________
-  [ ] Brows and nose: ________
-  [ ] Marks, scars or none: ________
-  [ ] Exact age (early, mid or late 30s): ________
-  [ ] Hair color: ________
-  [ ] Facial hair or clean-shaven: ________
+A. EARTH CHARACTERS: FACES DECIDED BY THE DIRECTOR
+Option A from face_options.txt for all five, now part of each APPEARANCE line.
+  [x] Jake A   [x] Adrian A   [x] Ji-ho A   [x] Rudrani A (no bindi)
+  [x] Marcus A, a Black man
+The faces are decided in words only. Their images still need your approval.
 
 B. OTHER FACES: OPEN, BUT PROMPTS WORK AS WRITTEN
 If you leave these open, the image model will choose. Your approval of a FACE
@@ -340,14 +293,14 @@ Modern crisp 2D anime design art, clean dark cel linework with subtle variable w
 ------------------------------------------------------------------------------
 JAKE MORENO   (shots 07)
 ------------------------------------------------------------------------------
-STATUS: BLOCKED until the bracketed facial decisions are filled in.
+STATUS: Usable as written. See Part 1 for open choices.
 
 APPEARANCE [LOCKED]
-  Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers.
+  Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual grey hoodie over a plain grey t-shirt, dark joggers.
 PROPORTIONS
   [NEW] Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders.
 PALETTE
-  [NEW values] Hoodie #8A8D91. T-shirt #B4B6B8. Joggers #2C2E33. Skin and eyes: undecided.
+  [NEW values] Hoodie #8A8D91. T-shirt #B4B6B8. Joggers #2C2E33. Skin #B98A66. Hair #2A2120. Eyes #3E2718.
 COSTUME LOCK (details beyond APPEARANCE are [NEW])
   Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. [NEW] Barefoot.
 NEVER
@@ -357,35 +310,35 @@ STORY STATES (not part of the neutral reference)
 
 PROMPT - FULL BODY
 Save as: bible/ref_jake_full_body.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers. [[JAKE FACE: insert your approved Part 1 decisions]]. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual grey hoodie over a plain grey t-shirt, dark joggers. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - BACK
 Save as: bible/ref_jake_back.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers. [[JAKE FACE: insert your approved Part 1 decisions]]. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual grey hoodie over a plain grey t-shirt, dark joggers. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - PROFILE
 Save as: bible/ref_jake_profile.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers. [[JAKE FACE: insert your approved Part 1 decisions]]. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual grey hoodie over a plain grey t-shirt, dark joggers. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - FACE
 Save as: bible/ref_jake_face.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers. [[JAKE FACE: insert your approved Part 1 decisions]]. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual grey hoodie over a plain grey t-shirt, dark joggers. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - EXPRESSIONS
 Save as: bible/ref_jake_expressions.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers. [[JAKE FACE: insert your approved Part 1 decisions]]. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: exhausted, startled awake, quietly resolved. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual grey hoodie over a plain grey t-shirt, dark joggers. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: exhausted, startled awake, quietly resolved. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 ------------------------------------------------------------------------------
 ADRIAN VALE   (shots 08)
 ------------------------------------------------------------------------------
-STATUS: BLOCKED until the bracketed facial decisions are filled in.
+STATUS: Usable as written. See Part 1 for open choices.
 
 APPEARANCE [LOCKED]
-  Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot.
+  Adrian Vale, 23, composed, fair cool-toned skin, long oval face with a fine jaw, clean-cut short dark ash-blond hair in a neatly tapered side part, steady pale grey almond-shaped eyes, thin straight brows, narrow straight nose, plain dark navy sleepwear, barefoot.
 PROPORTIONS
   [NEW] Natural adult proportions, about seven and a half heads tall, upright posture, slim build.
 PALETTE
-  [NEW values] Sleepwear #1B2438. Skin, hair and eyes: undecided.
+  [NEW values] Sleepwear #1B2438. Skin #EBD6CB. Hair #8F8068. Eyes #A3ACB4.
 COSTUME LOCK (details beyond APPEARANCE are [NEW])
   Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern.
 NEVER
@@ -395,35 +348,35 @@ STORY STATES (not part of the neutral reference)
 
 PROMPT - FULL BODY
 Save as: bible/ref_adrian_full_body.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot. [[ADRIAN FACE: insert your approved Part 1 decisions]]. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, fair cool-toned skin, long oval face with a fine jaw, clean-cut short dark ash-blond hair in a neatly tapered side part, steady pale grey almond-shaped eyes, thin straight brows, narrow straight nose, plain dark navy sleepwear, barefoot. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - BACK
 Save as: bible/ref_adrian_back.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot. [[ADRIAN FACE: insert your approved Part 1 decisions]]. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, fair cool-toned skin, long oval face with a fine jaw, clean-cut short dark ash-blond hair in a neatly tapered side part, steady pale grey almond-shaped eyes, thin straight brows, narrow straight nose, plain dark navy sleepwear, barefoot. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - PROFILE
 Save as: bible/ref_adrian_profile.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot. [[ADRIAN FACE: insert your approved Part 1 decisions]]. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, fair cool-toned skin, long oval face with a fine jaw, clean-cut short dark ash-blond hair in a neatly tapered side part, steady pale grey almond-shaped eyes, thin straight brows, narrow straight nose, plain dark navy sleepwear, barefoot. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - FACE
 Save as: bible/ref_adrian_face.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot. [[ADRIAN FACE: insert your approved Part 1 decisions]]. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, fair cool-toned skin, long oval face with a fine jaw, clean-cut short dark ash-blond hair in a neatly tapered side part, steady pale grey almond-shaped eyes, thin straight brows, narrow straight nose, plain dark navy sleepwear, barefoot. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - EXPRESSIONS
 Save as: bible/ref_adrian_expressions.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot. [[ADRIAN FACE: insert your approved Part 1 decisions]]. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: composed, held-back wonder, patient focus. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, fair cool-toned skin, long oval face with a fine jaw, clean-cut short dark ash-blond hair in a neatly tapered side part, steady pale grey almond-shaped eyes, thin straight brows, narrow straight nose, plain dark navy sleepwear, barefoot. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: composed, held-back wonder, patient focus. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 ------------------------------------------------------------------------------
 HAN JI-HO   (shots 09)
 ------------------------------------------------------------------------------
-STATUS: BLOCKED until the bracketed facial decisions are filled in.
+STATUS: Usable as written. See Part 1 for open choices.
 
 APPEARANCE [LOCKED]
-  Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers.
+  Han Ji-ho, 22, lean martial-arts build, light warm-toned skin, oval face with a clean firm jaw, short black hair cropped and brushed up with forehead visible, bright direct dark brown monolid eyes, straight medium brows, straight nose with a soft bridge, white training shirt with grey sleeves, grey training trousers.
 PROPORTIONS
   [NEW] Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet.
 PALETTE
-  [NEW values] Shirt #EDEDEB. Sleeves and trousers #84888D. Hair #15161A. Skin and eyes: undecided.
+  [NEW values] Shirt #EDEDEB. Sleeves and trousers #84888D. Skin #E8C4A2. Hair #15161A. Eyes #38241A.
 COSTUME LOCK (details beyond APPEARANCE are [NEW])
   White shirt with grey sleeves, grey trousers. [NEW] Barefoot. No belt, badge or lettering.
 NEVER
@@ -433,73 +386,73 @@ STORY STATES (not part of the neutral reference)
 
 PROMPT - FULL BODY
 Save as: bible/ref_jiho_full_body.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers. [[JI-HO FACE: insert your approved Part 1 decisions]]. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, light warm-toned skin, oval face with a clean firm jaw, short black hair cropped and brushed up with forehead visible, bright direct dark brown monolid eyes, straight medium brows, straight nose with a soft bridge, white training shirt with grey sleeves, grey training trousers. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - BACK
 Save as: bible/ref_jiho_back.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers. [[JI-HO FACE: insert your approved Part 1 decisions]]. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, light warm-toned skin, oval face with a clean firm jaw, short black hair cropped and brushed up with forehead visible, bright direct dark brown monolid eyes, straight medium brows, straight nose with a soft bridge, white training shirt with grey sleeves, grey training trousers. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - PROFILE
 Save as: bible/ref_jiho_profile.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers. [[JI-HO FACE: insert your approved Part 1 decisions]]. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, light warm-toned skin, oval face with a clean firm jaw, short black hair cropped and brushed up with forehead visible, bright direct dark brown monolid eyes, straight medium brows, straight nose with a soft bridge, white training shirt with grey sleeves, grey training trousers. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - FACE
 Save as: bible/ref_jiho_face.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers. [[JI-HO FACE: insert your approved Part 1 decisions]]. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, light warm-toned skin, oval face with a clean firm jaw, short black hair cropped and brushed up with forehead visible, bright direct dark brown monolid eyes, straight medium brows, straight nose with a soft bridge, white training shirt with grey sleeves, grey training trousers. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - EXPRESSIONS
 Save as: bible/ref_jiho_expressions.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers. [[JI-HO FACE: insert your approved Part 1 decisions]]. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: focused, alarmed for someone else, calm relief. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, light warm-toned skin, oval face with a clean firm jaw, short black hair cropped and brushed up with forehead visible, bright direct dark brown monolid eyes, straight medium brows, straight nose with a soft bridge, white training shirt with grey sleeves, grey training trousers. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: focused, alarmed for someone else, calm relief. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 ------------------------------------------------------------------------------
 RUDRANI VARMA   (shots 10)
 ------------------------------------------------------------------------------
-STATUS: BLOCKED until the bracketed facial decisions are filled in.
+STATUS: Usable as written. See Part 1 for open choices.
 
 APPEARANCE [LOCKED]
-  Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas.
+  Rudrani Varma, 19, medium-deep brown skin, expressive round face with full cheeks and a small firm chin, dark hair tied back in one thick loose braid with a few loose strands at the temples, large wide-set dark brown eyes, thick expressive brows, rounded nose, small plain gold stud earrings, casual cream cotton kurta and loose grey pyjamas.
 PROPORTIONS
   [NEW] Natural adult proportions, about seven and a half heads tall, average build, strong stance.
 PALETTE
-  [NEW values] Kurta #E9DFC8. Pyjamas #8C8F94. Skin and eyes: undecided.
+  [NEW values] Kurta #E9DFC8. Pyjamas #8C8F94. Skin #8A5A3C. Hair #1E1614. Eyes #2E1C12. Earrings #C9A24A.
 COSTUME LOCK (details beyond APPEARANCE are [NEW])
   Plain knee-length cream cotton kurta, loose grey pyjamas. [NEW] Flat house sandals. No embroidery.
 NEVER
-  Formal or festive clothing, armor, loose untied hair.
+  A bindi, other jewelry, formal or festive clothing, armor, loose untied hair.
 STORY STATES (not part of the neutral reference)
   Radiant gold light and dust (shot 10).
 
 PROMPT - FULL BODY
 Save as: bible/ref_rudrani_full_body.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas. [[RUDRANI FACE: insert your approved Part 1 decisions]]. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, medium-deep brown skin, expressive round face with full cheeks and a small firm chin, dark hair tied back in one thick loose braid with a few loose strands at the temples, large wide-set dark brown eyes, thick expressive brows, rounded nose, small plain gold stud earrings, casual cream cotton kurta and loose grey pyjamas. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - BACK
 Save as: bible/ref_rudrani_back.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas. [[RUDRANI FACE: insert your approved Part 1 decisions]]. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, medium-deep brown skin, expressive round face with full cheeks and a small firm chin, dark hair tied back in one thick loose braid with a few loose strands at the temples, large wide-set dark brown eyes, thick expressive brows, rounded nose, small plain gold stud earrings, casual cream cotton kurta and loose grey pyjamas. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - PROFILE
 Save as: bible/ref_rudrani_profile.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas. [[RUDRANI FACE: insert your approved Part 1 decisions]]. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, medium-deep brown skin, expressive round face with full cheeks and a small firm chin, dark hair tied back in one thick loose braid with a few loose strands at the temples, large wide-set dark brown eyes, thick expressive brows, rounded nose, small plain gold stud earrings, casual cream cotton kurta and loose grey pyjamas. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - FACE
 Save as: bible/ref_rudrani_face.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas. [[RUDRANI FACE: insert your approved Part 1 decisions]]. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, medium-deep brown skin, expressive round face with full cheeks and a small firm chin, dark hair tied back in one thick loose braid with a few loose strands at the temples, large wide-set dark brown eyes, thick expressive brows, rounded nose, small plain gold stud earrings, casual cream cotton kurta and loose grey pyjamas. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - EXPRESSIONS
 Save as: bible/ref_rudrani_expressions.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas. [[RUDRANI FACE: insert your approved Part 1 decisions]]. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: startled, straining with clenched teeth, horrified concern. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, medium-deep brown skin, expressive round face with full cheeks and a small firm chin, dark hair tied back in one thick loose braid with a few loose strands at the temples, large wide-set dark brown eyes, thick expressive brows, rounded nose, small plain gold stud earrings, casual cream cotton kurta and loose grey pyjamas. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: startled, straining with clenched teeth, horrified concern. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 ------------------------------------------------------------------------------
 MARCUS COLE   (shots 11)
 ------------------------------------------------------------------------------
-STATUS: BLOCKED until the bracketed facial decisions are filled in.
+STATUS: Usable as written. See Part 1 for open choices.
 
 APPEARANCE [LOCKED]
-  Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers.
+  Marcus Cole, a 38-year-old Black man and detective, unhurried, deep brown skin, broad oval face with a strong rounded jaw, neat short black hair with a little grey at the temples, calm dark brown eyes with faint lines at the corners, full level brows, broad nose, short neatly kept beard, dark cardigan over a white collared shirt, dark trousers.
 PROPORTIONS
   [NEW] Natural adult proportions, about seven and a half heads tall, relaxed, settled posture.
 PALETTE
-  [NEW values] Cardigan #2F3238. Shirt #F0EFEB. Trousers #26282C. Skin, hair and eyes: undecided.
+  [NEW values] Cardigan #2F3238. Shirt #F0EFEB. Trousers #26282C. Skin #5C3A28. Hair #17130F with #8A8683 at the temples. Eyes #2C1A12.
 COSTUME LOCK (details beyond APPEARANCE are [NEW])
   Buttoned dark cardigan, white collared shirt with no tie, dark trousers. [NEW] Dark socks, no shoes.
 NEVER
@@ -509,23 +462,23 @@ STORY STATES (not part of the neutral reference)
 
 PROMPT - FULL BODY
 Save as: bible/ref_marcus_full_body.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. [[MARCUS FACE: insert your approved Part 1 decisions]]. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a 38-year-old Black man and detective, unhurried, deep brown skin, broad oval face with a strong rounded jaw, neat short black hair with a little grey at the temples, calm dark brown eyes with faint lines at the corners, full level brows, broad nose, short neatly kept beard, dark cardigan over a white collared shirt, dark trousers. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - BACK
 Save as: bible/ref_marcus_back.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. [[MARCUS FACE: insert your approved Part 1 decisions]]. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a 38-year-old Black man and detective, unhurried, deep brown skin, broad oval face with a strong rounded jaw, neat short black hair with a little grey at the temples, calm dark brown eyes with faint lines at the corners, full level brows, broad nose, short neatly kept beard, dark cardigan over a white collared shirt, dark trousers. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - PROFILE
 Save as: bible/ref_marcus_profile.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. [[MARCUS FACE: insert your approved Part 1 decisions]]. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a 38-year-old Black man and detective, unhurried, deep brown skin, broad oval face with a strong rounded jaw, neat short black hair with a little grey at the temples, calm dark brown eyes with faint lines at the corners, full level brows, broad nose, short neatly kept beard, dark cardigan over a white collared shirt, dark trousers. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - FACE
 Save as: bible/ref_marcus_face.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. [[MARCUS FACE: insert your approved Part 1 decisions]]. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a 38-year-old Black man and detective, unhurried, deep brown skin, broad oval face with a strong rounded jaw, neat short black hair with a little grey at the temples, calm dark brown eyes with faint lines at the corners, full level brows, broad nose, short neatly kept beard, dark cardigan over a white collared shirt, dark trousers. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 PROMPT - EXPRESSIONS
 Save as: bible/ref_marcus_expressions.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. [[MARCUS FACE: insert your approved Part 1 decisions]]. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: mild attention, quiet surprise, gentle compassion. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a 38-year-old Black man and detective, unhurried, deep brown skin, broad oval face with a strong rounded jaw, neat short black hair with a little grey at the temples, calm dark brown eyes with faint lines at the corners, full level brows, broad nose, short neatly kept beard, dark cardigan over a white collared shirt, dark trousers. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: mild attention, quiet surprise, gentle compassion. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
 
 ------------------------------------------------------------------------------
 CHILD APPARITION   (shots 04, 05)
@@ -766,6 +719,5 @@ PART 5 - WHICH REFERENCES EACH SHOT NEEDS
   11  marcus, kron | javelin | london
   12  - | - | orbit, space_tear
 
-After you decide the Earth characters' faces and the [NEW] proposals, add those traits to the locks in
-bible/continuity.md and to shotlist.json, then re-export prompts/ so that shots
-07-11 carry the same faces.
+Shots 07-11 already carry the approved face descriptions. If you approve any
+[NEW] proposal that changes a lock, the shot prompts must be exported again.

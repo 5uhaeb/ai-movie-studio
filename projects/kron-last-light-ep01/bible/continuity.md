@@ -56,19 +56,19 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - [PROPOSED] Build, beard, harness, chain on the left forearm.
 
 ### Jake Moreno — NYC, 21
-> LOCK JAKE: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers, holding a straight broadsword with churning molten lava inside its hilt
+> LOCK JAKE: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual grey hoodie over a plain grey t-shirt, dark joggers, holding a straight broadsword with churning molten lava inside its hilt
 
 - [BRIEF] Everything except the joggers [PROPOSED]. "Hoodie/t-shirt" is read as one over the other.
 - Lava is inside the **hilt**, never along the blade.
 
 ### Adrian Vale — Vale Estate, 23
-> LOCK ADRIAN: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot, with a dark-metal trident
+> LOCK ADRIAN: Adrian Vale, 23, composed, fair cool-toned skin, long oval face with a fine jaw, clean-cut short dark ash-blond hair in a neatly tapered side part, steady pale grey almond-shaped eyes, thin straight brows, narrow straight nose, plain dark navy sleepwear, barefoot, with a dark-metal trident
 
 - [BRIEF] Composed, clean-cut, dark sleepwear, dark-metal trident.
 - [PROPOSED] Navy, barefoot.
 
 ### Han Ji-ho — Seoul, 22
-> LOCK JIHO: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers, with a spinning twin-pronged blade, two parallel steel prongs on a single grip
+> LOCK JIHO: Han Ji-ho, 22, lean martial-arts build, light warm-toned skin, oval face with a clean firm jaw, short black hair cropped and brushed up with forehead visible, bright direct dark brown monolid eyes, straight medium brows, straight nose with a soft bridge, white training shirt with grey sleeves, grey training trousers, with a spinning twin-pronged blade, two parallel steel prongs on a single grip
 
 - [BRIEF] Build, hair, white/grey shirt, spinning twin-pronged blade.
 - [PROPOSED] How white and grey are split, trousers, single grip.
@@ -78,12 +78,12 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 > LOCK PARTNER: an anonymous training partner in a plain all-white training uniform, seen only from behind, face never visible
 
 ### Rudrani Varma — Hyderabad, 19
-> LOCK RUDRANI: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas, gripping two massive long-handled hammers, one in each hand
+> LOCK RUDRANI: Rudrani Varma, 19, medium-deep brown skin, expressive round face with full cheeks and a small firm chin, dark hair tied back in one thick loose braid with a few loose strands at the temples, large wide-set dark brown eyes, thick expressive brows, rounded nose, small plain gold stud earrings, casual cream cotton kurta and loose grey pyjamas, gripping two massive long-handled hammers, one in each hand
 
 - [BRIEF] Everything except the garment colors [PROPOSED].
 
 ### Marcus Cole — London, 30s
-> LOCK MARCUS: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers
+> LOCK MARCUS: Marcus Cole, a 38-year-old Black man and detective, unhurried, deep brown skin, broad oval face with a strong rounded jaw, neat short black hair with a little grey at the temples, calm dark brown eyes with faint lines at the corners, full level brows, broad nose, short neatly kept beard, dark cardigan over a white collared shirt, dark trousers
 
 - [BRIEF] Everything except the shirt color and trousers [PROPOSED].
 - The javelin of pure white light is described in the action, because it exists only after the broom has turned to ash.
@@ -95,7 +95,7 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - [PROPOSED] Age, hair, tunic. The eyes are ordinary dark brown until the flash.
 - The connection to Jioraa stays suggestive. No document or dialogue explains it.
 
-**Not specified by the brief:** facial designs for the five Earth characters. See section 8.
+**Facial designs [DIRECTOR DECISION]:** option A from `face_options.txt` for all five Earth characters. Marcus is a Black man, as the director specified. Rudrani wears no bindi. These traits are now part of the locks above.
 
 ## 3. Environments
 
@@ -180,12 +180,13 @@ Colors come from the brief's proposed mapping. Element names for Rudrani and Mar
 
 ## 8. PENDING DECISIONS
 
+Facial designs for the five Earth characters are decided. Their reference images are not made or approved yet, and text alone will not hold a face across clips.
+
 These are open. Nothing in the plan settles them, and they do not block saving Phase 1.
 
 | Decision | Status | Constraint |
 |---|---|---|
 | Vale Estate's location | PENDING | It must be dark there at 02:00 UTC, or shot 08 needs the morning-shadow treatment |
-| Facial designs of Jake, Adrian, Ji-ho, Rudrani and Marcus, including skin tone, face shape and eye color | PENDING | Text prompts will not hold a face across clips |
 | Voice casting, all speaking roles | PENDING | |
 | End-credit names | PENDING | |
 

@@ -10,7 +10,12 @@
 
 - `prompts/shot_01.txt` to `shot_12.txt`: paste-ready prompts, exported from `shotlist.json`.
 - `prompts/shot_05_split_optional.txt`: optional two-segment fallback, 4.5s + 4.5s.
-- `bible/char_refs.txt`: 78 separate reference prompts (12 characters, 8 weapons and objects, 10 environment plates) and the decision list. The 25 prompts for the five Earth characters are blocked until their facial decisions are filled in.
+- `bible/char_refs.txt`: 78 separate reference prompts (12 characters, 8 weapons and objects, 10 environment plates) and the decision list. All are usable as written.
+
+## Director decisions
+
+- Faces: option A for Jake, Adrian, Ji-ho, Rudrani and Marcus. Marcus is a Black man. Applied to the bible, `char_refs.txt` and shots 07–11.
+- The [NEW] proposals in `char_refs.txt` have not been answered.
 
 ## Phase 2 corrections
 
@@ -64,7 +69,6 @@
 ## PENDING DECISIONS
 
 - **Vale Estate's location.**
-- **Facial designs of Jake, Adrian, Ji-ho, Rudrani and Marcus**, including skin tone, face shape and eye color.
 - **Voice casting.**
 - **End-credit names.**
 
@@ -79,7 +83,6 @@ These do not block saving Phase 1. **Character references must be approved befor
 
 ## Next action after approval
 
-1. Director picks one option per Earth character from `bible/face_options.txt` (three each; none chosen yet), fills in the rest of Part 1 of `bible/char_refs.txt`, and accepts or changes the [NEW] proposals.
-2. Add the approved traits to the locks and shot prompts, then run `validate_plan.py --sync`.
-3. Director generates and approves the character references.
-4. Only then are narrative clips generated. Phase 3 needs separate approval.
+1. Director accepts or changes the [NEW] proposals in Part 1 of `bible/char_refs.txt`. Any that change a lock require a new export with `validate_plan.py --sync`.
+2. Director generates the character references, starting with each FACE image, and approves them.
+3. Only then are narrative clips generated. Phase 3 needs separate approval.

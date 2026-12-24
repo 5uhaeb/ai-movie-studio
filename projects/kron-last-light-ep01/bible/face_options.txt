@@ -1,6 +1,8 @@
 KRON EP01 - FACIAL DESIGN OPTIONS FOR THE FIVE EARTH CHARACTERS
 
-STATUS: OPTIONS ONLY. Nothing here is chosen, locked or used in any prompt.
+STATUS: DECIDED. The director chose option A for all five, and specified that
+Marcus is a Black man. Options B and C are kept only as a record.
+The binding wording is in bible/continuity.md.
 
 HOW TO CHOOSE
 Reply with one letter per character, for example: Jake A, Adrian B.
