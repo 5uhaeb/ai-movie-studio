@@ -41,6 +41,20 @@ Use each with its image as the input, if the service supports image editing.
 
 **Marcus:** Keep the art style, pose, face and skin tone. Change the shirt to white, the stubble to a short neatly kept beard, add a little grey at the temples, and replace the shoes with dark socks.
 
+## Review 2
+
+**Rygor: APPROVED.** The design was rewritten to match the image: grey skin, pointed ears, amber eyes, scar, braids, plate armor and double-bladed axe.
+
+**K'darr: three candidates, choice pending.**
+
+| Version | Matches the requested direction | Differs |
+|---|---|---|
+| v2 short hair | Pale, gaunt, frayed robes | Short hair; still fully human |
+| v3 long hair | Long hair, near-black eyes, hollow cheeks, human features | Robe edges torn more than shadowy; belt and shoulder pieces added; hair dark grey-brown rather than black; pointed nails |
+| v4 skull | Strongest shadow wisps | Bare skull, exposed ribs, glowing eyes, claws, bone armor |
+
+**Scepter, all three:** a forked head holding a black orb, with a pointed foot. The approved text says a plain narrow tip. If the new scepter is adopted, the wording in shots 03-05 must change so the forked head is what is deflected into the ash.
+
 ## Not received yet
 
-K'rolak, Vaelen, Rygor and the child. Also FACE, PROFILE, BACK and EXPRESSIONS images for everyone, plus the weapons and environments.
+K'rolak, Vaelen and the child. Also FACE, PROFILE, BACK and EXPRESSIONS images for everyone, plus the weapons and environments.

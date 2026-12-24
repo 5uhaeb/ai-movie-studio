@@ -52,10 +52,11 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - [PROPOSED] Age, build, shaved head, coat.
 
 ### Rygor
-> LOCK RYGOR: Rygor, a broad heavy-shouldered man with a short iron-grey beard and a dark leather harness over a plain dark shirt, dark trousers and boots, carrying a chained axe with a single broad iron blade and dark wooden haft, its chain wrapped around his left forearm
+> LOCK RYGOR: Rygor, a broad heavy-shouldered grey-skinned warrior with pointed ears, amber eyes, a red scar across his left eye, swept-back iron-grey hair with thin braids, a short iron-grey beard, and battered dark-iron plate armor with a spiked left shoulder guard, brown leather straps and dark cloth beneath, carrying a chained axe with one broad engraved blade, a smaller back blade and a wooden haft, its chain wrapped around his left forearm
 
 - [BRIEF] Chained axe.
-- [PROPOSED] Build, beard, harness, chain on the left forearm.
+- [DIRECTOR DECISION] Look approved from the image `ref_rygor_full_body`. This replaces the earlier leather-harness design.
+- His amber eyes are not a power color and never cast light. He and K'rolak both wear dark iron: Rygor is always bare-headed and strapped in brown leather; K'rolak is taller, fully enclosed and has no leather.
 
 ### Jake Moreno — NYC, 21
 > LOCK JAKE: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual unzipped grey hoodie over a plain grey t-shirt, dark joggers, barefoot, holding a straight double-edged steel broadsword with a dark iron crossguard and churning molten lava inside its hilt

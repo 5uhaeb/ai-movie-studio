@@ -3,7 +3,7 @@
 **Status: AWAITING_CHARACTER_REFERENCE_APPROVAL**
 
 - Phase 1: APPROVED by the director at commit `7be881f47ab5058dcc0199dac55dfec570eed3e6`.
-- Phase 2: text preparation complete. Eight full-body references received and reviewed in `production/reference-review.md`; none approved yet.
+- Phase 2: text preparation complete. Eight full-body references received and reviewed in `production/reference-review.md`; a second batch added Rygor (approved) and three K'darr candidates.
 - Nothing has been generated, submitted, rendered or spent. Work is on `claude/kron-ep01-phase1` only: not merged, no pull request.
 
 ## Phase 2 text files
@@ -16,6 +16,7 @@
 
 - Faces: option A for Jake, Adrian, Ji-ho, Rudrani and Marcus. Marcus is a Black man. Applied to the bible, `char_refs.txt` and shots 07–11.
 - K'darr has a less human face, long black hair and robes that fade into shadow. Applied to the bible, `char_refs.txt` and shots 03, 04 and 05.
+- Rygor's look is approved from the supplied image; the bible, `char_refs.txt` and shot 01 now match it.
 - KRON's face is more human than lion. Applied to the bible, `char_refs.txt` and shots 03, 04, 05, 06 and 11.
 - All [NEW] design proposals approved: KRON's vein map, height order, proportions, costume details, color values and weapon details. Applied to the bible, `char_refs.txt` and the shot prompts.
 
@@ -85,6 +86,7 @@ These do not block saving Phase 1. **Character references must be approved befor
 
 ## Next action after approval
 
-1. Director corrects all eight full-body images using `production/reference-review.md` (Jake, Adrian, Ji-ho, Rudrani, Marcus, Jioraa, KRON's face and veins, and K'darr's face, hair and robes).
-2. Director generates the remaining character references, starting with each FACE image, and approves them.
-3. Only then are narrative clips generated. Phase 3 needs separate approval.
+1. Director chooses one K'darr version (v2, v3 or v4) and confirms the new scepter head.
+2. Director corrects the other full-body images using `production/reference-review.md` (Jake, Adrian, Ji-ho, Rudrani, Marcus, Jioraa, and KRON's face and veins).
+3. Director generates the remaining character references, starting with each FACE image, and approves them.
+4. Only then are narrative clips generated. Phase 3 needs separate approval.
