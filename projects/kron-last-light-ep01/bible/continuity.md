@@ -1,9 +1,9 @@
 # KRON: The Last Light — Episode 1 continuity bible
 
-Status: PROPOSED, revision 2, awaiting Phase 1 approval.
+Status: Phase 1 APPROVED by the director at commit 7be881f. Section 8 stays open.
 
 - **[BRIEF]** comes from the director's brief and is locked.
-- **[PROPOSED]** was added in Phase 1 to close a gap. It is canon only once approved.
+- **[PROPOSED]** was added in Phase 1 to close a gap. Approved with Phase 1; the tag stays to show its origin.
 
 Lines beginning `> LOCK` are the exact text repeated in every video prompt where that character or place is visible. `production/validate_plan.py` compares prompts with these lines. If a lock changes here, change it in the affected prompts in `shotlist.json` too.
 
@@ -13,7 +13,7 @@ Lines beginning `> LOCK` are the exact text repeated in every video prompt where
 
 > LOCK NEGATIVE: No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.
 
-Motion grammar: slow push-in, held stillness, sudden kinetic release, one precise impact frame. Particles are sparse and motivated.
+Motion grammar: slow push-in, held stillness, sudden kinetic release, one precise impact frame. In shot 03 that is a one-frame accent inside a 12-frame reaction hold at 24fps. Particles are sparse and motivated.
 
 ## 2. Characters
 
@@ -158,7 +158,7 @@ Its sound is identical in all five: everything drops out for half a second under
 
 **The caption [DIRECTOR REVISION].** Only shot 07 carries "02:00 UTC". It is added in post, never inside generated footage, and no other city is captioned.
 
-## 6. Powers — PROPOSED CANON PENDING APPROVAL
+## 6. Powers (approved with Phase 1)
 
 | Bearer | Color | Element | Weapon | Choice that explains them |
 |---|---|---|---|---|

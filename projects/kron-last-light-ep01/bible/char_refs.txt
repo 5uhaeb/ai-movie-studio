@@ -1,0 +1,771 @@
+KRON: THE LAST LIGHT - EPISODE 1
+CHARACTER, WEAPON AND ENVIRONMENT REFERENCE PROMPTS
+
+STATUS: DRAFT FOR DIRECTOR REVIEW. No image has been generated.
+GATE: Approve the character references before generating any narrative clip.
+
+HOW TO READ THIS FILE
+- APPEARANCE is what a character always looks like. Only this goes into prompts.
+- STORY STATES are temporary changes that belong to a shot. They are listed for
+  awareness and are kept out of the neutral reference prompts.
+- [LOCKED] comes from the approved continuity bible.
+- [NEW] is a Phase 2 proposal. It is not canon until you approve it.
+- [[DOUBLE BRACKETS]] mark a facial decision that is yours. Replace the whole
+  bracket, using Part 1, before using that prompt. Do not paste it unfilled.
+
+HOW TO GENERATE
+1. Make the FACE image first and approve it.
+2. Use the approved face as the reference for that character's other images,
+   if the service accepts reference images.
+3. Make one image per prompt. Never put two characters in one image.
+4. Save as bible/ref_<name>_<panel>.png, for example bible/ref_jake_face.png,
+   and record it in production/asset-register.csv.
+5. Reject any image that breaks a costume lock, even if the face is good.
+
+==============================================================================
+PART 1 - DECISIONS FOR THE DIRECTOR
+==============================================================================
+
+A. EARTH CHARACTERS: UNRESOLVED FACIAL DESIGN (blocks their prompts)
+Nothing below has been chosen. Fill in every line.
+
+JAKE MORENO, 21
+  Already locked: lean, dark tousled hair, tired eyes
+  [ ] Skin tone: ________
+  [ ] Face shape and jaw: ________
+  [ ] Eye color and eye shape: ________
+  [ ] Brows and nose: ________
+  [ ] Marks, scars or none: ________
+  [ ] Stubble or clean-shaven: ________
+
+ADRIAN VALE, 23
+  Already locked: composed, clean-cut short hair
+  [ ] Skin tone: ________
+  [ ] Face shape and jaw: ________
+  [ ] Eye color and eye shape: ________
+  [ ] Brows and nose: ________
+  [ ] Marks, scars or none: ________
+  [ ] Hair color: ________
+  [ ] Exact haircut: ________
+
+HAN JI-HO, 22
+  Already locked: short black hair
+  [ ] Skin tone: ________
+  [ ] Face shape and jaw: ________
+  [ ] Eye color and eye shape: ________
+  [ ] Brows and nose: ________
+  [ ] Marks, scars or none: ________
+  [ ] Fringe or forehead visible: ________
+
+RUDRANI VARMA, 19
+  Already locked: expressive face, dark hair tied back
+  [ ] Skin tone: ________
+  [ ] Face shape and jaw: ________
+  [ ] Eye color and eye shape: ________
+  [ ] Brows and nose: ________
+  [ ] Marks, scars or none: ________
+  [ ] Hair tied as braid, bun or ponytail: ________
+  [ ] Any jewelry or bindi, or none: ________
+
+MARCUS COLE, 30s
+  Already locked: unhurried, neat short hair
+  [ ] Skin tone: ________
+  [ ] Face shape and jaw: ________
+  [ ] Eye color and eye shape: ________
+  [ ] Brows and nose: ________
+  [ ] Marks, scars or none: ________
+  [ ] Exact age (early, mid or late 30s): ________
+  [ ] Hair color: ________
+  [ ] Facial hair or clean-shaven: ________
+
+B. OTHER FACES: OPEN, BUT PROMPTS WORK AS WRITTEN
+If you leave these open, the image model will choose. Your approval of a FACE
+image then settles them.
+  [ ] KRON: eye color; how lion-like against human; number and position of scars
+  [ ] K'darr: eye color; hair or bald; visible age
+  [ ] Jioraa: face shape; visible age
+  [ ] Vaelen: skin tone; face shape; clean-shaven or bearded
+  [ ] Rygor: skin tone; eye color; face shape; hair on his head
+  [ ] Child: skin tone; face shape
+  K'rolak has no visible face, so nothing is open.
+
+C. [NEW] PROPOSALS THAT NEED A YES OR NO
+  [ ] KRON's vein map, so each color always sits in the same place:
+      crimson red = collarbone; cobalt blue = left arm; pure white = throat;
+      emerald green = right arm; radiant gold = brow
+  [ ] Height order: K'darr tallest, then KRON, then K'rolak at eight feet
+  [ ] Each character's PROPORTIONS line
+  [ ] Costume details beyond the APPEARANCE line, such as footwear:
+      Jake and Ji-ho barefoot, Rudrani in flat sandals, Marcus in dark socks
+  [ ] Color values in each PALETTE line
+  [ ] Weapon details marked [NEW] in Part 3
+
+D. STILL PENDING FROM PHASE 1
+  [ ] Vale Estate's location (affects its windows and architecture)
+  [ ] Voice casting
+  [ ] End-credit names
+
+==============================================================================
+PART 2 - CHARACTERS
+==============================================================================
+
+------------------------------------------------------------------------------
+KRON   (shots 03, 04, 05, 06, 11)
+------------------------------------------------------------------------------
+STATUS: Usable as written. See Part 1 for open choices.
+
+APPEARANCE [LOCKED]
+  KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon.
+PROPORTIONS
+  [NEW] About eight heads tall, very wide shoulders, thick neck and forearms, massive hands.
+PALETTE
+  [NEW values] Mane #7A1020. Skin #4A3A34. War-wrap #7D7B78. Belt #24262A. Veins: #C1122F, #1746B0, #FFFFFF, #119955, #F2B51D.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Sleeveless ash-grey war-wrap, black-iron belt, bare arms. No cape, armor plates or jewelry.
+NEVER
+  A weapon in his hands; a full animal head on a human body; bright glowing veins at rest; more or fewer than five veins.
+STORY STATES (not part of the neutral reference)
+  Veins blaze, then go dark one by one; mane falls still (shot 06). Translucent in glass (shot 11).
+
+PROMPT - FULL BODY
+Save as: bible/ref_kron_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Costume: Sleeveless ash-grey war-wrap, black-iron belt, bare arms. No cape, armor plates or jewelry. About eight heads tall, very wide shoulders, thick neck and forearms, massive hands. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_kron_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Costume: Sleeveless ash-grey war-wrap, black-iron belt, bare arms. No cape, armor plates or jewelry. About eight heads tall, very wide shoulders, thick neck and forearms, massive hands. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_kron_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Costume: Sleeveless ash-grey war-wrap, black-iron belt, bare arms. No cape, armor plates or jewelry. About eight heads tall, very wide shoulders, thick neck and forearms, massive hands. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_kron_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Costume: Sleeveless ash-grey war-wrap, black-iron belt, bare arms. No cape, armor plates or jewelry. About eight heads tall, very wide shoulders, thick neck and forearms, massive hands. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_kron_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Costume: Sleeveless ash-grey war-wrap, black-iron belt, bare arms. No cape, armor plates or jewelry. About eight heads tall, very wide shoulders, thick neck and forearms, massive hands. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: calm resolve, compassion with softened eyes, wide-eyed shock. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+K'DARR   (shots 03, 04, 05)
+------------------------------------------------------------------------------
+STATUS: Usable as written. See Part 1 for open choices.
+
+APPEARANCE [LOCKED]
+  K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes.
+PROPORTIONS
+  [NEW] About nine heads tall, very long narrow limbs, small head, sharp shoulders.
+PALETTE
+  [NEW values] Skin #B9B7B2. Robes #0E0F13 with #2A2C35 edge light. No elemental color.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Floor-length robes of dark cloth with frayed, smoke-like edges. No crown, no visible armor.
+NEVER
+  Bulky muscles; glowing eyes; glowing robes; any elemental color.
+STORY STATES (not part of the neutral reference)
+  Pure silhouette during the strike (shot 05). The scepter is a separate sheet in Part 3.
+
+PROMPT - FULL BODY
+Save as: bible/ref_kdarr_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes. Costume: Floor-length robes of dark cloth with frayed, smoke-like edges. No crown, no visible armor. About nine heads tall, very long narrow limbs, small head, sharp shoulders. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_kdarr_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes. Costume: Floor-length robes of dark cloth with frayed, smoke-like edges. No crown, no visible armor. About nine heads tall, very long narrow limbs, small head, sharp shoulders. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_kdarr_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes. Costume: Floor-length robes of dark cloth with frayed, smoke-like edges. No crown, no visible armor. About nine heads tall, very long narrow limbs, small head, sharp shoulders. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_kdarr_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes. Costume: Floor-length robes of dark cloth with frayed, smoke-like edges. No crown, no visible armor. About nine heads tall, very long narrow limbs, small head, sharp shoulders. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_kdarr_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes. Costume: Floor-length robes of dark cloth with frayed, smoke-like edges. No crown, no visible armor. About nine heads tall, very long narrow limbs, small head, sharp shoulders. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: cold stillness, feigned defeat with lowered eyes, quiet triumph with a very slight smile. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+JIORAA   (shots 02)
+------------------------------------------------------------------------------
+STATUS: Usable as written. See Part 1 for open choices.
+
+APPEARANCE [LOCKED]
+  Jioraa, slight build, pale skin, luminous milky-white eyes with no visible pupils, long straight ash-white hair, plain pale-grey gown.
+PROPORTIONS
+  [NEW] About seven heads tall, narrow shoulders, slender hands.
+PALETTE
+  [NEW values] Skin #E6DEDA. Hair #DADCDD. Gown #A9ADB2. Eyes #F4F7FA.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Plain floor-length pale-grey gown, long sleeves, no ornament.
+NEVER
+  Visible pupils or irises; jewelry; elemental color.
+STORY STATES (not part of the neutral reference)
+  Always kneels on screen; one tear freezes (shot 02).
+
+PROMPT - FULL BODY
+Save as: bible/ref_jioraa_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jioraa, slight build, pale skin, luminous milky-white eyes with no visible pupils, long straight ash-white hair, plain pale-grey gown. Costume: Plain floor-length pale-grey gown, long sleeves, no ornament. About seven heads tall, narrow shoulders, slender hands. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_jioraa_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jioraa, slight build, pale skin, luminous milky-white eyes with no visible pupils, long straight ash-white hair, plain pale-grey gown. Costume: Plain floor-length pale-grey gown, long sleeves, no ornament. About seven heads tall, narrow shoulders, slender hands. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_jioraa_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jioraa, slight build, pale skin, luminous milky-white eyes with no visible pupils, long straight ash-white hair, plain pale-grey gown. Costume: Plain floor-length pale-grey gown, long sleeves, no ornament. About seven heads tall, narrow shoulders, slender hands. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_jioraa_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jioraa, slight build, pale skin, luminous milky-white eyes with no visible pupils, long straight ash-white hair, plain pale-grey gown. Costume: Plain floor-length pale-grey gown, long sleeves, no ornament. About seven heads tall, narrow shoulders, slender hands. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_jioraa_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jioraa, slight build, pale skin, luminous milky-white eyes with no visible pupils, long straight ash-white hair, plain pale-grey gown. Costume: Plain floor-length pale-grey gown, long sleeves, no ornament. About seven heads tall, narrow shoulders, slender hands. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: distant calm, hesitation with parted lips, grief held in with no tears. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+K'ROLAK   (shots 01)
+------------------------------------------------------------------------------
+STATUS: Usable as written.
+
+APPEARANCE [LOCKED]
+  K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective.
+PROPORTIONS
+  [NEW] Broad, heavy lower body, gauntlets as wide as his helm.
+PALETTE
+  [NEW values] Armor #2B2D31 with #5A5F66 worn edges. No other color.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem.
+NEVER
+  Eye slits, a visor, a visible face, glowing parts, a weapon.
+STORY STATES (not part of the neutral reference)
+  None.
+
+PROMPT - FULL BODY
+Save as: bible/ref_krolak_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Costume: Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem. Broad, heavy lower body, gauntlets as wide as his helm. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_krolak_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Costume: Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem. Broad, heavy lower body, gauntlets as wide as his helm. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_krolak_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Costume: Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem. Broad, heavy lower body, gauntlets as wide as his helm. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_krolak_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Costume: Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem. Broad, heavy lower body, gauntlets as wide as his helm. Close-up of the smooth featureless helm and shoulders, three-quarter view, showing that it has no eye slits, seams or openings. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - GUARD POSE
+Save as: bible/ref_krolak_guard_pose.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Costume: Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem. Broad, heavy lower body, gauntlets as wide as his helm. Full body, front view, arms crossed in front of the chest like a closed gate, showing both gauntlets clearly. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+VAELEN   (shots 01)
+------------------------------------------------------------------------------
+STATUS: Usable as written. See Part 1 for open choices.
+
+APPEARANCE [LOCKED]
+  Vaelen, a lean older man with a bronze blindfold, shaved head and long slate-grey coat.
+PROPORTIONS
+  [NEW] About seven and a half heads tall, narrow frame, long fingers.
+PALETTE
+  [NEW values] Blindfold #9A6A35. Coat #59626B. Iron filings #3A3C40.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Opaque bronze blindfold, plain high-collared slate-grey coat to the ankles.
+NEVER
+  Visible eyes; hair; a cane; elemental color.
+STORY STATES (not part of the neutral reference)
+  Iron filings float around his raised hand; see Part 3.
+
+PROMPT - FULL BODY
+Save as: bible/ref_vaelen_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Vaelen, a lean older man with a bronze blindfold, shaved head and long slate-grey coat. Costume: Opaque bronze blindfold, plain high-collared slate-grey coat to the ankles. About seven and a half heads tall, narrow frame, long fingers. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_vaelen_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Vaelen, a lean older man with a bronze blindfold, shaved head and long slate-grey coat. Costume: Opaque bronze blindfold, plain high-collared slate-grey coat to the ankles. About seven and a half heads tall, narrow frame, long fingers. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_vaelen_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Vaelen, a lean older man with a bronze blindfold, shaved head and long slate-grey coat. Costume: Opaque bronze blindfold, plain high-collared slate-grey coat to the ankles. About seven and a half heads tall, narrow frame, long fingers. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_vaelen_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Vaelen, a lean older man with a bronze blindfold, shaved head and long slate-grey coat. Costume: Opaque bronze blindfold, plain high-collared slate-grey coat to the ankles. About seven and a half heads tall, narrow frame, long fingers. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_vaelen_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Vaelen, a lean older man with a bronze blindfold, shaved head and long slate-grey coat. Costume: Opaque bronze blindfold, plain high-collared slate-grey coat to the ankles. About seven and a half heads tall, narrow frame, long fingers. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: listening with head tilted, certainty with a still mouth, faint sorrow. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+RYGOR   (shots 01)
+------------------------------------------------------------------------------
+STATUS: Usable as written. See Part 1 for open choices.
+
+APPEARANCE [LOCKED]
+  Rygor, a broad heavy-shouldered man with a short iron-grey beard and dark leather harness.
+PROPORTIONS
+  [NEW] About seven and a half heads tall, thick torso and arms.
+PALETTE
+  [NEW values] Beard #7B7F83. Harness #3A2A22. Shirt and trousers #2E3033.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Dark leather chest harness over a plain dark shirt, dark trousers and boots.
+NEVER
+  A long beard; a helmet; ornate armor; elemental color.
+STORY STATES (not part of the neutral reference)
+  Axe chain is wrapped around his left forearm; see Part 3.
+
+PROMPT - FULL BODY
+Save as: bible/ref_rygor_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rygor, a broad heavy-shouldered man with a short iron-grey beard and dark leather harness. Costume: Dark leather chest harness over a plain dark shirt, dark trousers and boots. About seven and a half heads tall, thick torso and arms. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_rygor_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rygor, a broad heavy-shouldered man with a short iron-grey beard and dark leather harness. Costume: Dark leather chest harness over a plain dark shirt, dark trousers and boots. About seven and a half heads tall, thick torso and arms. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_rygor_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rygor, a broad heavy-shouldered man with a short iron-grey beard and dark leather harness. Costume: Dark leather chest harness over a plain dark shirt, dark trousers and boots. About seven and a half heads tall, thick torso and arms. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_rygor_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rygor, a broad heavy-shouldered man with a short iron-grey beard and dark leather harness. Costume: Dark leather chest harness over a plain dark shirt, dark trousers and boots. About seven and a half heads tall, thick torso and arms. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_rygor_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rygor, a broad heavy-shouldered man with a short iron-grey beard and dark leather harness. Costume: Dark leather chest harness over a plain dark shirt, dark trousers and boots. About seven and a half heads tall, thick torso and arms. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: guarded, grim impatience, unease. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+JAKE MORENO   (shots 07)
+------------------------------------------------------------------------------
+STATUS: BLOCKED until the bracketed facial decisions are filled in.
+
+APPEARANCE [LOCKED]
+  Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers.
+PROPORTIONS
+  [NEW] Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders.
+PALETTE
+  [NEW values] Hoodie #8A8D91. T-shirt #B4B6B8. Joggers #2C2E33. Skin and eyes: undecided.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. [NEW] Barefoot.
+NEVER
+  A jacket, logos, burns on skin or cloth.
+STORY STATES (not part of the neutral reference)
+  Crimson red light from the hilt; steam off his sleeves (shot 07).
+
+PROMPT - FULL BODY
+Save as: bible/ref_jake_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers. [[JAKE FACE: insert your approved Part 1 decisions]]. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_jake_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers. [[JAKE FACE: insert your approved Part 1 decisions]]. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_jake_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers. [[JAKE FACE: insert your approved Part 1 decisions]]. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_jake_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers. [[JAKE FACE: insert your approved Part 1 decisions]]. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_jake_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers. [[JAKE FACE: insert your approved Part 1 decisions]]. Costume: Unzipped grey hoodie, grey t-shirt, dark joggers. No logos or print. Barefoot. Natural adult proportions, about seven and a half heads tall, lean frame, slightly rounded shoulders. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: exhausted, startled awake, quietly resolved. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+ADRIAN VALE   (shots 08)
+------------------------------------------------------------------------------
+STATUS: BLOCKED until the bracketed facial decisions are filled in.
+
+APPEARANCE [LOCKED]
+  Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot.
+PROPORTIONS
+  [NEW] Natural adult proportions, about seven and a half heads tall, upright posture, slim build.
+PALETTE
+  [NEW values] Sleepwear #1B2438. Skin, hair and eyes: undecided.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern.
+NEVER
+  A robe, visible brand, jewelry.
+STORY STATES (not part of the neutral reference)
+  Cobalt blue light; wet at the hand and sleeve only (shot 08).
+
+PROMPT - FULL BODY
+Save as: bible/ref_adrian_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot. [[ADRIAN FACE: insert your approved Part 1 decisions]]. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_adrian_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot. [[ADRIAN FACE: insert your approved Part 1 decisions]]. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_adrian_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot. [[ADRIAN FACE: insert your approved Part 1 decisions]]. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_adrian_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot. [[ADRIAN FACE: insert your approved Part 1 decisions]]. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_adrian_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot. [[ADRIAN FACE: insert your approved Part 1 decisions]]. Costume: Plain dark navy long-sleeved pajama shirt and trousers, barefoot. No monogram or pattern. Natural adult proportions, about seven and a half heads tall, upright posture, slim build. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: composed, held-back wonder, patient focus. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+HAN JI-HO   (shots 09)
+------------------------------------------------------------------------------
+STATUS: BLOCKED until the bracketed facial decisions are filled in.
+
+APPEARANCE [LOCKED]
+  Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers.
+PROPORTIONS
+  [NEW] Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet.
+PALETTE
+  [NEW values] Shirt #EDEDEB. Sleeves and trousers #84888D. Hair #15161A. Skin and eyes: undecided.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  White shirt with grey sleeves, grey trousers. [NEW] Barefoot. No belt, badge or lettering.
+NEVER
+  An all-white uniform, a headband, logos.
+STORY STATES (not part of the neutral reference)
+  Emerald green edge light from the wind (shot 09).
+
+PROMPT - FULL BODY
+Save as: bible/ref_jiho_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers. [[JI-HO FACE: insert your approved Part 1 decisions]]. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_jiho_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers. [[JI-HO FACE: insert your approved Part 1 decisions]]. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_jiho_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers. [[JI-HO FACE: insert your approved Part 1 decisions]]. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_jiho_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers. [[JI-HO FACE: insert your approved Part 1 decisions]]. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_jiho_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers. [[JI-HO FACE: insert your approved Part 1 decisions]]. Costume: White shirt with grey sleeves, grey trousers. Barefoot. No belt, badge or lettering. Natural adult proportions, about seven and a half heads tall, defined shoulders, light on his feet. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: focused, alarmed for someone else, calm relief. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+RUDRANI VARMA   (shots 10)
+------------------------------------------------------------------------------
+STATUS: BLOCKED until the bracketed facial decisions are filled in.
+
+APPEARANCE [LOCKED]
+  Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas.
+PROPORTIONS
+  [NEW] Natural adult proportions, about seven and a half heads tall, average build, strong stance.
+PALETTE
+  [NEW values] Kurta #E9DFC8. Pyjamas #8C8F94. Skin and eyes: undecided.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Plain knee-length cream cotton kurta, loose grey pyjamas. [NEW] Flat house sandals. No embroidery.
+NEVER
+  Formal or festive clothing, armor, loose untied hair.
+STORY STATES (not part of the neutral reference)
+  Radiant gold light and dust (shot 10).
+
+PROMPT - FULL BODY
+Save as: bible/ref_rudrani_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas. [[RUDRANI FACE: insert your approved Part 1 decisions]]. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_rudrani_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas. [[RUDRANI FACE: insert your approved Part 1 decisions]]. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_rudrani_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas. [[RUDRANI FACE: insert your approved Part 1 decisions]]. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_rudrani_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas. [[RUDRANI FACE: insert your approved Part 1 decisions]]. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_rudrani_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas. [[RUDRANI FACE: insert your approved Part 1 decisions]]. Costume: Plain knee-length cream cotton kurta, loose grey pyjamas. Flat house sandals. No embroidery. Natural adult proportions, about seven and a half heads tall, average build, strong stance. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: startled, straining with clenched teeth, horrified concern. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+MARCUS COLE   (shots 11)
+------------------------------------------------------------------------------
+STATUS: BLOCKED until the bracketed facial decisions are filled in.
+
+APPEARANCE [LOCKED]
+  Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers.
+PROPORTIONS
+  [NEW] Natural adult proportions, about seven and a half heads tall, relaxed, settled posture.
+PALETTE
+  [NEW values] Cardigan #2F3238. Shirt #F0EFEB. Trousers #26282C. Skin, hair and eyes: undecided.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Buttoned dark cardigan, white collared shirt with no tie, dark trousers. [NEW] Dark socks, no shoes.
+NEVER
+  A trench coat, hat, badge, gun or tie.
+STORY STATES (not part of the neutral reference)
+  Stark white light from the javelin (shot 11).
+
+PROMPT - FULL BODY
+Save as: bible/ref_marcus_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. [[MARCUS FACE: insert your approved Part 1 decisions]]. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_marcus_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. [[MARCUS FACE: insert your approved Part 1 decisions]]. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_marcus_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. [[MARCUS FACE: insert your approved Part 1 decisions]]. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_marcus_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. [[MARCUS FACE: insert your approved Part 1 decisions]]. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_marcus_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. [[MARCUS FACE: insert your approved Part 1 decisions]]. Costume: Buttoned dark cardigan, white collared shirt with no tie, dark trousers. Dark socks, no shoes. Natural adult proportions, about seven and a half heads tall, relaxed, settled posture. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: mild attention, quiet surprise, gentle compassion. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+CHILD APPARITION   (shots 04, 05)
+------------------------------------------------------------------------------
+STATUS: Usable as written. See Part 1 for open choices.
+
+APPEARANCE [LOCKED]
+  a child of about seven with short dark hair, ordinary dark brown eyes and a simple torn ash-grey tunic, barefoot.
+PROPORTIONS
+  [NEW] Natural proportions for a seven-year-old, about six heads tall.
+PALETTE
+  [NEW values] Hair #211C1C. Eyes #3B2618. Tunic #8B8985.
+COSTUME LOCK (details beyond APPEARANCE are [NEW])
+  Knee-length ash-grey tunic with full sleeves, torn only at the hem, barefoot.
+NEVER
+  Injuries, blood, glowing skin, any hint of identity beyond the eyes.
+STORY STATES (not part of the neutral reference)
+  Eyes turn luminous milky white, matching Jioraa; dissolves into ash (shot 05).
+
+PROMPT - FULL BODY
+Save as: bible/ref_child_full_body.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: a child of about seven with short dark hair, ordinary dark brown eyes and a simple torn ash-grey tunic, barefoot. Costume: Knee-length ash-grey tunic with full sleeves, torn only at the hem, barefoot. Natural proportions for a seven-year-old, about six heads tall. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - BACK
+Save as: bible/ref_child_back.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: a child of about seven with short dark hair, ordinary dark brown eyes and a simple torn ash-grey tunic, barefoot. Costume: Knee-length ash-grey tunic with full sleeves, torn only at the hem, barefoot. Natural proportions for a seven-year-old, about six heads tall. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - PROFILE
+Save as: bible/ref_child_profile.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: a child of about seven with short dark hair, ordinary dark brown eyes and a simple torn ash-grey tunic, barefoot. Costume: Knee-length ash-grey tunic with full sleeves, torn only at the hem, barefoot. Natural proportions for a seven-year-old, about six heads tall. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - FACE
+Save as: bible/ref_child_face.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: a child of about seven with short dark hair, ordinary dark brown eyes and a simple torn ash-grey tunic, barefoot. Costume: Knee-length ash-grey tunic with full sleeves, torn only at the hem, barefoot. Natural proportions for a seven-year-old, about six heads tall. Head and shoulders close-up, front view, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+PROMPT - EXPRESSIONS
+Save as: bible/ref_child_expressions.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: a child of about seven with short dark hair, ordinary dark brown eyes and a simple torn ash-grey tunic, barefoot. Costume: Knee-length ash-grey tunic with full sleeves, torn only at the hem, barefoot. Natural proportions for a seven-year-old, about six heads tall. Three separate head-and-shoulders studies of the same person in one row, equal size, identical features and hair: neutral, crying with a crumpled face, suddenly calm and still. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+ANONYMOUS TRAINING PARTNER (shot 09): no reference sheet. Plain all-white training
+uniform, seen only from behind, face never visible.
+
+==============================================================================
+PART 3 - WEAPONS AND OBJECTS
+==============================================================================
+
+------------------------------------------------------------------------------
+SCEPTER OF DARKNESS (K'darr)
+------------------------------------------------------------------------------
+LOCKED: A tall black staff whose tip absorbs surrounding light.
+[NEW]: Taller than KRON; one long thin shaft; the tip is a plain narrow point. The air around the tip is darker, with no glow.
+
+PROMPT
+Save as: bible/ref_weapon_scepter.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A tall black staff whose tip absorbs surrounding light. Taller than KRON; one long thin shaft; the tip is a plain narrow point. The air around the tip is darker, with no glow. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+CHAINED AXE (Rygor)
+------------------------------------------------------------------------------
+LOCKED: A heavy axe with a chain attached.
+[NEW]: Single broad iron blade, dark wooden haft as long as an arm, plain iron chain fixed to the end of the haft.
+
+PROMPT
+Save as: bible/ref_weapon_axe.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A heavy axe with a chain attached. Single broad iron blade, dark wooden haft as long as an arm, plain iron chain fixed to the end of the haft. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+IRON FILINGS (Vaelen)
+------------------------------------------------------------------------------
+LOCKED: A few floating iron filings.
+[NEW]: About twenty small dark slivers in a loose ring as wide as a hand; no glow. Show the filings only.
+
+PROMPT
+Save as: bible/ref_weapon_filings.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A few floating iron filings. About twenty small dark slivers in a loose ring as wide as a hand; no glow. Show the filings only. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+BROADSWORD (Jake)
+------------------------------------------------------------------------------
+LOCKED: A straight broadsword with churning molten lava inside its hilt.
+[NEW]: Plain steel double-edged blade, dark iron crossguard; crimson red lava visible through narrow openings in the grip. No lava on the blade.
+
+PROMPT
+Save as: bible/ref_weapon_broadsword.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A straight broadsword with churning molten lava inside its hilt. Plain steel double-edged blade, dark iron crossguard; crimson red lava visible through narrow openings in the grip. No lava on the blade. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+TRIDENT (Adrian)
+------------------------------------------------------------------------------
+LOCKED: A dark-metal trident.
+[NEW]: Three straight prongs, the center one slightly longer; smooth dark shaft slightly taller than a man; thin cobalt blue reflections.
+
+PROMPT
+Save as: bible/ref_weapon_trident.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A dark-metal trident. Three straight prongs, the center one slightly longer; smooth dark shaft slightly taller than a man; thin cobalt blue reflections. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+TWIN-PRONGED BLADE (Ji-ho)
+------------------------------------------------------------------------------
+LOCKED: A twin-pronged blade, two parallel steel prongs on a single grip.
+[NEW]: Two equal prongs as long as a forearm, dark wrapped grip, thin emerald green edge light. Exactly two prongs.
+
+PROMPT
+Save as: bible/ref_weapon_twin_blade.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A twin-pronged blade, two parallel steel prongs on a single grip. Two equal prongs as long as a forearm, dark wrapped grip, thin emerald green edge light. Exactly two prongs. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+PAIR OF HAMMERS (Rudrani)
+------------------------------------------------------------------------------
+LOCKED: Two massive long-handled hammers.
+[NEW]: Identical pair; handles as long as a leg; blunt square dark-metal heads as wide as her shoulders; a thin radiant gold seam in each head.
+
+PROMPT
+Save as: bible/ref_weapon_hammers.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: Two massive long-handled hammers. Identical pair; handles as long as a leg; blunt square dark-metal heads as wide as her shoulders; a thin radiant gold seam in each head. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+JAVELIN OF LIGHT (Marcus)
+------------------------------------------------------------------------------
+LOCKED: A javelin of pure white light.
+[NEW]: A straight, slim, smooth shaft of solid white light as tall as a man, pointed at one end; crisp edges, no sparks, no other color.
+
+PROMPT
+Save as: bible/ref_weapon_javelin.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A javelin of pure white light. A straight, slim, smooth shaft of solid white light as tall as a man, pointed at one end; crisp edges, no sparks, no other color. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+ELEMENTAL COLOR KEY (use the same five values everywhere)
+  Jake crimson red #C1122F | Adrian cobalt blue #1746B0 | Ji-ho emerald green #119955
+  Rudrani radiant gold #F2B51D | Marcus pure white #FFFFFF
+
+==============================================================================
+PART 4 - ENVIRONMENTS
+==============================================================================
+
+Empty plates with no people. They fix layout and light for the shots listed.
+
+------------------------------------------------------------------------------
+FLAGSHIP DECK (shots 01)
+------------------------------------------------------------------------------
+
+PROMPT
+Save as: bible/ref_env_flagship.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: The obsidian deck of a deep-space flagship, black mirror-polished floor, tall viewports onto a desaturated slate-grey starfield, cold low light. A sealed circular dark-glass door in the center background. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+GLASS SANCTUM (shots 02)
+------------------------------------------------------------------------------
+
+PROMPT
+Save as: bible/ref_env_sanctum.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: A circular dark-glass sanctum etched with silver conduits, cold silver light running faintly through the etched lines, darkness beyond the glass. The conduits form concentric rings and straight spokes that meet at the center of the floor. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+GRAVEYARD WORLD RIDGE (shots 03-06)
+------------------------------------------------------------------------------
+NOTE: A tiny pale-blue Earth is visible only in shot 06.
+
+PROMPT
+Save as: bible/ref_env_ridge.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Wide side view along the ridge, open flat ash in the foreground, the moon large and upper right, its chasm roughly vertical. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+NEW YORK APARTMENT (shots 07)
+------------------------------------------------------------------------------
+NOTE: The plate shows warm light only. Fire belongs to the shot.
+
+PROMPT
+Save as: bible/ref_env_nyc.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: A small dark New York City apartment at night, one warm amber lamp. Front door at frame left, couch in the center, plain shared wall at frame right. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+VALE ESTATE BEDROOM (shots 08)
+------------------------------------------------------------------------------
+NOTE: LOCATION PENDING. Keep the windows dark and the architecture unspecific until you decide.
+
+PROMPT
+Save as: bible/ref_env_vale.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: A dark high-ceilinged bedroom in the old Vale Estate at night, cool silver-blue light. Symmetrical room, bed and tall windows behind, clear bare floor in the center. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+SEOUL TRAINING HALL (shots 09)
+------------------------------------------------------------------------------
+NOTE: The shadow crossing the windows belongs to the shot.
+
+PROMPT
+Save as: bible/ref_env_seoul.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: A wooden-floored martial-arts training hall in Seoul, cool window light against warm interior practical lamps. Two climbing ropes hang from a high ceiling, tall windows behind, bright ordinary morning daylight. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+HYDERABAD LANE (shots 10)
+------------------------------------------------------------------------------
+NOTE: The shadow and the split wall belong to the shot.
+
+PROMPT
+Save as: bible/ref_env_hyderabad.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: A narrow lane outside a walled family compound in Hyderabad, dusty exterior light cut by car headlight glare. Plain compound wall at frame left, open lane in the center, one parked car facing camera at frame right, bright ordinary morning daylight. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+LONDON KITCHEN (shots 11)
+------------------------------------------------------------------------------
+NOTE: The vision and white light source belong to the shot.
+
+PROMPT
+Save as: bible/ref_env_london.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: A narrow London kitchen with a full-height glazed garden door, damp rain-streaked slate tones, dim ordinary kitchen light. Side view, open floor at frame left, the full-height glass door at frame right. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+EARTH FROM ORBIT (shots 12)
+------------------------------------------------------------------------------
+NOTE: The tear is a separate plate below.
+
+PROMPT
+Save as: bible/ref_env_orbit.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: High orbit far above Earth's North Pole, desaturated slate-grey space, a thin crescent of daylight on one side of the globe and night on the other. The globe fills the lower half of frame, empty space above it. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+------------------------------------------------------------------------------
+SPACE TEAR (shot 12)
+------------------------------------------------------------------------------
+
+PROMPT
+Save as: bible/ref_env_space_tear.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: an enormous jagged black tear in slate-grey space, darker than the space around it, stars extinguished along its edges, no colored glow. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters.
+
+==============================================================================
+PART 5 - WHICH REFERENCES EACH SHOT NEEDS
+==============================================================================
+
+  01  vaelen, rygor, krolak | axe, filings | flagship
+  02  jioraa | - | sanctum
+  03  kron, kdarr | scepter | ridge
+  04  kron, kdarr, child | scepter | ridge
+  05  kron, kdarr, child, jioraa (eyes only) | scepter | ridge
+  06  kron | - | ridge
+  07  jake | broadsword | nyc
+  08  adrian | trident | vale
+  09  jiho | twin_blade | seoul
+  10  rudrani | hammers | hyderabad
+  11  marcus, kron | javelin | london
+  12  - | - | orbit, space_tear
+
+After you decide the Earth characters' faces and the [NEW] proposals, add those traits to the locks in
+bible/continuity.md and to shotlist.json, then re-export prompts/ so that shots
+07-11 carry the same faces.

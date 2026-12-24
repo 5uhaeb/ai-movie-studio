@@ -54,7 +54,7 @@ A bone-white moon, cracked wide enough to hold a sea. Beneath it, KRON and K'DAR
 
 K'darr lunges. KRON steps *into* it and knocks the scepter aside with a bare forearm.
 
-Impact. Stillness.
+Impact: a one-frame accent, then stillness. Twelve frames in all.
 
 The deflected tip drives into the ash. K'darr does not let go. One open palm on his shoulder takes the conqueror down to one knee, his hand still on the planted staff.
 

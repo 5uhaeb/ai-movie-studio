@@ -10,8 +10,8 @@
   "end_credits_duration_sec": 3.5,
   "transition_overlap_total_sec": 1.0,
   "estimated_final_duration_sec": 103.0,
-  "approval_status": "pending",
-  "revision": 2,
+  "approval_status": "phase_1_approved",
+  "revision": 3,
   "opening_title_after": "shot_02",
   "post_captions": [
     {
@@ -175,7 +175,7 @@
       "lighting": "Hard bone-white moonlight from behind, long black shadows, the air darkened around the scepter tip.",
       "voiceover_text": "",
       "dialogue": [],
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall black staff whose tip absorbs surrounding light. Shot: Wide two-shot in profile. KRON stands frame left facing right, K'darr frame right facing left, the split moon large behind them. Camera: Slow lateral track to the right, settling into a hold. Action over 9 seconds: 0-2.5s: Stillness. KRON and K'darr face each other across drifting ash, K'darr leveling the scepter with both hands. 2.5-4.5s: K'darr lunges; KRON steps in and knocks the staff aside with his bare forearm. 4.5-5s: Everything holds for a single high-contrast impact frame. 5-6.5s: The deflected scepter tip drives into the ash at far frame right; K'darr keeps hold of the staff. 6.5-9s: KRON's open palm presses K'darr's shoulder down until he drops to one knee, one hand still on the planted staff; ash settles. Lighting: Hard bone-white moonlight from behind, long black shadows, the air darkened around the scepter tip. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall black staff whose tip absorbs surrounding light. Shot: Wide two-shot in profile. KRON stands frame left facing right, K'darr frame right facing left, the split moon large behind them. Camera: Slow lateral track to the right, settling into a hold. Action over 9 seconds: 0-2.5s: Stillness. KRON and K'darr face each other across drifting ash, K'darr leveling the scepter with both hands. 2.5-4.5s: K'darr lunges; KRON steps in and knocks the staff aside with his bare forearm. 4.5-5s: A one-frame high-contrast impact accent opens a 12-frame reaction hold at 24fps; both figures stay locked in the contact pose. 5-6.5s: The deflected scepter tip drives into the ash at far frame right; K'darr keeps hold of the staff. 6.5-9s: KRON's open palm presses K'darr's shoulder down until he drops to one knee, one hand still on the planted staff; ash settles. Lighting: Hard bone-white moonlight from behind, long black shadows, the air darkened around the scepter tip. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "KRON",
         "K'darr"
@@ -196,7 +196,7 @@
         {
           "start_sec": 4.5,
           "end_sec": 5,
-          "action": "Everything holds for a single high-contrast impact frame."
+          "action": "A one-frame high-contrast impact accent opens a 12-frame reaction hold at 24fps; both figures stay locked in the contact pose."
         },
         {
           "start_sec": 5,
@@ -209,7 +209,7 @@
           "action": "KRON's open palm presses K'darr's shoulder down until he drops to one knee, one hand still on the planted staff; ash settles."
         }
       ],
-      "sound_design_notes": "Ash wind, then a hard drop to silence before the strike. One dry thunder crack on the impact frame, a low bass tail, the scepter tip biting into ash.",
+      "sound_design_notes": "Ash wind, then a hard drop to silence before the strike. One dry thunder crack on the one-frame impact accent, a low bass tail through the 12-frame hold, the scepter tip biting into ash.",
       "continuity_checks": [
         "KRON frame left, K'darr frame right.",
         "KRON never grips or holds the scepter.",
@@ -351,7 +351,78 @@
         "KRON: kneeling pose, shock expression",
         "K'darr: rising with scepter, silhouette"
       ],
-      "expected_clip_path": "raw_clips/shot_05.mp4"
+      "expected_clip_path": "raw_clips/shot_05.mp4",
+      "optional_split": {
+        "use": "Optional fallback. Use only if shot_05 cannot be generated as one clip.",
+        "split_at_sec": 4.5,
+        "total_duration_sec": 9,
+        "join": "Hard match cut on the shared join pose; no overlap, no change to the 9-second editorial shot.",
+        "segments": [
+          {
+            "segment_id": "shot_05a",
+            "parent_start_sec": 0,
+            "parent_end_sec": 4.5,
+            "duration_sec": 4.5,
+            "characters": [
+              "KRON",
+              "K'darr",
+              "Child apparition"
+            ],
+            "opening_pose": "KRON is on his left knee in three-quarter view facing left, right arm beginning to extend toward the child. K'darr is on one knee, right hand on the Scepter of Darkness planted tip-down in the ash.",
+            "closing_pose": "KRON is at frame center on his left knee in three-quarter view facing left, right arm extended with open palm over empty ground, head tilted slightly down. K'darr is a staff's length behind him at frame right, on one knee, right hand on the Scepter of Darkness planted tip-down in the ash. The split moon is behind them, upper right. The last ash settles.",
+            "action_beats": [
+              {
+                "start_sec": 0,
+                "end_sec": 2,
+                "action": "KRON, on one knee, reaches an open hand toward the child."
+              },
+              {
+                "start_sec": 2,
+                "end_sec": 3.5,
+                "action": "The child's dark brown eyes turn luminous milky white; it stops crying."
+              },
+              {
+                "start_sec": 3.5,
+                "end_sec": 4.5,
+                "action": "The child dissolves completely into falling ash; KRON's hand hangs over empty ground."
+              }
+            ],
+            "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall black staff whose tip absorbs surrounding light. Character: a crying child of about seven with short dark hair and a simple torn ash-grey tunic, barefoot. Shot: Low-angle deep-focus medium. KRON is at frame center facing left, the child is in the foreground at frame left with its face visible, K'darr is a staff's length behind KRON at frame right. Camera: Slow, even push-in toward KRON along a straight line, at a constant low height and lens. Opening pose: KRON is on his left knee in three-quarter view facing left, right arm beginning to extend toward the child. K'darr is on one knee, right hand on the Scepter of Darkness planted tip-down in the ash. Action over 4.5 seconds: 0-2s: KRON, on one knee, reaches an open hand toward the child. 2-3.5s: The child's dark brown eyes turn luminous milky white; it stops crying. 3.5-4.5s: The child dissolves completely into falling ash; KRON's hand hangs over empty ground. Closing pose: KRON is at frame center on his left knee in three-quarter view facing left, right arm extended with open palm over empty ground, head tilted slightly down. K'darr is a staff's length behind him at frame right, on one knee, right hand on the Scepter of Darkness planted tip-down in the ash. The split moon is behind them, upper right. The last ash settles. Lighting: Bone-white moonlight from behind, faint pulsing glow from the veins. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+            "expected_clip_path": "raw_clips/shot_05a.mp4"
+          },
+          {
+            "segment_id": "shot_05b",
+            "parent_start_sec": 4.5,
+            "parent_end_sec": 9,
+            "duration_sec": 4.5,
+            "characters": [
+              "KRON",
+              "K'darr"
+            ],
+            "opening_pose": "KRON is at frame center on his left knee in three-quarter view facing left, right arm extended with open palm over empty ground, head tilted slightly down. K'darr is a staff's length behind him at frame right, on one knee, right hand on the Scepter of Darkness planted tip-down in the ash. The split moon is behind them, upper right. The last ash settles.",
+            "closing_pose": "KRON remains on his left knee at frame center, eyes wide, veins nearly dark. K'darr stands behind him at frame right as a dark silhouette.",
+            "action_beats": [
+              {
+                "start_sec": 0.0,
+                "end_sec": 1.5,
+                "action": "Behind KRON, within the staff's reach, K'darr rises to full height and draws the scepter tip out of the ash."
+              },
+              {
+                "start_sec": 1.5,
+                "end_sec": 2.5,
+                "action": "Two adult silhouettes only: K'darr's staff drives forward behind KRON; one held impact frame, contact hidden by KRON's mane."
+              },
+              {
+                "start_sec": 2.5,
+                "end_sec": 4.5,
+                "action": "KRON's eyes widen, his breath stops, his veins flicker and the moonlight around him goes out."
+              }
+            ],
+            "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall black staff whose tip absorbs surrounding light. Shot: Low-angle deep-focus medium. KRON is at frame center facing left, K'darr is a staff's length behind him at frame right, and the foreground at frame left is empty ash. Only these two adults are in frame. Restrained and non-graphic, no blood. Camera: Slow, even push-in toward KRON along a straight line, at a constant low height and lens, stopping dead on the strike at 1.5 seconds and holding. Opening pose: KRON is at frame center on his left knee in three-quarter view facing left, right arm extended with open palm over empty ground, head tilted slightly down. K'darr is a staff's length behind him at frame right, on one knee, right hand on the Scepter of Darkness planted tip-down in the ash. The split moon is behind them, upper right. The last ash settles. Action over 4.5 seconds: 0-1.5s: Behind KRON, within the staff's reach, K'darr rises to full height and draws the scepter tip out of the ash. 1.5-2.5s: Two adult silhouettes only: K'darr's staff drives forward behind KRON; one held impact frame, contact hidden by KRON's mane. 2.5-4.5s: KRON's eyes widen, his breath stops, his veins flicker and the moonlight around him goes out. Closing pose: KRON remains on his left knee at frame center, eyes wide, veins nearly dark. K'darr stands behind him at frame right as a dark silhouette. Lighting: Bone-white moonlight that drains away as the scepter nears; the strike is a stark black-and-white silhouette; then KRON's vein light gutters. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+            "expected_clip_path": "raw_clips/shot_05b.mp4"
+          }
+        ]
+      }
     },
     {
       "shot_id": "shot_06",

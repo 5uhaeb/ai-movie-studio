@@ -1,8 +1,22 @@
 # Checkpoint
 
-**Status: AWAITING_PHASE_1_APPROVAL**
+**Status: AWAITING_CHARACTER_REFERENCE_APPROVAL**
 
-Nothing has been generated, submitted, rendered or spent. Phase 1 is saved for preservation on branch `claude/kron-ep01-phase1`, not merged and with no pull request.
+- Phase 1: APPROVED by the director at commit `7be881f47ab5058dcc0199dac55dfec570eed3e6`.
+- Phase 2: text preparation complete. No reference image exists yet.
+- Nothing has been generated, submitted, rendered or spent. Work is on `claude/kron-ep01-phase1` only: not merged, no pull request.
+
+## Phase 2 text files
+
+- `prompts/shot_01.txt` to `shot_12.txt`: paste-ready prompts, exported from `shotlist.json`.
+- `prompts/shot_05_split_optional.txt`: optional two-segment fallback, 4.5s + 4.5s.
+- `bible/char_refs.txt`: 78 separate reference prompts (12 characters, 8 weapons and objects, 10 environment plates) and the decision list. The 25 prompts for the five Earth characters are blocked until their facial decisions are filled in.
+
+## Phase 2 corrections
+
+- Shot 03 now describes a one-frame impact accent inside a 12-frame reaction hold at 24fps. Its duration is still 9s.
+- "02:00 UTC" confirmed as the only caption, unchanged.
+- Shots 05 and 10 still say "one held impact frame" inside a one-second beat. Left as approved; the director may want the same precision there.
 
 ## Completed files
 
@@ -11,15 +25,15 @@ Nothing has been generated, submitted, rendered or spent. Phase 1 is saved for p
 - `shotlist.json`: 12 shots, the editorial source of truth
 - `movie.json`: derived from `shotlist.json`; every asset is null
 - `production/brief.md`, `production/asset-register.csv` (header only), `production/checkpoint.md`
-- `production/validate_plan.py`: rebuilds `movie.json` and checks the plan
-- `.gitkeep` files in the empty `prompts/`, `raw_clips/`, `audio/` and `exports/` folders
+- `production/validate_plan.py`: rebuilds `movie.json` and `prompts/`, and checks the plan
+- `.gitkeep` files in `prompts/`, `raw_clips/`, `audio/` and `exports/` folders
 - Repository `.gitignore`: added rules for this project only
 
 ## Validation results
 
 - `python movie.py validate`: pass, "Valid manifest: 12 shots".
 - `python movie.py status`: 98 seconds, 12 shots, 12 missing assets (expected).
-- `python .../production/validate_plan.py`: pass. Covers JSON, IDs, fields, durations, beats, locks, power colors, shared pulse, caption, morning wording, betrayal order, dialogue timing, `movie.json` sync and runtime. Fourteen deliberately broken plans were all rejected.
+- `python .../production/validate_plan.py`: pass. Covers JSON, IDs, fields, durations, beats, locks, power colors, shared pulse, caption, morning wording, betrayal order, dialogue timing, `movie.json` sync and runtime. Also covers the exported prompts and the shot 05 split. Eighteen deliberately broken plans were all rejected.
 - Existing repository tests: 5 of 5 pass.
 - These checks test the plan, not how a video model will respond to it.
 
@@ -65,4 +79,7 @@ These do not block saving Phase 1. **Character references must be approved befor
 
 ## Next action after approval
 
-Phase 2: export `prompts/shot_01.txt` to `shot_12.txt` and `bible/char_refs.txt`. Do not start without explicit approval.
+1. Director fills in Part 1 of `bible/char_refs.txt` and accepts or changes the [NEW] proposals.
+2. Add the approved traits to the locks and shot prompts, then run `validate_plan.py --sync`.
+3. Director generates and approves the character references.
+4. Only then are narrative clips generated. Phase 3 needs separate approval.

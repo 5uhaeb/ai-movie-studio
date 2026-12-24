@@ -2,7 +2,7 @@
 """Check the KRON ep01 plan. shotlist.json is the source; movie.json is derived.
 
 python projects/kron-last-light-ep01/production/validate_plan.py          check only
-python projects/kron-last-light-ep01/production/validate_plan.py --sync   rebuild movie.json, then check
+python projects/kron-last-light-ep01/production/validate_plan.py --sync   rebuild movie.json and prompts/, then check
 """
 import json
 from pathlib import Path
@@ -44,7 +44,27 @@ def derive(plan, old=None):
                        'prompt': s['video_prompt'], 'asset': assets.get(s['shot_id'])} for s in plan['shots']]}
 
 
-def check(plan, movie, locks):
+def prompt_files(plan):
+    """Paste-ready text files. shot_NN.txt holds only the prompt."""
+    files = {f'{s["shot_id"]}.txt': s['video_prompt'] + '\n' for s in plan['shots']}
+    for shot in plan['shots']:
+        split = shot.get('optional_split')
+        if not split:
+            continue
+        text = (f'{shot["shot_id"].upper()} - OPTIONAL TWO-SEGMENT PLAN\n\n{split["use"]}\n'
+                f'Split: {split["split_at_sec"]}s. Total: {split["total_duration_sec"]}s. Join: {split["join"]}\n'
+                'If the service only offers longer clips, generate longer and trim to these lengths.\n'
+                'If it accepts a starting image, use the approved last frame of segment A to start segment B.\n'
+                'Start segment B at the framing size, camera height and lens where segment A ended.\n'
+                'Paste only the text under PROMPT.\n')
+        for seg in split['segments']:
+            text += (f'\n{"=" * 72}\n{seg["segment_id"]}: {seg["parent_start_sec"]}s to {seg["parent_end_sec"]}s of the shot, '
+                     f'{seg["duration_sec"]}s\nSave as: {seg["expected_clip_path"]}\n\nPROMPT\n{seg["video_prompt"]}\n')
+        files[f'{shot["shot_id"]}_split_optional.txt'] = text
+    return files
+
+
+def check(plan, movie, locks, folder=None):
     errors = []
 
     def need(ok, message):
@@ -104,6 +124,21 @@ def check(plan, movie, locks):
     betrayal = shots[4]['action_beats']
     need(next(b['end_sec'] for b in betrayal if 'dissolves completely' in b['action'])
          < next(b['start_sec'] for b in betrayal if 'drives forward' in b['action']), 'shot_05: child present at strike')
+    split = shots[4]['optional_split']
+    a, b = split['segments']
+    need(split['split_at_sec'] == a['parent_end_sec'] == b['parent_start_sec'] == 4.5
+         and a['duration_sec'] + b['duration_sec'] == shots[4]['duration_sec'] == 9, 'shot_05 split timing is wrong')
+    need(a['closing_pose'] == b['opening_pose'], 'shot_05 split poses do not match')
+    need(not re.search(r'child', b['video_prompt'], re.I), 'shot_05b must not mention the child')
+    for seg in (a, b):
+        for key in ['STYLE', 'NEGATIVE', 'ENV_RIDGE', *(LOCK[c] for c in seg['characters'])]:
+            need(locks[key].rstrip('.') in seg['video_prompt'], f'{seg["segment_id"]}: missing lock {key}')
+    need([x['action'] for s in (a, b) for x in s['action_beats']] == [x['action'] for x in betrayal],
+         'shot_05 split beats differ from the approved shot')
+    if folder:
+        for name, text in prompt_files(plan).items():
+            path = folder / name
+            need(path.is_file() and path.read_text(encoding='utf-8') == text, f'prompts/{name} is out of date; run with --sync')
     need(bool(plan['pending_decisions']), 'pending decisions are not listed')
     for number in (6, 12):
         for color in COLORS.values():
@@ -128,9 +163,11 @@ def main():
     if '--sync' in sys.argv[1:]:
         movie = derive(plan, movie)
         path.write_text(json.dumps(movie, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-        print('Rebuilt movie.json from shotlist.json')
+        for name, text in prompt_files(plan).items():
+            (ROOT / 'prompts' / name).write_text(text, encoding='utf-8')
+        print('Rebuilt movie.json and prompts/ from shotlist.json')
     bible = (ROOT / 'bible/continuity.md').read_text(encoding='utf-8')
-    errors = check(plan, movie, dict(re.findall(r'^> LOCK (\w+): (.+)$', bible, re.M)))
+    errors = check(plan, movie, dict(re.findall(r'^> LOCK (\w+): (.+)$', bible, re.M)), ROOT / 'prompts')
     for error in errors:
         print('FAIL', error)
     if errors:
