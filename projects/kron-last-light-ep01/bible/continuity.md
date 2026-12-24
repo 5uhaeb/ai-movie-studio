@@ -45,9 +45,15 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - [PROPOSED] Hair and gown.
 
 ### K'rolak
-> LOCK KROLAK: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective
+> LOCK KROLAK: K'rolak, eight feet tall, charcoal-grey skin with thin violet lines, pointed ears, swept-back black hair, short black beard, glowing violet eyes, segmented dark-iron armor with thin glowing violet seams and a violet chest core, massive gauntlets, silent and protective, carrying a heavy energy cannon low in his right hand and a tall angular shield on his left forearm
 
-- [BRIEF] Everything above. He never speaks.
+> LOCK KROLAK_HELM: a sealed dark-iron helm with two short upright horns, pointed ear guards, a narrow beak-like jaw and slanted glowing violet eye slits, covering his whole head
+
+- [BRIEF] Eight feet, dark-iron armor, massive gauntlets, silent and protective. He never speaks.
+- [DIRECTOR DECISION] New look from the images `ref_krolak_mask_1` to `_5`, replacing the brief's featureless helm. He carries a cannon and shield.
+- **Mask closing:** (1) bare face; (2) violet energy surges from the chest core up the neck and jaw; (3) plates lock over the nose, mouth and jaw; (4) the horned helm closes over his hair with a last spark at the eyes; (5) sealed and still. It closes from the jaw upward and takes about 1.5 seconds. It closes once, at the end of shot 01, and never reopens on screen.
+- Violet belongs to K'rolak alone. It is not one of the five powers and must stay clearly purple, never blue.
+- The cannon stays lowered and is never used in this episode.
 - [PROPOSED] He stands guard at the sealed sanctum door.
 
 ### Vaelen
@@ -61,7 +67,7 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 
 - [BRIEF] Chained axe.
 - [DIRECTOR DECISION] Look approved from the image `ref_rygor_full_body`. This replaces the earlier leather-harness design.
-- His amber eyes are not a power color and never cast light. He and K'rolak both wear dark iron: Rygor is always bare-headed and strapped in brown leather; K'rolak is taller, fully enclosed and has no leather.
+- His amber eyes are not a power color and never cast light. He and K'rolak both wear dark iron: Rygor is always bare-headed and strapped in brown leather; K'rolak is taller, carries violet light and a shield, and has no leather.
 
 ### Jake Moreno — NYC, 21
 > LOCK JAKE: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual unzipped grey hoodie over a plain grey t-shirt, dark joggers, barefoot, holding a straight double-edged steel broadsword with a dark iron crossguard and churning molten lava inside its hilt

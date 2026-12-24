@@ -13,7 +13,7 @@ No line needs lip sync: every speaker is off screen, turned away, or has the mou
 
 A black mirror of a floor. Dead starlight.
 
-VAELEN, blindfolded in bronze, holds up one hand. Iron filings turn around it. RYGOR grips his chained axe. Behind them K'ROLAK stands before a sealed dark-glass door, a wall with gauntlets.
+VAELEN, blindfolded in bronze, holds up one hand. Iron filings turn around it. RYGOR grips his chained axe. Behind them K'ROLAK, bare-faced, violet light in the seams of his armor, stands guard before a sealed dark-glass door, cannon lowered, shield on his arm.
 
 **VAELEN** *(quiet, behind his raised hand)*
 He will show mercy. He always does.
@@ -25,7 +25,9 @@ Then it is done.
 
 Every filing stops in the air at once.
 
-*SOUND: Low hull hum. Metallic whisper. One chain creak. The hum drops out when the filings stop.*
+Violet light climbs K'rolak's throat. Plates lock over his jaw. A horned helm closes over the last of his face, and seals.
+
+*SOUND: Low hull hum. Metallic whisper. One chain creak. The hum drops out when the filings stop. An electric crackle, then three clean metal locks.*
 
 *Half-second dissolve: filings into silver conduits.*
 

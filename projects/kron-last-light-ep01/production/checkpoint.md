@@ -3,18 +3,19 @@
 **Status: AWAITING_CHARACTER_REFERENCE_APPROVAL**
 
 - Phase 1: APPROVED by the director at commit `7be881f47ab5058dcc0199dac55dfec570eed3e6`.
-- Phase 2: text preparation complete. Eight full-body references received and reviewed in `production/reference-review.md`; a second batch added Rygor (approved) and the images for K'darr's two forms.
+- Phase 2: text preparation complete. Eight full-body references received and reviewed in `production/reference-review.md`; a second batch added Rygor (approved) and the images for K'darr's two forms; a third added K'rolak's five mask stages.
 - Nothing has been generated, submitted, rendered or spent. Work is on `claude/kron-ep01-phase1` only: not merged, no pull request.
 
 ## Phase 2 text files
 
 - `prompts/shot_01.txt` to `shot_12.txt`: paste-ready prompts, exported from `shotlist.json`.
 - `prompts/shot_05_split_optional.txt`: optional two-segment fallback, 4.5s + 4.5s.
-- `bible/char_refs.txt`: 83 separate reference prompts (12 characters, one of them in two forms, 8 weapons and objects, 10 environment plates) and the decision list. All are usable as written.
+- `bible/char_refs.txt`: 85 separate reference prompts (12 characters, one of them in two forms, 10 weapons and objects, 10 environment plates) and the decision list. All are usable as written.
 
 ## Director decisions
 
 - Faces: option A for Jake, Adrian, Ji-ho, Rudrani and Marcus. Marcus is a Black man. Applied to the bible, `char_refs.txt` and shots 07–11.
+- K'rolak has a new look with a violet-lit helm that closes at the end of shot 01, plus a cannon and shield. It replaces the featureless helm. Final approval pending.
 - K'darr has two forms: long-haired mask by default; skull true form for one frame in shot 03 and from 4.5s in shot 05. The black-orb scepter from the approved direction is adopted.
 - K'darr's mask has a less human face, long black hair and robes that fade into shadow. Applied to the bible, `char_refs.txt` and shots 03, 04 and 05.
 - Rygor's look is approved from the supplied image; the bible, `char_refs.txt` and shot 01 now match it.

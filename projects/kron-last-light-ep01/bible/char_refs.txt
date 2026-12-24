@@ -41,7 +41,7 @@ image then settles them.
   [ ] Vaelen: skin tone; face shape; clean-shaven or bearded
   [x] Rygor: look approved from ref_rygor_full_body
   [ ] Child: skin tone; face shape
-  K'rolak has no visible face, so nothing is open.
+  K'rolak: look set by ref_krolak_mask_1 to _5, so nothing is open.
 
 C. DESIGN PROPOSALS: APPROVED BY THE DIRECTOR
   [x] KRON's vein map: crimson red = collarbone; cobalt blue = his left arm;
@@ -216,37 +216,37 @@ K'ROLAK   (shots 01)
 STATUS: Usable as written.
 
 APPEARANCE [LOCKED]
-  K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective.
+  K'rolak, eight feet tall, charcoal-grey skin with thin violet lines, pointed ears, swept-back black hair, short black beard, glowing violet eyes, segmented dark-iron armor with thin glowing violet seams and a violet chest core, massive gauntlets, silent and protective.
 PROPORTIONS
-  Broad, heavy lower body, gauntlets as wide as his helm.
+  Eight feet tall. About seven and a half heads tall, broad shoulders, powerful legs, oversized gauntlets.
 PALETTE
-  Armor #2B2D31 with #5A5F66 worn edges. No other color.
+  Skin #45474D. Hair and beard #17171B. Armor #3A3B40. Violet light #8A3FFC.
 COSTUME LOCK [LOCKED]
-  Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem.
+  Full segmented dark-iron armor with flared shoulder guards and thin violet seams. No cape, leather or emblem.
 NEVER
-  Eye slits, a visor, a visible face, glowing parts, a weapon.
+  Blue light; red or gold light; a cape; brown leather; an open mouth.
 STORY STATES (not part of the neutral reference)
-  None.
+  Helm closes once from the jaw upward (shot 01). Cannon and shield are separate sheets in Part 3.
 
 PROMPT - FULL BODY
 Save as: bible/ref_krolak_full_body.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Costume: Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem. Broad, heavy lower body, gauntlets as wide as his helm. Colors: Armor #2B2D31 with #5A5F66 worn edges. No other color. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall, charcoal-grey skin with thin violet lines, pointed ears, swept-back black hair, short black beard, glowing violet eyes, segmented dark-iron armor with thin glowing violet seams and a violet chest core, massive gauntlets, silent and protective. Costume: Full segmented dark-iron armor with flared shoulder guards and thin violet seams. No cape, leather or emblem. Eight feet tall. About seven and a half heads tall, broad shoulders, powerful legs, oversized gauntlets. Colors: Skin #45474D. Hair and beard #17171B. Armor #3A3B40. Violet light #8A3FFC. Full body, front view, neutral standing pose, arms relaxed and slightly away from the body, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 PROMPT - BACK
 Save as: bible/ref_krolak_back.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Costume: Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem. Broad, heavy lower body, gauntlets as wide as his helm. Colors: Armor #2B2D31 with #5A5F66 worn edges. No other color. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall, charcoal-grey skin with thin violet lines, pointed ears, swept-back black hair, short black beard, glowing violet eyes, segmented dark-iron armor with thin glowing violet seams and a violet chest core, massive gauntlets, silent and protective. Costume: Full segmented dark-iron armor with flared shoulder guards and thin violet seams. No cape, leather or emblem. Eight feet tall. About seven and a half heads tall, broad shoulders, powerful legs, oversized gauntlets. Colors: Skin #45474D. Hair and beard #17171B. Armor #3A3B40. Violet light #8A3FFC. Full body, three-quarter back view, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 PROMPT - PROFILE
 Save as: bible/ref_krolak_profile.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Costume: Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem. Broad, heavy lower body, gauntlets as wide as his helm. Colors: Armor #2B2D31 with #5A5F66 worn edges. No other color. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall, charcoal-grey skin with thin violet lines, pointed ears, swept-back black hair, short black beard, glowing violet eyes, segmented dark-iron armor with thin glowing violet seams and a violet chest core, massive gauntlets, silent and protective. Costume: Full segmented dark-iron armor with flared shoulder guards and thin violet seams. No cape, leather or emblem. Eight feet tall. About seven and a half heads tall, broad shoulders, powerful legs, oversized gauntlets. Colors: Skin #45474D. Hair and beard #17171B. Armor #3A3B40. Violet light #8A3FFC. Full body, exact left side profile, neutral standing pose, head to feet in frame. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 PROMPT - FACE
 Save as: bible/ref_krolak_face.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Costume: Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem. Broad, heavy lower body, gauntlets as wide as his helm. Colors: Armor #2B2D31 with #5A5F66 worn edges. No other color. Close-up of the smooth featureless helm and shoulders, three-quarter view, showing that it has no eye slits, seams or openings. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall, charcoal-grey skin with thin violet lines, pointed ears, swept-back black hair, short black beard, glowing violet eyes, segmented dark-iron armor with thin glowing violet seams and a violet chest core, massive gauntlets, silent and protective. Costume: Full segmented dark-iron armor with flared shoulder guards and thin violet seams. No cape, leather or emblem. Eight feet tall. About seven and a half heads tall, broad shoulders, powerful legs, oversized gauntlets. Colors: Skin #45474D. Hair and beard #17171B. Armor #3A3B40. Violet light #8A3FFC. Head and shoulders close-up, front view, bare face, neutral expression, mouth closed. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
-PROMPT - GUARD POSE
-Save as: bible/ref_krolak_guard_pose.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Costume: Full dark-iron plate, smooth helm with no openings, oversized gauntlets. No cape or emblem. Broad, heavy lower body, gauntlets as wide as his helm. Colors: Armor #2B2D31 with #5A5F66 worn edges. No other color. Full body, front view, arms crossed in front of the chest like a closed gate, showing both gauntlets clearly. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+PROMPT - HELM CLOSED
+Save as: bible/ref_krolak_helm_closed.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Character design reference of one character: K'rolak, eight feet tall, charcoal-grey skin with thin violet lines, pointed ears, swept-back black hair, short black beard, glowing violet eyes, segmented dark-iron armor with thin glowing violet seams and a violet chest core, massive gauntlets, silent and protective. Costume: Full segmented dark-iron armor with flared shoulder guards and thin violet seams. No cape, leather or emblem. Eight feet tall. About seven and a half heads tall, broad shoulders, powerful legs, oversized gauntlets. Colors: Skin #45474D. Hair and beard #17171B. Armor #3A3B40. Violet light #8A3FFC. Head and shoulders, three-quarter view, with the helm sealed: a sealed dark-iron helm with two short upright horns, pointed ear guards, a narrow beak-like jaw and slanted glowing violet eye slits, covering his whole head. Plain light-grey background, soft even neutral light, no scenery. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ------------------------------------------------------------------------------
 VAELEN   (shots 01)
@@ -580,6 +580,26 @@ Save as: bible/ref_weapon_axe.png
 Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A heavy axe with a chain attached. One broad engraved iron blade with a notched edge, a smaller blade on the back, wooden haft as long as an arm with a dark leather grip, plain iron chain fixed to a ring at the end of the haft. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ------------------------------------------------------------------------------
+ENERGY CANNON (K'rolak)
+------------------------------------------------------------------------------
+LOCKED: A heavy energy cannon.
+DETAILS [LOCKED]: Two-handed size, carried in one hand; blocky dark-iron body with a thick barrel, a glowing violet cylinder near the grip, a violet strip along the barrel and a round violet muzzle.
+
+PROMPT
+Save as: bible/ref_weapon_cannon.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A heavy energy cannon. Two-handed size, carried in one hand; blocky dark-iron body with a thick barrel, a glowing violet cylinder near the grip, a violet strip along the barrel and a round violet muzzle. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+
+------------------------------------------------------------------------------
+SHIELD (K'rolak)
+------------------------------------------------------------------------------
+LOCKED: A tall angular shield.
+DETAILS [LOCKED]: As tall as his torso and thighs; layered dark-iron plates, notched top, tapering two-pointed bottom, thin violet seams.
+
+PROMPT
+Save as: bible/ref_weapon_shield.png
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A tall angular shield. As tall as his torso and thighs; layered dark-iron plates, notched top, tapering two-pointed bottom, thin violet seams. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+
+------------------------------------------------------------------------------
 IRON FILINGS (Vaelen)
 ------------------------------------------------------------------------------
 LOCKED: A few floating iron filings.
@@ -740,7 +760,7 @@ Modern crisp 2D anime design art, clean dark cel linework with subtle variable w
 PART 5 - WHICH REFERENCES EACH SHOT NEEDS
 ==============================================================================
 
-  01  vaelen, rygor, krolak | axe, filings | flagship
+  01  vaelen, rygor, krolak | axe, filings, cannon, shield | flagship
   02  jioraa | - | sanctum
   03  kron, kdarr | scepter | ridge
   04  kron, kdarr, child | scepter | ridge

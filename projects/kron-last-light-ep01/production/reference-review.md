@@ -57,6 +57,12 @@ Use each with its image as the input, if the service supports image editing.
 
 **Scepter, all three:** a forked head holding a black orb, with a pointed foot. The approved text says a plain narrow tip. Adopted, using the v3 version for both forms; shots 03-05 now use the forked head.
 
+## Review 3
+
+**K'rolak:** five images, bare face to sealed helm. Adopted as his design, and as the mask-closing sequence at the end of shot 01. Waiting for the director's final approval.
+
+Small differences between stages, to fix or avoid in the clip: his left hand is open in stages 1 and 4 and closed in 2, 3 and 5; the chain on his left wrist is missing in stage 3. Use stage 1 and stage 5 as the main references, or as the first and last frames if the service accepts them.
+
 ## Not received yet
 
-K'rolak, Vaelen and the child. Also FACE, PROFILE, BACK and EXPRESSIONS images for everyone, plus the weapons and environments.
+Vaelen and the child. Also FACE, PROFILE, BACK and EXPRESSIONS images for everyone, plus the weapons and environments.
