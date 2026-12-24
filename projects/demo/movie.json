@@ -1,0 +1,30 @@
+{
+  "title": "Untitled animated short",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "style": "Original stylized 3D animation, cinematic lighting, consistent character design",
+  "shots": [
+    {
+      "id": "SH001",
+      "duration": 3,
+      "description": "Wide establishing shot of a quiet observatory above the clouds",
+      "prompt": "Wide establishing shot of a quiet observatory above the clouds. Preserve approved character reference, costume and palette. No text or watermark.",
+      "asset": null
+    },
+    {
+      "id": "SH002",
+      "duration": 3,
+      "description": "Medium shot of a small robot discovering a glowing seed",
+      "prompt": "Medium shot of a small robot discovering a glowing seed. Preserve approved character reference, costume and palette. No text or watermark.",
+      "asset": null
+    },
+    {
+      "id": "SH003",
+      "duration": 3,
+      "description": "Close shot as the seed opens and reflects in the robot eyes",
+      "prompt": "Close shot as the seed opens and reflects in the robot eyes. Preserve approved character reference, costume and palette. No text or watermark.",
+      "asset": null
+    }
+  ]
+}
