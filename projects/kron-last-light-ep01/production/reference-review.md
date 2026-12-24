@@ -7,7 +7,7 @@ All eight share a consistent style: clean linework, flat cel shading, plain back
 | Character | Matches | Differs from the locks | Verdict |
 |---|---|---|---|
 | KRON | Build, mane, wrap, belt, all five veins in the right places | Head is almost fully leonine; veins glow brightly at rest; stray gold lines on his right arm and left cheek; stockier than eight heads | Revise the face and veins |
-| K'darr | Gaunt ash-pale face, narrow build, dark frayed robes, no elemental color | Nearer 7.5 heads tall than nine | Keep |
+| K'darr | Gaunt ash-pale face, narrow build, dark frayed robes, no elemental color | Nearer 7.5 heads tall than nine; new direction from the director | Revise face, hair and robes |
 | Jioraa | Hair, gown, slight build, pale skin | Eyes have blue-grey irises with bright centers, not a uniform milky white | Fix the eyes |
 | Jake | Dark tousled hair, lean build | Charcoal pullover, jeans and sneakers instead of open grey hoodie over grey t-shirt, joggers and bare feet; no stubble, crooked nose or tired eyes; lighter skin | Revise |
 | Adrian | Navy sleepwear, bare feet, composed face | Dark brown hair and brown eyes instead of ash-blond and pale grey; contrast piping | Revise |
@@ -19,13 +19,15 @@ Rudrani's blue matters most: cobalt blue is Adrian's power color, and hers is go
 
 ## Director decision
 
-Fix the images; the approved designs stay as they are. The director runs the corrections for Jake, Adrian, Ji-ho, Rudrani, Marcus and Jioraa, then sends the results for a second review. KRON's veins are to be toned down as well. KRON's face is to become more human, and his lock has been changed to match. K'darr still needs an explicit approval.
+Fix the images; the approved designs stay as they are. The director runs the corrections for Jake, Adrian, Ji-ho, Rudrani, Marcus and Jioraa, then sends the results for a second review. KRON's veins are to be toned down as well. KRON's face is to become more human, and his lock has been changed to match. K'darr is to have a less human face, long black hair and more shadowy robes; his lock has been changed to match.
 
 ## Correction prompts
 
 Use each with its image as the input, if the service supports image editing.
 
 **KRON:** Keep the body, clothes, pose, art style, background and crimson mane the same. Change the face to a mostly human face with lion-like features: human bone structure, human mouth, lips and jaw, a heavy brow, a broad flat nose and amber eyes. Use bare dark weathered skin with a few old scars. Remove the muzzle, fur, whiskers and lion ears; let the mane cover his ears and run into a short crimson beard. Make the glowing veins thin and faint beneath the skin, with no bright glow: crimson red at the collarbone, white at the throat, blue on the arm at the right of the image, green on the arm at the left of the image, and gold across the brow only.
+
+**K'darr:** Keep the pose, tall narrow build, art style and background the same. Make the face less human: ash-pale skin like cold stone, deeply hollow cheeks, knife-sharp cheekbones, near-black eyes with no glow, and thin colorless lips, with all features still in human positions. Replace the short hair with long straight black hair falling past his shoulders into the robes. Keep the black robes and draped cowl, but make the hem and sleeve edges dissolve into thin wisps of drifting black shadow instead of torn cloth. Keep his full body clearly visible. No horns, fangs, claws or colored light.
 
 **Jioraa:** Keep everything the same. Change only the eyes: fill both completely with uniform luminous milky white, with no iris, no pupil and no bright center.
 

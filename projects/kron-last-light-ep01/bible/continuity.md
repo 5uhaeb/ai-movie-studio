@@ -26,10 +26,11 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - [PROPOSED] The veins go dark one at a time in shot 06 as each light leaves. The drifting mane falls still at his death. These are the only permitted changes to his look.
 
 ### K'darr
-> LOCK KDARR: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall thin black staff, taller than KRON, whose plain narrow pointed tip absorbs surrounding light
+> LOCK KDARR: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt inhuman ash-pale face with deeply hollow cheeks, knife-sharp cheekbones and near-black eyes, long straight black hair falling into shifting shadow-cloth robes whose edges dissolve into drifting black shadow, his weapon the Scepter of Darkness, a tall thin black staff, taller than KRON, whose plain narrow pointed tip absorbs surrounding light
 
 - [BRIEF] Height, silhouette, robes, scepter and its light-absorbing tip.
 - [PROPOSED] Gaunt ash-pale face; the scepter is a tall black staff.
+- [DIRECTOR DECISION] Less human face, long straight black hair, and robes whose edges dissolve into shadow. His features stay in human positions, his eyes never glow, and the shadow stays close to the hem and sleeves.
 - The tip never glows. It makes the space around it darker.
 
 ### Jioraa
