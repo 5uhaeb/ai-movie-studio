@@ -3,7 +3,7 @@
 **Status: AWAITING_CHARACTER_REFERENCE_APPROVAL**
 
 - Phase 1: APPROVED by the director at commit `7be881f47ab5058dcc0199dac55dfec570eed3e6`.
-- Phase 2: text preparation complete. No reference image exists yet.
+- Phase 2: text preparation complete. Eight full-body references received and reviewed in `production/reference-review.md`; none approved yet.
 - Nothing has been generated, submitted, rendered or spent. Work is on `claude/kron-ep01-phase1` only: not merged, no pull request.
 
 ## Phase 2 text files
