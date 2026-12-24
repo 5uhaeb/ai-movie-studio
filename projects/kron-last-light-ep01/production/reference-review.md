@@ -27,8 +27,6 @@ Use each with its image as the input, if the service supports image editing.
 
 **KRON:** Keep the body, clothes, pose, art style, background and crimson mane the same. Change the face to a mostly human face with lion-like features: human bone structure, human mouth, lips and jaw, a heavy brow, a broad flat nose and amber eyes. Use bare dark weathered skin with a few old scars. Remove the muzzle, fur, whiskers and lion ears; let the mane cover his ears and run into a short crimson beard. Make the glowing veins thin and faint beneath the skin, with no bright glow: crimson red at the collarbone, white at the throat, blue on the arm at the right of the image, green on the arm at the left of the image, and gold across the brow only.
 
-**K'darr:** Keep the pose, tall narrow build, art style and background the same. Make the face less human: ash-pale skin like cold stone, deeply hollow cheeks, knife-sharp cheekbones, near-black eyes with no glow, and thin colorless lips, with all features still in human positions. Replace the short hair with long straight black hair falling past his shoulders into the robes. Keep the black robes and draped cowl, but make the hem and sleeve edges fade into thin wisps of drifting black shadow instead of torn cloth. Keep his full body clearly visible. No horns, fangs, claws or colored light.
-
 **Jioraa:** Keep everything the same. Change only the eyes: fill both completely with uniform luminous milky white, with no iris, no pupil and no bright center.
 
 **Jake:** Keep the art style, pose and background. Change the clothes to an unzipped mid-grey hoodie over a plain grey t-shirt, dark joggers and bare feet. Give him warm light-brown skin, light uneven stubble, a slightly crooked nose and tired heavy-lidded eyes with faint shadows beneath.
@@ -45,7 +43,11 @@ Use each with its image as the input, if the service supports image editing.
 
 **Rygor: APPROVED.** The design was rewritten to match the image: grey skin, pointed ears, amber eyes, scar, braids, plate armor and double-bladed axe.
 
-**K'darr: three candidates, choice pending.**
+**K'darr: v3 long hair is his default (masked) form and v4 skull is his true form, by director decision.** v2 is not used. Both chosen images still need the small corrections below.
+
+**K'darr, masked form (v3):** Keep the face, pose, clothes, scepter, art style and background the same. Make the hair pure black. Make the hem, sleeve and cape edges fade into thin wisps of drifting black shadow instead of torn cloth. Shorten the fingernails to normal length.
+
+**K'darr, true form (v4):** Keep everything the same except two things. Make both eye sockets empty and completely black, with no yellow glow or pupils. Replace the scepter with the one in the second reference image.
 
 | Version | Matches the requested direction | Differs |
 |---|---|---|
@@ -53,7 +55,7 @@ Use each with its image as the input, if the service supports image editing.
 | v3 long hair | Long hair, near-black eyes, hollow cheeks, human features | Robe edges torn more than shadowy; belt and shoulder pieces added; hair dark grey-brown rather than black; pointed nails |
 | v4 skull | Strongest shadow wisps | Bare skull, exposed ribs, glowing eyes, claws, bone armor |
 
-**Scepter, all three:** a forked head holding a black orb, with a pointed foot. The approved text says a plain narrow tip. If the new scepter is adopted, the wording in shots 03-05 must change so the forked head is what is deflected into the ash.
+**Scepter, all three:** a forked head holding a black orb, with a pointed foot. The approved text says a plain narrow tip. Adopted, using the v3 version for both forms; shots 03-05 now use the forked head.
 
 ## Not received yet
 

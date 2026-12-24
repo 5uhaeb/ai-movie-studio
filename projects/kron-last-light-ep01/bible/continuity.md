@@ -26,12 +26,17 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - [PROPOSED] The veins go dark one at a time in shot 06 as each light leaves. The drifting mane falls still at his death. These are the only permitted changes to his look.
 
 ### K'darr
-> LOCK KDARR: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt inhuman ash-pale face with deeply hollow cheeks, knife-sharp cheekbones and near-black eyes, long straight black hair falling into shifting shadow-cloth robes whose edges fade into drifting black shadow, his weapon the Scepter of Darkness, a tall thin black staff, taller than KRON, whose plain narrow pointed tip absorbs surrounding light
+> LOCK KDARR: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt inhuman ash-pale face with deeply hollow cheeks, knife-sharp cheekbones and near-black eyes, long black hair falling over a draped cowl and black sash, shifting shadow-cloth robes whose edges fade into drifting black shadow, his weapon the Scepter of Darkness, a tall black staff, taller than KRON, with a jagged forked head holding a black orb that absorbs surrounding light, and a pointed foot
+
+> LOCK KDARR_TRUE: K'darr's true form, the same towering narrow figure and black robes, but with a bare pale skull face, empty black eye sockets with no glow, skeletal hands with dark nails, jagged black bone-like shoulder armor over exposed pale ribs, and thin black shadow wisps rising from his shoulders
 
 - [BRIEF] Height, silhouette, robes, scepter and its light-absorbing tip.
 - [PROPOSED] Gaunt ash-pale face; the scepter is a tall black staff.
 - [DIRECTOR DECISION] Less human face, long straight black hair, and robes whose edges fade into shadow. His features stay in human positions, his eyes never glow, and the shadow stays close to the hem and sleeves.
-- The tip never glows. It makes the space around it darker.
+- [DIRECTOR DECISION] Two forms. **Mask form:** the long-haired face, used by default. **True form:** the skull. It appears only in shot 03, as a one-frame flash on impact, and in shot 05, after the child is gone and as he rises to strike. He is masked at all other times.
+- He changes once, in a single sweep of shadow, and does not change back on screen. No dialogue explains it.
+- The skull's eye sockets are empty and dark: a yellow glow would clash with Rudrani's gold.
+- Scepter: the "tip" in the brief is now the forked head with its black orb. It never glows. It makes the space around it darker.
 
 ### Jioraa
 > LOCK JIORAA: Jioraa, slight build, pale skin, luminous milky-white eyes, long straight ash-white hair, plain floor-length pale-grey gown with long sleeves, kneeling
@@ -138,9 +143,9 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 | Moment | Scepter position |
 |---|---|
 | 03 start | Both of K'darr's hands, leveled at KRON |
-| 03 end | KRON's forearm has deflected it; its tip is driven into the ash at far frame right, with K'darr on one knee and his right hand still on the staff |
+| 03 end | KRON's forearm has deflected it; its forked head is driven into the ash, pointed foot upward, at far frame right, with K'darr on one knee and his right hand still on the staff |
 | 04 | Same place. K'darr leans on it as if beaten; once KRON turns away, his grip tightens |
-| 05 | K'darr is within the staff's reach of KRON's back. He rises, draws the tip out of the ash and strikes from behind |
+| 05 | K'darr is within the staff's reach of KRON's back. He rises, takes his true form, pulls the forked head out of the ash and strikes from behind |
 | 06 | Out of frame with K'darr |
 
 ## 5. Time: one instant, 02:00 UTC

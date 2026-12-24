@@ -54,11 +54,11 @@ A bone-white moon, cracked wide enough to hold a sea. Beneath it, KRON and K'DAR
 
 K'darr lunges. KRON steps *into* it and knocks the scepter aside with a bare forearm.
 
-Impact: a one-frame accent, then stillness. Twelve frames in all.
+Impact: a one-frame accent, and in that single frame K'darr's face is a skull. Then stillness, and the face we know. Twelve frames in all.
 
-The deflected tip drives into the ash. K'darr does not let go. One open palm on his shoulder takes the conqueror down to one knee, his hand still on the planted staff.
+The scepter's forked head drives into the ash. K'darr does not let go. One open palm on his shoulder takes the conqueror down to one knee, his hand still on the planted staff.
 
-*SOUND: Ash wind. Hard silence before the strike. One dry thunder crack. The scepter tip bites into ash.*
+*SOUND: Ash wind. Hard silence before the strike. One dry thunder crack. The forked head bites into ash.*
 
 ### 0:26.0–0:35.0 — shot_04 — EXT. ASH RIDGE
 
@@ -79,7 +79,7 @@ KRON kneels and reaches out a hand.
 
 The child stops crying. Its brown eyes turn luminous, milky white. Then it is only ash, falling. KRON's hand hangs over empty ground.
 
-Behind him, within the staff's reach, K'darr rises and draws the scepter out of the ash.
+Behind him, within the staff's reach, K'darr rises and pulls the scepter out of the ash. Shadow sweeps over him, and takes the face with it. Beneath is a bare skull with nothing in its eyes.
 
 Two silhouettes. One held frame, KRON's mane between us and the blow.
 
