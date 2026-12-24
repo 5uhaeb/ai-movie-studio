@@ -79,7 +79,7 @@ These do not block saving Phase 1. **Character references must be approved befor
 
 ## Next action after approval
 
-1. Director fills in Part 1 of `bible/char_refs.txt` and accepts or changes the [NEW] proposals.
+1. Director picks one option per Earth character from `bible/face_options.txt` (three each; none chosen yet), fills in the rest of Part 1 of `bible/char_refs.txt`, and accepts or changes the [NEW] proposals.
 2. Add the approved traits to the locks and shot prompts, then run `validate_plan.py --sync`.
 3. Director generates and approves the character references.
 4. Only then are narrative clips generated. Phase 3 needs separate approval.

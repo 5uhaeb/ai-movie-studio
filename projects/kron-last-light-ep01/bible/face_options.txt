@@ -1,0 +1,225 @@
+KRON EP01 - FACIAL DESIGN OPTIONS FOR THE FIVE EARTH CHARACTERS
+
+STATUS: OPTIONS ONLY. Nothing here is chosen, locked or used in any prompt.
+
+HOW TO CHOOSE
+Reply with one letter per character, for example: Jake A, Adrian B.
+You can mix traits ("Jake A with B's freckles") or write your own.
+
+WHAT I OPTIMIZED FOR
+- The five must be easy to tell apart in silhouette and at small size.
+- Few tiny marks, because small details tend to drift between generated clips.
+- No face is based on a real person. Do not name a celebrity in any prompt.
+- Skin, features and heritage are your decision. Names alone do not settle them.
+
+SUGGESTED SET: A for all five. This set gives five distinct faces and
+hairstyles, with one light-haired lead, one braid and one full beard. It is a suggestion,
+not a default.
+
+==============================================================================
+JAKE MORENO, 21
+Already locked: lean, dark tousled hair, tired eyes
+==============================================================================
+
+OPTION A - Worn thin  (suggested)
+  Skin tone: warm light-brown skin
+  Face shape and jaw: long narrow face with a sharp jaw
+  Eyes: dark brown, heavy-lidded, faint shadows beneath
+  Brows and nose: straight thick brows, slightly crooked nose
+  Marks: none
+  Facial hair: light uneven stubble
+  Effect: The crooked nose gives him a distinct profile in firelight.
+  Text that would replace the bracket:
+  warm light-brown skin; long narrow face with a sharp jaw; eyes: dark brown, heavy-lidded, faint shadows beneath; straight thick brows, slightly crooked nose; light uneven stubble.
+
+OPTION B - Still a kid
+  Skin tone: light olive skin
+  Face shape and jaw: soft oval face with a rounded jaw
+  Eyes: large hazel eyes, tired and slightly downturned
+  Brows and nose: thick arched brows, straight nose
+  Marks: a few freckles across the nose
+  Facial hair: clean-shaven
+  Effect: Looks youngest, so turning back into the fire surprises more.
+  Text that would replace the bracket:
+  light olive skin; soft oval face with a rounded jaw; eyes: large hazel eyes, tired and slightly downturned; thick arched brows, straight nose; a few freckles across the nose; clean-shaven.
+
+OPTION C - Hard edges
+  Skin tone: deep tan skin
+  Face shape and jaw: square face with a broad jaw
+  Eyes: narrow dark brown eyes, faint shadows beneath
+  Brows and nose: low heavy brows, broad nose
+  Marks: one short scar through the left eyebrow
+  Facial hair: short even stubble
+  Effect: Looks toughest; the choice is less of a surprise.
+  Text that would replace the bracket:
+  deep tan skin; square face with a broad jaw; eyes: narrow dark brown eyes, faint shadows beneath; low heavy brows, broad nose; one short scar through the left eyebrow; short even stubble.
+
+==============================================================================
+ADRIAN VALE, 23
+Already locked: composed, clean-cut short hair
+==============================================================================
+
+OPTION A - Quiet precision  (suggested)
+  Skin tone: fair cool-toned skin
+  Face shape and jaw: long oval face with a fine jaw
+  Eyes: pale grey, almond-shaped, steady
+  Brows and nose: thin straight brows, narrow straight nose
+  Marks: none
+  Hair color: dark ash-blond
+  Haircut: short side part, neatly tapered
+  Effect: Light hair separates him from the four dark-haired leads.
+  Text that would replace the bracket:
+  fair cool-toned skin; long oval face with a fine jaw; eyes: pale grey, almond-shaped, steady; thin straight brows, narrow straight nose; dark ash-blond hair; haircut: short side part, neatly tapered.
+
+OPTION B - Warm restraint
+  Skin tone: medium brown skin
+  Face shape and jaw: oval face with high cheekbones and a defined jaw
+  Eyes: dark brown, deep-set, steady
+  Brows and nose: full neat brows, straight nose with a rounded tip
+  Marks: none
+  Hair color: black
+  Haircut: very short tight curls, clean edges
+  Effect: Strong contrast with silver-blue rain, and a gentler presence.
+  Text that would replace the bracket:
+  medium brown skin; oval face with high cheekbones and a defined jaw; eyes: dark brown, deep-set, steady; full neat brows, straight nose with a rounded tip; black hair; haircut: very short tight curls, clean edges.
+
+OPTION C - Old portrait
+  Skin tone: light olive skin
+  Face shape and jaw: angular face with hollow cheeks and a pointed chin
+  Eyes: dark blue, narrow, watchful
+  Brows and nose: high arched brows, slightly hooked nose
+  Marks: small mole below the right eye
+  Hair color: dark brown
+  Haircut: short, combed straight back
+  Effect: The most aristocratic, and the coldest.
+  Text that would replace the bracket:
+  light olive skin; angular face with hollow cheeks and a pointed chin; eyes: dark blue, narrow, watchful; high arched brows, slightly hooked nose; small mole below the right eye; dark brown hair; haircut: short, combed straight back.
+
+==============================================================================
+HAN JI-HO, 22
+Already locked: short black hair
+==============================================================================
+
+OPTION A - Open and alert  (suggested)
+  Skin tone: light warm-toned skin
+  Face shape and jaw: oval face with a clean, firm jaw
+  Eyes: dark brown, monolid, bright and direct
+  Brows and nose: straight medium brows, straight nose with a soft bridge
+  Marks: none
+  Fringe or forehead: forehead visible, hair cropped and brushed up
+  Effect: An open forehead keeps his expression readable during the fall.
+  Text that would replace the bracket:
+  light warm-toned skin; oval face with a clean, firm jaw; eyes: dark brown, monolid, bright and direct; straight medium brows, straight nose with a soft bridge; forehead visible, hair cropped and brushed up.
+
+OPTION B - Gentle focus
+  Skin tone: light neutral skin
+  Face shape and jaw: softer heart-shaped face with a small chin
+  Eyes: dark brown, wide with subtle double lids
+  Brows and nose: soft slightly curved brows, small straight nose
+  Marks: none
+  Fringe or forehead: light choppy fringe above the brows
+  Effect: More tender, but moving hair may hide his brows.
+  Text that would replace the bracket:
+  light neutral skin; softer heart-shaped face with a small chin; eyes: dark brown, wide with subtle double lids; soft slightly curved brows, small straight nose; light choppy fringe above the brows.
+
+OPTION C - Tested fighter
+  Skin tone: tanned skin
+  Face shape and jaw: square face with strong cheekbones
+  Eyes: near-black, narrow monolid
+  Brows and nose: thick angled brows, nose slightly flattened at the bridge
+  Marks: one small scar on the chin
+  Fringe or forehead: forehead visible, very short sides
+  Effect: Shows years of training; harder and older.
+  Text that would replace the bracket:
+  tanned skin; square face with strong cheekbones; eyes: near-black, narrow monolid; thick angled brows, nose slightly flattened at the bridge; one small scar on the chin; forehead visible, very short sides.
+
+==============================================================================
+RUDRANI VARMA, 19
+Already locked: expressive face, dark hair tied back
+==============================================================================
+
+OPTION A - Big reactions  (suggested)
+  Skin tone: medium-deep brown skin
+  Face shape and jaw: round face with full cheeks and a small firm chin
+  Eyes: large dark brown eyes, wide-set
+  Brows and nose: thick expressive brows, rounded nose
+  Marks: none
+  How hair is tied: one thick loose braid, a few strands loose at the temples
+  Jewelry or bindi: small plain gold stud earrings, no bindi
+  Effect: Most readable from a distance; the braid shows the force of her swing.
+  Text that would replace the bracket:
+  medium-deep brown skin; round face with full cheeks and a small firm chin; eyes: large dark brown eyes, wide-set; thick expressive brows, rounded nose; hair tied in one thick loose braid, a few strands loose at the temples; small plain gold stud earrings, no bindi.
+
+OPTION B - Athletic
+  Skin tone: deep brown skin
+  Face shape and jaw: oval face with strong cheekbones and a defined jaw
+  Eyes: dark brown, long and bright
+  Brows and nose: straight strong brows, straight nose
+  Marks: small mole on the left cheek
+  How hair is tied: high ponytail
+  Jewelry or bindi: no jewelry, no bindi
+  Effect: Sharp action silhouette and simplest to keep consistent.
+  Text that would replace the bracket:
+  deep brown skin; oval face with strong cheekbones and a defined jaw; eyes: dark brown, long and bright; straight strong brows, straight nose; small mole on the left cheek; hair tied in high ponytail; no jewelry, no bindi.
+
+OPTION C - Woken at home
+  Skin tone: light-medium warm brown skin
+  Face shape and jaw: heart-shaped face with a pointed chin
+  Eyes: large amber-brown eyes
+  Brows and nose: soft arched brows, slim nose
+  Marks: none
+  How hair is tied: messy low bun
+  Jewelry or bindi: small black bindi, thin silver nose stud
+  Effect: Most domestic detail, but tiny items may flicker between clips.
+  Text that would replace the bracket:
+  light-medium warm brown skin; heart-shaped face with a pointed chin; eyes: large amber-brown eyes; soft arched brows, slim nose; hair tied in messy low bun; small black bindi, thin silver nose stud.
+
+==============================================================================
+MARCUS COLE, 30s
+Already locked: unhurried, neat short hair
+==============================================================================
+
+OPTION A - Patient listener  (suggested)
+  Skin tone: deep brown skin
+  Face shape and jaw: broad oval face with a strong rounded jaw
+  Eyes: dark brown, calm, faint lines at the corners
+  Brows and nose: full level brows, broad nose
+  Marks: none
+  Exact age: 38
+  Hair color: black with a little grey at the temples
+  Facial hair: short, neatly kept beard
+  Effect: Warm and steady; strong contrast against stark white light.
+  Text that would replace the bracket:
+  deep brown skin; broad oval face with a strong rounded jaw; eyes: dark brown, calm, faint lines at the corners; full level brows, broad nose; age 38; black with a little grey at the temples hair; short, neatly kept beard.
+
+OPTION B - Tired kindness
+  Skin tone: fair, slightly ruddy skin
+  Face shape and jaw: long rectangular face with a soft jaw
+  Eyes: grey-green, heavy-lidded, lined at the corners
+  Brows and nose: sparse straight brows, long nose
+  Marks: none
+  Exact age: 36
+  Hair color: medium brown
+  Facial hair: light stubble
+  Effect: More weary and ordinary; close to Jake in tiredness.
+  Text that would replace the bracket:
+  fair, slightly ruddy skin; long rectangular face with a soft jaw; eyes: grey-green, heavy-lidded, lined at the corners; sparse straight brows, long nose; age 36; medium brown hair; light stubble.
+
+OPTION C - Sharp observer
+  Skin tone: light brown skin
+  Face shape and jaw: lean angular face with a narrow jaw
+  Eyes: dark brown, deep-set, attentive
+  Brows and nose: angled brows, straight prominent nose
+  Marks: small scar on the right cheekbone
+  Exact age: 33
+  Hair color: black
+  Facial hair: clean-shaven
+  Effect: Reads most as a detective, least as a comforter.
+  Text that would replace the bracket:
+  light brown skin; lean angular face with a narrow jaw; eyes: dark brown, deep-set, attentive; angled brows, straight prominent nose; small scar on the right cheekbone; age 33; black hair; clean-shaven.
+
+==============================================================================
+AFTER YOU CHOOSE
+1. The chosen traits go into bible/continuity.md, char_refs.txt and shots 07-11.
+2. You generate and approve the reference images.
+3. Narrative clips stay blocked until then.
