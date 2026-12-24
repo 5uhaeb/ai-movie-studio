@@ -33,3 +33,5 @@ Suit colours: Jake red/gold, Adrian blue/gold, Ji-ho white/green, Marcus yellow/
 5. `voices.py` speaks the lines with Kokoro (Apache 2.0). Casting is temporary. The Jake, Adrian and Ji-ho lines are new and not approved. "The light is mine now" and "Theirs" need another take.
 
 `models3d.py`, `render3d.py`, `trailer3d.py` and `mix3d.py` are an earlier relief-based animatic (timing, acting, lip movement, sound). It was not rendered in full. The models are not rigged yet.
+
+All 17 models exist (2026-12-24) in `exports/models/` (not in Git). `models.csv` holds the painting settings. Seeds: 42, but 7 for `adrian_c` and `jiho_c`. The skull's smoke wisps were erased from its picture first, and it is painted with the extra `align` argument.

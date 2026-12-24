@@ -96,4 +96,4 @@ These do not block saving Phase 1. **Character references must be approved befor
 
 ## Trailer v2 (2026-12-24)
 
-In progress. Real 3D models are being generated first, in the director's new suit colours; see `trailer/README.md`. Waiting for the director: the look test, the models, and how to render the film. Trailer v1 is unchanged.
+In progress. All 17 real 3D models are made, in the director's new suit colours; see `trailer/README.md`. They are not rigged or animated yet. Waiting for the director: approval of the models and look test, and how to make the moving shots. Trailer v1 is unchanged.

@@ -47,5 +47,5 @@ with torch.no_grad():
         n,f=a.split('='); t=time.time(); L=f'{out}/{n}.pt'
         if not os.path.exists(L):
             keep={}
-            pipe(image=prep(f),generator=torch.Generator().manual_seed(42),num_inference_steps=steps,guidance_scale=7.,num_tokens=tok,callback_on_step_end=lambda p,i,tt,k:(keep.update(k),k)[1]); torch.save(keep['latents'],L); print(n,'latents',round(time.time()-t),flush=True)
+            pipe(image=prep(f),generator=torch.Generator().manual_seed(int(os.environ.get('SEED','42'))),num_inference_steps=steps,guidance_scale=7.,num_tokens=tok,callback_on_step_end=lambda p,i,tt,k:(keep.update(k),k)[1]); torch.save(keep['latents'],L); print(n,'latents',round(time.time()-t),flush=True)
         v,q=surface(torch.load(L)); m=trimesh.Trimesh(v,q[:,::-1],process=False); m.export(f'{out}/{n}.ply'); print(n,len(m.faces),round(time.time()-t),'s',flush=True)
