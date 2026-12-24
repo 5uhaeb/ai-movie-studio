@@ -2,7 +2,7 @@
 
 **Status: AWAITING_PHASE_1_APPROVAL**
 
-Nothing has been generated, submitted, rendered or spent. Phase 1 is committed locally on branch `claude/kron-ep01-phase1`; it has not been pushed.
+Nothing has been generated, submitted, rendered or spent. Phase 1 is saved for preservation on branch `claude/kron-ep01-phase1`, not merged and with no pull request.
 
 ## Completed files
 
@@ -18,35 +18,50 @@ Nothing has been generated, submitted, rendered or spent. Phase 1 is committed l
 ## Validation results
 
 - `python movie.py validate`: pass, "Valid manifest: 12 shots".
-- `python movie.py status`: 96 seconds, 12 shots, 12 missing assets (expected).
-- `python .../production/validate_plan.py`: pass. Covers JSON, IDs, fields, durations, beat timing and order, character/setting/negative locks, power colors, `movie.json` sync and runtime. Seven deliberately broken plans were all rejected.
+- `python movie.py status`: 98 seconds, 12 shots, 12 missing assets (expected).
+- `python .../production/validate_plan.py`: pass. Covers JSON, IDs, fields, durations, beats, locks, power colors, shared pulse, caption, morning wording, betrayal order, dialogue timing, `movie.json` sync and runtime. Fourteen deliberately broken plans were all rejected.
 - Existing repository tests: 5 of 5 pass.
 - These checks test the plan, not how a video model will respond to it.
 
 ## Runtime
 
-96.0 narrative + 2.5 title + 3.5 credits − 1.0 dissolve overlap = **101.0 seconds** (2,424 frames).
+98.0 narrative + 2.5 title + 3.5 credits − 1.0 dissolve overlap = **103.0 seconds** (2,472 frames).
+
+## Revision 2 (director's notes)
+
+1. Shots 03–05: KRON deflects the scepter and never holds it. K'darr's hand stays on it throughout, planted in the ash, until he draws it out to strike.
+2. Shot 09: Ji-ho releases a secure rope to catch an anonymous, faceless training partner; the wind cushions both.
+3. Shots 07–11: identical light/sound pulse in the first half second. Only shot 07 has the "02:00 UTC" caption, added in post.
+4. Shots 09–10: an unnatural shadow crosses morning light, which returns at the end.
+5. Shot 05: child gone by 4.5s, strike at 6s, no dialogue. Extended from 8s to 9s.
+6. Dialogue: K'darr's line moved off screen to shot 06, extended from 9s to 10s. No line needs lip sync.
+7. Unresolved design choices are listed below, in the bible and in `shotlist.json`.
 
 ## Proposed canon and creative assumptions
 
-1. Power colors as in the brief: Jake red, Adrian blue, Ji-ho green, Rudrani gold, Marcus white. Rudrani's element is force/earth; Marcus's is light.
-2. A brief worldwide supernatural dimming explains the dark morning in Seoul (11:00) and Hyderabad (07:30).
-3. One "02:00 UTC" super over shot 07, added in post.
-4. The title card follows the cold open, after shot 02.
-5. The flagship is K'darr's, and K'rolak guards Jioraa's door.
-6. KRON fights unarmed. His veins go dark and his mane falls still when he dies.
-7. Supporting design details marked [PROPOSED] in the bible, notably for Vaelen, Rygor, Jioraa and the child.
-8. The five behavioral choices and all dialogue.
-9. The London vision of KRON appears in the rain-streaked glass door.
+1. Power colors as in the brief. Rudrani's element is force/earth; Marcus's is light.
+2. The title card follows the cold open, after shot 02.
+3. The flagship is K'darr's, and K'rolak guards Jioraa's door.
+4. KRON fights unarmed. His veins go dark and his mane falls still when he dies.
+5. Supporting design details and clothing marked [PROPOSED] in the bible.
+6. The five behavioral choices and all dialogue.
+7. The London vision of KRON appears in the rain-streaked glass door.
 
-## Missing references and decisions
+## PENDING DECISIONS
+
+- **Vale Estate's location.**
+- **Facial designs of Jake, Adrian, Ji-ho, Rudrani and Marcus**, including skin tone, face shape and eye color.
+- **Voice casting.**
+- **End-credit names.**
+
+These do not block saving Phase 1. **Character references must be approved before any narrative clip is generated.**
+
+## Known risks
 
 - The YouTube reference has not been watched. Only its title and channel were accessible.
-- No character or environment reference images exist. Skin tone, face shape and eye color of the five Earth characters are undecided.
-- Vale Estate's location is undecided.
-- Voice casting and end-credit names are undecided.
-- Clip lengths, prompt-length limits and content rules in Higgsfield/Seedance were not checked. Shot 05 is the likeliest to be refused, because it stages a crying child and then a non-graphic strike. If so, generate it as two parts and join them at the ash dissolve.
-- Shots carry three to five beats each. Shots 03, 05, 10 and 11 are the hardest to get in one take.
+- Clip lengths, prompt-length limits and content rules in Higgsfield/Seedance were not checked.
+- Shot 05 is the likeliest to be refused or to need several takes: a crying child, a non-graphic strike and six beats in 9s. Fallback: generate it in two parts split at 4.5s, when the child is gone.
+- Shots 03, 06, 09 and 10 are also demanding in one take.
 
 ## Next action after approval
 

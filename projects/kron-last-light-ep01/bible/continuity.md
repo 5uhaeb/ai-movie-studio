@@ -1,6 +1,6 @@
 # KRON: The Last Light — Episode 1 continuity bible
 
-Status: PROPOSED, awaiting Phase 1 approval.
+Status: PROPOSED, revision 2, awaiting Phase 1 approval.
 
 - **[BRIEF]** comes from the director's brief and is locked.
 - **[PROPOSED]** was added in Phase 1 to close a gap. It is canon only once approved.
@@ -73,6 +73,10 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - [BRIEF] Build, hair, white/grey shirt, spinning twin-pronged blade.
 - [PROPOSED] How white and grey are split, trousers, single grip.
 
+**Anonymous training partner (shot 09 only).** An extra, not a designed character. No name, reference sheet or visible face.
+
+> LOCK PARTNER: an anonymous training partner in a plain all-white training uniform, seen only from behind, face never visible
+
 ### Rudrani Varma — Hyderabad, 19
 > LOCK RUDRANI: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas, gripping two massive long-handled hammers, one in each hand
 
@@ -91,7 +95,7 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - [PROPOSED] Age, hair, tunic. The eyes are ordinary dark brown until the flash.
 - The connection to Jioraa stays suggestive. No document or dialogue explains it.
 
-**Not specified by the brief:** skin tone, face shape and eye color for the five Earth characters. Text locks will not hold a face across clips. Approved reference images must settle these in Phase 2.
+**Not specified by the brief:** facial designs for the five Earth characters. See section 8.
 
 ## 3. Environments
 
@@ -118,7 +122,15 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - KRON holds frame left and K'darr frame right. The camera never crosses that line.
 - The child appears farther frame left, so KRON must turn his back on K'darr to look at it.
 - The split moon hangs behind the ridge, its chasm running roughly vertical.
-- Scepter: in K'darr's hands (03) → knocked into the ash (03 end) → near his fingers (04) → in his hands (05) → out of frame (06).
+- KRON never holds the Scepter of Darkness, and it never leaves K'darr's hand:
+
+| Moment | Scepter position |
+|---|---|
+| 03 start | Both of K'darr's hands, leveled at KRON |
+| 03 end | KRON's forearm has deflected it; its tip is driven into the ash at far frame right, with K'darr on one knee and his right hand still on the staff |
+| 04 | Same place. K'darr leans on it as if beaten; once KRON turns away, his grip tightens |
+| 05 | K'darr is within the staff's reach of KRON's back. He rises, draws the tip out of the ash and strikes from behind |
+| 06 | Out of frame with K'darr |
 
 ## 5. Time: one instant, 02:00 UTC
 
@@ -132,12 +144,19 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 | Hyderabad | 07:30 | Morning daylight |
 | Seoul | 11:00 | Late-morning daylight |
 
-**Creative assumption for review.** The arriving cosmic disturbance briefly dims daylight worldwide, like an eclipse with no eclipse. That keeps Seoul and Hyderabad dark without calling them night.
+These are parallel events shown sequentially, not a chain of events.
 
-> LOCK DIMMING: It is morning, but an unnatural supernatural dimming has briefly dropped the daylight to an eerie eclipse-like dusk.
+**The shared pulse [DIRECTOR REVISION].** Shots 07–11 all open with the same disturbance in the same half second:
 
-- [PROPOSED] **The pulse:** each awakening opens with the same half-second dip in every light source and the same low sound, so viewers can feel the simultaneity.
-- [PROPOSED] A single "02:00 UTC" super, added in post over the head of shot 07. Never per city and never inside generated footage.
+> LOCK PULSE: In the first half second every light source in frame dips sharply together.
+
+Its sound is identical in all five: everything drops out for half a second under one low sub-bass thud. Reuse one sound asset at the same offset.
+
+**The morning shadow [DIRECTOR REVISION].** Seoul and Hyderabad are in morning daylight. In both, an unnatural shadow visibly sweeps through, and the morning light returns at the end of the shot. Never show or describe normal nighttime, a moon or moonlight in either place.
+
+> LOCK DIMMING: It is morning. A brief unnatural shadow sweeps across the location and drops the daylight to a dim, colorless gloom.
+
+**The caption [DIRECTOR REVISION].** Only shot 07 carries "02:00 UTC". It is added in post, never inside generated footage, and no other city is captioned.
 
 ## 6. Powers — PROPOSED CANON PENDING APPROVAL
 
@@ -145,7 +164,7 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 |---|---|---|---|---|
 | Jake | Crimson red | Fire / lava | Straight broadsword | Has a clear exit; turns back to protect the neighbors |
 | Adrian | Cobalt blue | Water | Dark-metal trident | Offers an open palm instead of grabbing |
-| Ji-ho | Emerald green | Wind | Twin-pronged blade | Lets the safety rope go by; trusts the fall |
+| Ji-ho | Emerald green | Wind | Twin-pronged blade | Releases his own secure grip to catch a falling training partner |
 | Rudrani | Radiant gold | Force / earth | Two long-handled hammers | Turns the blow away from a stranger, into her own wall |
 | Marcus | Pure white | Light | Javelin of light | Lowers his weapon and kneels to meet a dying stranger's eyes |
 
@@ -153,5 +172,21 @@ Colors come from the brief's proposed mapping. Element names for Rudrani and Mar
 
 ## 7. Tone limits
 
-- The strike in shot 05 is silhouette and light loss. No blood, wound or visible penetration. The child has already dissolved into ash.
+- Shot 05 order: the child dissolves completely, the ground is seen empty, and only then does K'darr rise and strike.
+- The strike plays through two adult silhouettes, KRON's reaction and extinguishing light. No blood, wound or visible penetration.
+- What the child was, and who sent it, is never explained. The matching eyes are the only clue.
 - The flagship is assumed to be K'darr's [PROPOSED]. Vaelen's line suggests foreknowledge; nothing states the crew's allegiance.
+- **Dialogue:** no shot depends on lip sync. Speakers are off screen, turned away, or have the mouth hidden. No explanatory narration.
+
+## 8. PENDING DECISIONS
+
+These are open. Nothing in the plan settles them, and they do not block saving Phase 1.
+
+| Decision | Status | Constraint |
+|---|---|---|
+| Vale Estate's location | PENDING | It must be dark there at 02:00 UTC, or shot 08 needs the morning-shadow treatment |
+| Facial designs of Jake, Adrian, Ji-ho, Rudrani and Marcus, including skin tone, face shape and eye color | PENDING | Text prompts will not hold a face across clips |
+| Voice casting, all speaking roles | PENDING | |
+| End-credit names | PENDING | |
+
+**Gate:** character references must be approved before any narrative clip is generated.

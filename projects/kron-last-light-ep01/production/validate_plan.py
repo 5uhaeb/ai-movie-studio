@@ -12,9 +12,9 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 TOP = {'title', 'episode', 'width', 'height', 'fps', 'narrative_duration_sec', 'opening_title_duration_sec',
        'end_credits_duration_sec', 'transition_overlap_total_sec', 'estimated_final_duration_sec',
-       'approval_status', 'shots'}
+       'approval_status', 'shots', 'post_captions', 'pending_decisions'}
 SHOT = {'shot_id', 'duration_sec', 'shot_type', 'camera_movement', 'subject_action', 'lighting',
-        'voiceover_text', 'video_prompt', 'characters', 'location', 'elemental_color', 'action_beats',
+        'voiceover_text', 'dialogue', 'video_prompt', 'characters', 'location', 'elemental_color', 'action_beats',
         'sound_design_notes', 'continuity_checks', 'reference_requirements', 'expected_clip_path'}
 LOCK = {'KRON': 'KRON', "K'darr": 'KDARR', 'Jioraa': 'JIORAA', "K'rolak": 'KROLAK', 'Vaelen': 'VAELEN',
         'Rygor': 'RYGOR', 'Jake Moreno': 'JAKE', 'Adrian Vale': 'ADRIAN', 'Han Ji-ho': 'JIHO',
@@ -23,15 +23,15 @@ LOCK = {'KRON': 'KRON', "K'darr": 'KDARR', 'Jioraa': 'JIORAA', "K'rolak": 'KROLA
 PLAN = [
     (['ENV_FLAGSHIP'], ['Vaelen', 'Rygor', "K'rolak"], ['filing']),
     (['ENV_SANCTUM'], ['Jioraa'], ['tear freezes']),
-    (['ENV_RIDGE'], ['KRON', "K'darr"], ['wrenches the scepter away']),
-    (['ENV_RIDGE'], ['KRON', "K'darr", 'Child apparition'], ['opens the fist', 'crying child']),
-    (['ENV_RIDGE'], ['KRON', "K'darr", 'Child apparition'], ['milky white', 'from behind']),
+    (['ENV_RIDGE'], ['KRON', "K'darr"], ['knocks the staff aside', 'keeps hold of the staff']),
+    (['ENV_RIDGE'], ['KRON', "K'darr", 'Child apparition'], ['opens the fist', 'crying child', 'planted']),
+    (['ENV_RIDGE'], ['KRON', "K'darr", 'Child apparition'], ['milky white', 'dissolves completely', 'draws the scepter tip out of the ash']),
     (['ENV_RIDGE'], ['KRON'], ['Five separate lights', 'Earth']),
-    (['ENV_NYC'], ['Jake Moreno'], ['pour into the hilt']),
-    (['ENV_VALE'], ['Adrian Vale'], ['column of rain', 'trident']),
-    (['ENV_SEOUL', 'DIMMING'], ['Han Ji-ho'], ['twin-pronged blade spins', 'wind']),
-    (['ENV_HYDERABAD', 'DIMMING'], ['Rudrani Varma'], ['two hammers', 'crack splits']),
-    (['ENV_LONDON'], ['Marcus Cole', 'KRON'], ['broom crumbles to ash', 'javelin', 'vision of KRON']),
+    (['ENV_NYC', 'PULSE'], ['Jake Moreno'], ['pour into the hilt']),
+    (['ENV_VALE', 'PULSE'], ['Adrian Vale'], ['column of rain', 'trident']),
+    (['ENV_SEOUL', 'DIMMING', 'PULSE', 'PARTNER'], ['Han Ji-ho'], ['releases the rope', 'catching the partner', 'blade spins', 'wind']),
+    (['ENV_HYDERABAD', 'DIMMING', 'PULSE'], ['Rudrani Varma'], ['two hammers', 'crack splits']),
+    (['ENV_LONDON', 'PULSE'], ['Marcus Cole', 'KRON'], ['broom crumbles to ash', 'javelin', 'vision of KRON']),
     (['ENV_ORBIT'], [], ['widens', 'tear', 'Earth']),
 ]
 COLORS = {7: 'crimson red', 8: 'cobalt blue', 9: 'emerald green', 10: 'radiant gold', 11: 'pure white'}
@@ -64,7 +64,7 @@ def check(plan, movie, locks):
     for number, (shot, (envs, cast, words)) in enumerate(zip(shots, PLAN), 1):
         sid, prompt, length = shot['shot_id'], shot['video_prompt'], shot['duration_sec']
         need(6 <= length <= 10, f'{sid}: duration outside 6-10s')
-        need(all(shot[k] for k in SHOT - {'voiceover_text', 'characters'}), f'{sid}: empty field')
+        need(all(shot[k] for k in SHOT - {'voiceover_text', 'dialogue', 'characters'}), f'{sid}: empty field')
         need(shot['expected_clip_path'] == f'raw_clips/{sid}.mp4', f'{sid}: wrong clip path')
         need(shot['characters'] == cast, f'{sid}: cast differs from the brief')
         for key in ['STYLE', 'NEGATIVE', *envs, *(LOCK[c] for c in cast)]:
@@ -85,6 +85,26 @@ def check(plan, movie, locks):
             need(shot['elemental_color'] == COLORS[number], f'{sid}: wrong elemental color')
             for color in COLORS.values():
                 need((color in own) == (color == COLORS[number]), f'{sid}: power color error: {color}')
+        lines = shot['dialogue']
+        need('\n'.join(f'{d["speaker"]}: {d["text"]}' for d in lines) == shot['voiceover_text'],
+             f'{sid}: dialogue differs from voiceover_text')
+        clock = 0
+        for d in lines:
+            span = d['end_sec'] - d['start_sec']
+            need(d['start_sec'] >= clock and span > 0 and d['end_sec'] <= length, f'{sid}: dialogue timing is wrong')
+            need(len(d['text'].split()) <= 4 * span, f'{sid}: dialogue is too fast')
+            need(not d['lip_sync_required'], f'{sid}: needs lip sync')
+            clock = d['end_sec']
+    for number in (9, 10):
+        need(not re.search(r'night|moon', shots[number - 1]['video_prompt'], re.I), f'shot_{number:02}: described as night')
+    need(len({shots[n - 1]['sound_design_notes'].split('. ')[0] for n in range(7, 12)}) == 1
+         and shots[6]['sound_design_notes'].startswith('SHARED PULSE'), 'shots 07-11: shared pulse sound differs')
+    need([c['shot_id'] for c in plan['post_captions']] == ['shot_07'], 'only shot_07 may carry the caption')
+    need(all('UTC' not in s['video_prompt'] for s in shots), 'caption text must stay out of prompts')
+    betrayal = shots[4]['action_beats']
+    need(next(b['end_sec'] for b in betrayal if 'dissolves completely' in b['action'])
+         < next(b['start_sec'] for b in betrayal if 'drives forward' in b['action']), 'shot_05: child present at strike')
+    need(bool(plan['pending_decisions']), 'pending decisions are not listed')
     for number in (6, 12):
         for color in COLORS.values():
             need(color in shots[number - 1]['elemental_color'] and color in shots[number - 1]['video_prompt'],

@@ -5,13 +5,29 @@
   "width": 1920,
   "height": 1080,
   "fps": 24,
-  "narrative_duration_sec": 96,
+  "narrative_duration_sec": 98,
   "opening_title_duration_sec": 2.5,
   "end_credits_duration_sec": 3.5,
   "transition_overlap_total_sec": 1.0,
-  "estimated_final_duration_sec": 101.0,
+  "estimated_final_duration_sec": 103.0,
   "approval_status": "pending",
+  "revision": 2,
   "opening_title_after": "shot_02",
+  "post_captions": [
+    {
+      "shot_id": "shot_07",
+      "text": "02:00 UTC",
+      "start_sec": 0.5,
+      "end_sec": 3.0
+    }
+  ],
+  "pending_decisions": [
+    "Vale Estate location",
+    "Facial designs for Jake, Adrian, Ji-ho, Rudrani and Marcus",
+    "Voice casting",
+    "End-credit names"
+  ],
+  "generation_gate": "Character references must be approved before any narrative clip is generated.",
   "transitions": [
     {
       "after": "shot_01",
@@ -37,7 +53,25 @@
       "subject_action": "Vaelen reads the stillness of his floating iron filings while Rygor grips his chained axe and K'rolak guards the sealed sanctum door.",
       "lighting": "Cold low starlight from the viewports, hard rim light on armor and bronze, deep black shadow.",
       "voiceover_text": "VAELEN: He will show mercy. He always does.\nRYGOR: Then it is done.",
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The obsidian deck of a deep-space flagship, black mirror-polished floor, tall viewports onto a desaturated slate-grey starfield, cold low light. Character: Vaelen, a lean older man with a bronze blindfold, shaved head and long slate-grey coat, a few iron filings floating around his raised hand. Character: Rygor, a broad heavy-shouldered man with a short iron-grey beard and dark leather harness, carrying a chained axe with its chain wrapped around his left forearm. Character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Shot: Medium-wide three-shot. Vaelen stands foreground left, Rygor midground right, K'rolak centered in the background before a sealed circular dark-glass door. Camera: Slow push-in toward the raised hand. Action over 8 seconds: 0-2s: Iron filings drift in a slow ring around Vaelen's raised hand; the other two stand motionless. 2-5s: Vaelen tilts his blindfolded face toward the filings and speaks quietly. 5-6.5s: Rygor tightens his grip and the chain pulls taut as he answers. 6.5-8s: Every filing stops dead in the air at once; nobody moves. Lighting: Cold low starlight from the viewports, hard rim light on armor and bronze, deep black shadow. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "dialogue": [
+        {
+          "speaker": "VAELEN",
+          "text": "He will show mercy. He always does.",
+          "start_sec": 2.2,
+          "end_sec": 4.6,
+          "mouth": "hidden behind his raised hand",
+          "lip_sync_required": false
+        },
+        {
+          "speaker": "RYGOR",
+          "text": "Then it is done.",
+          "start_sec": 5.2,
+          "end_sec": 6.3,
+          "mouth": "lost in shadow and beard",
+          "lip_sync_required": false
+        }
+      ],
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The obsidian deck of a deep-space flagship, black mirror-polished floor, tall viewports onto a desaturated slate-grey starfield, cold low light. Character: Vaelen, a lean older man with a bronze blindfold, shaved head and long slate-grey coat, a few iron filings floating around his raised hand. Character: Rygor, a broad heavy-shouldered man with a short iron-grey beard and dark leather harness, carrying a chained axe with its chain wrapped around his left forearm. Character: K'rolak, eight feet tall in dark-iron armor, featureless helm, massive gauntlets, silent and protective. Shot: Medium-wide three-shot. Vaelen stands foreground left, Rygor midground right, K'rolak centered in the background before a sealed circular dark-glass door. Camera: Slow push-in toward the raised hand. Action over 8 seconds: 0-2s: Iron filings drift in a slow ring around Vaelen's raised hand; the other two stand motionless. 2-5s: Vaelen tilts his blindfolded face toward the filings, his raised hand covering his mouth from view. 5-6.5s: Rygor tightens his grip and the chain pulls taut, the lower half of his face in shadow. 6.5-8s: Every filing stops dead in the air at once; nobody moves. Lighting: Cold low starlight from the viewports, hard rim light on armor and bronze, deep black shadow. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "Vaelen",
         "Rygor",
@@ -54,12 +88,12 @@
         {
           "start_sec": 2,
           "end_sec": 5,
-          "action": "Vaelen tilts his blindfolded face toward the filings and speaks quietly."
+          "action": "Vaelen tilts his blindfolded face toward the filings, his raised hand covering his mouth from view."
         },
         {
           "start_sec": 5,
           "end_sec": 6.5,
-          "action": "Rygor tightens his grip and the chain pulls taut as he answers."
+          "action": "Rygor tightens his grip and the chain pulls taut, the lower half of his face in shadow."
         },
         {
           "start_sec": 6.5,
@@ -90,6 +124,7 @@
       "subject_action": "Jioraa kneels in the sanctum, begins to lower her hand to the glowing conduits, hesitates, and a single tear freezes on her cheek.",
       "lighting": "Cold silver light from the conduits below her face; her milky-white eyes are the brightest point.",
       "voiceover_text": "",
+      "dialogue": [],
       "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A circular dark-glass sanctum etched with silver conduits, cold silver light running faintly through the etched lines, darkness beyond the glass. Character: Jioraa, slight build, pale skin, luminous milky-white eyes, long straight ash-white hair, plain pale-grey gown, kneeling. Shot: Close-up. Framed from the chest up, face three-quarter to camera, one hand visible low in frame. Camera: Very slow push-in to her face. Action over 7 seconds: 0-2s: Her open hand lowers toward the silver conduits in the floor. 2-4s: Her hand stops a finger-width above the light and trembles once. 4-5.5s: One tear slides down her cheek. 5.5-7s: The tear freezes to ice halfway down; she holds completely still. Lighting: Cold silver light from the conduits below her face; her milky-white eyes are the brightest point. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "Jioraa"
@@ -136,10 +171,11 @@
       "duration_sec": 9,
       "shot_type": "Wide two-shot in profile",
       "camera_movement": "Slow lateral track to the right, settling into a hold.",
-      "subject_action": "KRON walks through K'darr's assault on the ash ridge, catches the Scepter of Darkness, tears it from his hands and drives him down.",
+      "subject_action": "K'darr lunges with the Scepter of Darkness; KRON deflects it with his forearm so its tip drives into the ash, and forces K'darr to one knee, his hand still on the staff.",
       "lighting": "Hard bone-white moonlight from behind, long black shadows, the air darkened around the scepter tip.",
       "voiceover_text": "",
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall black staff whose tip absorbs surrounding light. Shot: Wide two-shot in profile. KRON stands frame left facing right, K'darr frame right facing left, the split moon large behind them. Camera: Slow lateral track to the right, settling into a hold. Action over 9 seconds: 0-2.5s: Stillness. KRON and K'darr face each other across drifting ash. 2.5-4.5s: K'darr lunges with the scepter; KRON steps in and catches the staff one-handed. 4.5-5s: Everything holds for a single high-contrast impact frame. 5-7s: KRON wrenches the scepter away; it spins off and lands in the ash. 7-9s: KRON's open palm drives K'darr down onto one knee; ash settles around them. Lighting: Hard bone-white moonlight from behind, long black shadows, the air darkened around the scepter tip. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "dialogue": [],
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall black staff whose tip absorbs surrounding light. Shot: Wide two-shot in profile. KRON stands frame left facing right, K'darr frame right facing left, the split moon large behind them. Camera: Slow lateral track to the right, settling into a hold. Action over 9 seconds: 0-2.5s: Stillness. KRON and K'darr face each other across drifting ash, K'darr leveling the scepter with both hands. 2.5-4.5s: K'darr lunges; KRON steps in and knocks the staff aside with his bare forearm. 4.5-5s: Everything holds for a single high-contrast impact frame. 5-6.5s: The deflected scepter tip drives into the ash at far frame right; K'darr keeps hold of the staff. 6.5-9s: KRON's open palm presses K'darr's shoulder down until he drops to one knee, one hand still on the planted staff; ash settles. Lighting: Hard bone-white moonlight from behind, long black shadows, the air darkened around the scepter tip. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "KRON",
         "K'darr"
@@ -150,12 +186,12 @@
         {
           "start_sec": 0,
           "end_sec": 2.5,
-          "action": "Stillness. KRON and K'darr face each other across drifting ash."
+          "action": "Stillness. KRON and K'darr face each other across drifting ash, K'darr leveling the scepter with both hands."
         },
         {
           "start_sec": 2.5,
           "end_sec": 4.5,
-          "action": "K'darr lunges with the scepter; KRON steps in and catches the staff one-handed."
+          "action": "K'darr lunges; KRON steps in and knocks the staff aside with his bare forearm."
         },
         {
           "start_sec": 4.5,
@@ -164,20 +200,20 @@
         },
         {
           "start_sec": 5,
-          "end_sec": 7,
-          "action": "KRON wrenches the scepter away; it spins off and lands in the ash."
+          "end_sec": 6.5,
+          "action": "The deflected scepter tip drives into the ash at far frame right; K'darr keeps hold of the staff."
         },
         {
-          "start_sec": 7,
+          "start_sec": 6.5,
           "end_sec": 9,
-          "action": "KRON's open palm drives K'darr down onto one knee; ash settles around them."
+          "action": "KRON's open palm presses K'darr's shoulder down until he drops to one knee, one hand still on the planted staff; ash settles."
         }
       ],
-      "sound_design_notes": "Ash wind, then a hard drop to silence before the strike. One dry thunder crack on the impact frame, a low bass tail, the staff thudding into ash.",
+      "sound_design_notes": "Ash wind, then a hard drop to silence before the strike. One dry thunder crack on the impact frame, a low bass tail, the scepter tip biting into ash.",
       "continuity_checks": [
         "KRON frame left, K'darr frame right.",
-        "KRON is unarmed throughout.",
-        "The scepter ends in the ash at frame right within reach.",
+        "KRON never grips or holds the scepter.",
+        "SCEPTER: starts in both of K'darr's hands; ends tip-down in the ash at far frame right with his right hand on the staff.",
         "The scepter tip darkens its surroundings and never glows.",
         "Mane drifts slowly even during fast movement."
       ],
@@ -194,10 +230,20 @@
       "duration_sec": 9,
       "shot_type": "Medium-wide",
       "camera_movement": "Slow pull-back that reveals the child at frame left.",
-      "subject_action": "KRON stops his fist short of K'darr's face, opens his hand and spares him, then turns toward a crying child in the ash.",
+      "subject_action": "KRON stops his fist short of the kneeling K'darr, opens his hand and spares him; as KRON turns toward a crying child, K'darr's grip tightens on the planted scepter.",
       "lighting": "Bone-white moonlight from behind, soft fill off pale ash, faint elemental glow under KRON's skin.",
       "voiceover_text": "KRON: Go. Let one thing here live.",
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall black staff whose tip absorbs surrounding light. Character: a crying child of about seven with short dark hair and a simple torn ash-grey tunic, barefoot. Shot: Medium-wide. KRON stands center-left, K'darr kneels frame right with the scepter in the ash beside his hand, the child is revealed small at far frame left. Camera: Slow pull-back that reveals the child at frame left. Action over 9 seconds: 0-2s: KRON's fist stops a hand-width from the face of K'darr, who is on one knee. 2-4.5s: KRON slowly opens the fist, lowers it and speaks. 4.5-6.5s: K'darr bows his head; his fingers creep toward the scepter lying in the ash. 6.5-9s: KRON turns his head and shoulders left toward a small crying child standing alone in the ash. Lighting: Bone-white moonlight from behind, soft fill off pale ash, faint elemental glow under KRON's skin. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "dialogue": [
+        {
+          "speaker": "KRON",
+          "text": "Go. Let one thing here live.",
+          "start_sec": 2.3,
+          "end_sec": 4.4,
+          "mouth": "in profile, shadowed by his mane",
+          "lip_sync_required": false
+        }
+      ],
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall black staff whose tip absorbs surrounding light. Character: a crying child of about seven with short dark hair and a simple torn ash-grey tunic, barefoot. Shot: Medium-wide. KRON stands center-left, K'darr kneels frame right leaning on the planted scepter, the child is revealed small at far frame left. Camera: Slow pull-back that reveals the child at frame left. Action over 9 seconds: 0-2s: KRON's fist stops a hand-width from K'darr, who is on one knee, his right hand on the scepter planted tip-down in the ash. 2-4.5s: KRON slowly opens the fist and lowers it, his mane shadowing his mouth. 4.5-7s: KRON turns his head and shoulders left toward a small crying child standing alone in the ash. 7-9s: Behind KRON's back, K'darr's fingers close hard around the planted staff; he does not rise yet. Lighting: Bone-white moonlight from behind, soft fill off pale ash, faint elemental glow under KRON's skin. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "KRON",
         "K'darr",
@@ -209,34 +255,34 @@
         {
           "start_sec": 0,
           "end_sec": 2,
-          "action": "KRON's fist stops a hand-width from the face of K'darr, who is on one knee."
+          "action": "KRON's fist stops a hand-width from K'darr, who is on one knee, his right hand on the scepter planted tip-down in the ash."
         },
         {
           "start_sec": 2,
           "end_sec": 4.5,
-          "action": "KRON slowly opens the fist, lowers it and speaks."
+          "action": "KRON slowly opens the fist and lowers it, his mane shadowing his mouth."
         },
         {
           "start_sec": 4.5,
-          "end_sec": 6.5,
-          "action": "K'darr bows his head; his fingers creep toward the scepter lying in the ash."
+          "end_sec": 7,
+          "action": "KRON turns his head and shoulders left toward a small crying child standing alone in the ash."
         },
         {
-          "start_sec": 6.5,
+          "start_sec": 7,
           "end_sec": 9,
-          "action": "KRON turns his head and shoulders left toward a small crying child standing alone in the ash."
+          "action": "Behind KRON's back, K'darr's fingers close hard around the planted staff; he does not rise yet."
         }
       ],
-      "sound_design_notes": "Wind thins under KRON's line, which ends by 4.5s. Ash whispers under creeping fingers. A child's distant sob arrives at 6.5s with no visible source for a beat.",
+      "sound_design_notes": "Wind thins under KRON's line. A child's distant sob arrives at 4.5s, before its source is seen. A dry creak of fingers on the staff at 7s.",
       "continuity_checks": [
         "K'darr stays frame right; the child appears at frame left.",
-        "The scepter is on the ground, not in his hands.",
+        "SCEPTER: planted tip-down in the ash at frame right, K'darr's right hand on it from first frame to last.",
         "The child's eyes are ordinary dark brown here.",
-        "KRON is unarmed."
+        "KRON never touches the scepter."
       ],
       "reference_requirements": [
         "KRON: compassionate expression, open hand",
-        "K'darr: kneeling pose",
+        "K'darr: kneeling pose with planted scepter",
         "Child: full body, crying expression",
         "Ash ridge environment plate"
       ],
@@ -244,13 +290,14 @@
     },
     {
       "shot_id": "shot_05",
-      "duration_sec": 8,
+      "duration_sec": 9,
       "shot_type": "Low-angle deep-focus medium",
-      "camera_movement": "Slow push-in that stops dead on the impact frame.",
-      "subject_action": "KRON kneels to the child, whose eyes flash milky white before it dissolves into ash; behind him K'darr rises and the Scepter of Darkness strikes him from behind in silhouette.",
-      "lighting": "Bone-white moonlight that is swallowed as the scepter nears; the impact becomes a stark black-and-white silhouette.",
-      "voiceover_text": "K'DARR: The light is mine now.",
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall black staff whose tip absorbs surrounding light. Character: a crying child of about seven with short dark hair and a simple torn ash-grey tunic, barefoot. Shot: Low-angle deep-focus medium. The child is in the foreground at frame left with its face visible, KRON is center facing left toward it, K'darr is in the background at frame right. Restrained and non-graphic, no blood. Camera: Slow push-in that stops dead on the impact frame. Action over 8 seconds: 0-2s: KRON, on one knee, reaches an open hand toward the child. 2-3.5s: The child's dark brown eyes turn luminous milky white; it stops crying. 3.5-4.5s: The child dissolves silently into ash; K'darr rises tall behind KRON with the scepter in both hands. 4.5-5.5s: K'darr thrusts from behind; one held impact frame in pure silhouette, contact hidden by KRON's mane, with no wound shown. 5.5-8s: The moonlight dims around them, KRON's veins flicker, his head bows, and K'darr leans in to speak. Lighting: Bone-white moonlight that is swallowed as the scepter nears; the impact becomes a stark black-and-white silhouette. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "camera_movement": "Slow push-in toward KRON that stops dead on the impact frame.",
+      "subject_action": "The child's eyes flash milky white and it dissolves completely into ash; only then does K'darr rise, draw the scepter from the ash and strike KRON from behind in silhouette.",
+      "lighting": "Bone-white moonlight that drains away as the scepter nears; the strike is a stark black-and-white silhouette; then KRON's vein light gutters.",
+      "voiceover_text": "",
+      "dialogue": [],
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Character: K'darr, watchtower-tall with a razor-lean angular silhouette, gaunt ash-pale face, shifting shadow-cloth robes, his weapon the Scepter of Darkness, a tall black staff whose tip absorbs surrounding light. Character: a crying child of about seven with short dark hair and a simple torn ash-grey tunic, barefoot. Shot: Low-angle deep-focus medium. The child begins in the foreground at frame left with its face visible, KRON is center facing left toward it, K'darr is a staff's length behind KRON at frame right, one hand on the scepter planted in the ash. Restrained and non-graphic, no blood. Camera: Slow push-in toward KRON that stops dead on the impact frame. Action over 9 seconds: 0-2s: KRON, on one knee, reaches an open hand toward the child. 2-3.5s: The child's dark brown eyes turn luminous milky white; it stops crying. 3.5-4.5s: The child dissolves completely into falling ash; KRON's hand hangs over empty ground. 4.5-6s: Behind KRON, within the staff's reach, K'darr rises to full height and draws the scepter tip out of the ash. 6-7s: Two adult silhouettes only: K'darr's staff drives forward behind KRON; one held impact frame, contact hidden by KRON's mane. 7-9s: KRON's eyes widen, his breath stops, his veins flicker and the moonlight around him goes out. Lighting: Bone-white moonlight that drains away as the scepter nears; the strike is a stark black-and-white silhouette; then KRON's vein light gutters. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "KRON",
         "K'darr",
@@ -272,44 +319,67 @@
         {
           "start_sec": 3.5,
           "end_sec": 4.5,
-          "action": "The child dissolves silently into ash; K'darr rises tall behind KRON with the scepter in both hands."
+          "action": "The child dissolves completely into falling ash; KRON's hand hangs over empty ground."
         },
         {
           "start_sec": 4.5,
-          "end_sec": 5.5,
-          "action": "K'darr thrusts from behind; one held impact frame in pure silhouette, contact hidden by KRON's mane, with no wound shown."
+          "end_sec": 6,
+          "action": "Behind KRON, within the staff's reach, K'darr rises to full height and draws the scepter tip out of the ash."
         },
         {
-          "start_sec": 5.5,
-          "end_sec": 8,
-          "action": "The moonlight dims around them, KRON's veins flicker, his head bows, and K'darr leans in to speak."
+          "start_sec": 6,
+          "end_sec": 7,
+          "action": "Two adult silhouettes only: K'darr's staff drives forward behind KRON; one held impact frame, contact hidden by KRON's mane."
+        },
+        {
+          "start_sec": 7,
+          "end_sec": 9,
+          "action": "KRON's eyes widen, his breath stops, his veins flicker and the moonlight around him goes out."
         }
       ],
-      "sound_design_notes": "The sob cuts off exactly as the eyes change. Total silence through the rise. One thunder crack with its tail removed on the strike, then a muffled heartbeat under the line, spoken 6 to 7.5s.",
+      "sound_design_notes": "The sob cuts off exactly as the eyes change. Soft ash fall, then total silence through the rise. One thunder crack with its tail removed on the strike. A muffled heartbeat. No dialogue.",
       "continuity_checks": [
-        "Child's eyes match Jioraa in shot_02.",
-        "Child is fully gone before the strike begins.",
+        "Child's eyes match Jioraa in shot_02; nothing explains why.",
+        "Child is completely gone by 4.5s, 1.5s before the strike.",
+        "SCEPTER: planted at frame right under K'darr's hand, then drawn out from 4.5s, then the strike from behind.",
         "No blood, wound or visible penetration.",
-        "K'darr remains frame right.",
-        "KRON's clothing is unchanged."
+        "K'darr remains behind KRON on the frame-right side."
       ],
       "reference_requirements": [
         "Child: face with brown eyes and with milky-white eyes",
         "Jioraa: eye detail for matching",
-        "KRON: kneeling pose",
-        "K'darr: standing with scepter"
+        "KRON: kneeling pose, shock expression",
+        "K'darr: rising with scepter, silhouette"
       ],
       "expected_clip_path": "raw_clips/shot_05.mp4"
     },
     {
       "shot_id": "shot_06",
-      "duration_sec": 9,
+      "duration_sec": 10,
       "shot_type": "Low-angle wide",
       "camera_movement": "Slow tilt up from KRON to the sky.",
       "subject_action": "Dying on his knees, KRON opens his arms and releases five lights that streak toward distant Earth as his veins go dark and his drifting mane falls still.",
       "lighting": "Dim moonlight, then five saturated lights that briefly paint the ash before leaving it grey.",
-      "voiceover_text": "KRON: No. Theirs.",
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Shot: Low-angle wide. KRON is on both knees at the bottom of frame, facing the camera, with open sky above and no one else visible. His silhouette stays at the lower edge as the camera tilts. Camera: Slow tilt up from KRON to the sky. Action over 9 seconds: 0-2s: KRON, kneeling alone, lifts his head and speaks. 2-3.5s: He opens his arms; all five veins blaze at full strength. 3.5-6.5s: Five separate lights rise from him one by one, crimson red, cobalt blue, pure white, emerald green, radiant gold; each matching vein goes dark as its light leaves. 6.5-8s: The five lights streak together toward a tiny pale-blue Earth among the stars. 8-9s: Below, KRON's mane falls still for the first time and the ridge returns to grey. Lighting: Dim moonlight, then five saturated lights that briefly paint the ash before leaving it grey. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "voiceover_text": "K'DARR (O.S.): The light is mine now.\nKRON: No. Theirs.",
+      "dialogue": [
+        {
+          "speaker": "K'DARR (O.S.)",
+          "text": "The light is mine now.",
+          "start_sec": 0.3,
+          "end_sec": 1.7,
+          "mouth": "off screen",
+          "lip_sync_required": false
+        },
+        {
+          "speaker": "KRON",
+          "text": "No. Theirs.",
+          "start_sec": 2.3,
+          "end_sec": 3.5,
+          "mouth": "hidden, head bowed under his mane",
+          "lip_sync_required": false
+        }
+      ],
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: The Graveyard World, a barren ash and basalt ridge under a bone-white moon split wide by a sea-sized chasm, desaturated slate-grey palette, thin drifting ash. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Shot: Low-angle wide. KRON is on both knees at the bottom of frame, facing the camera, with open sky above and no one else visible. His silhouette stays at the lower edge as the camera tilts. Camera: Slow tilt up from KRON to the sky. Action over 10 seconds: 0-2s: KRON kneels alone and motionless, head bowed, mane hiding his mouth. 2-4s: He stays bowed for a long breath, then lifts his head. 4-5s: He opens his arms; all five veins blaze at full strength. 5-7.5s: Five separate lights rise from him one by one, crimson red, cobalt blue, pure white, emerald green, radiant gold; each matching vein goes dark as its light leaves. 7.5-9s: The five lights streak together toward a tiny pale-blue Earth among the stars. 9-10s: Below, KRON's mane falls still for the first time and the ridge returns to grey. Lighting: Dim moonlight, then five saturated lights that briefly paint the ash before leaving it grey. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "KRON"
       ],
@@ -319,34 +389,39 @@
         {
           "start_sec": 0,
           "end_sec": 2,
-          "action": "KRON, kneeling alone, lifts his head and speaks."
+          "action": "KRON kneels alone and motionless, head bowed, mane hiding his mouth."
         },
         {
           "start_sec": 2,
-          "end_sec": 3.5,
+          "end_sec": 4,
+          "action": "He stays bowed for a long breath, then lifts his head."
+        },
+        {
+          "start_sec": 4,
+          "end_sec": 5,
           "action": "He opens his arms; all five veins blaze at full strength."
         },
         {
-          "start_sec": 3.5,
-          "end_sec": 6.5,
+          "start_sec": 5,
+          "end_sec": 7.5,
           "action": "Five separate lights rise from him one by one, crimson red, cobalt blue, pure white, emerald green, radiant gold; each matching vein goes dark as its light leaves."
         },
         {
-          "start_sec": 6.5,
-          "end_sec": 8,
+          "start_sec": 7.5,
+          "end_sec": 9,
           "action": "The five lights streak together toward a tiny pale-blue Earth among the stars."
         },
         {
-          "start_sec": 8,
-          "end_sec": 9,
+          "start_sec": 9,
+          "end_sec": 10,
           "action": "Below, KRON's mane falls still for the first time and the ridge returns to grey."
         }
       ],
-      "sound_design_notes": "Heartbeat slows under the line, spoken 0.5 to 2s. Each light leaves with one low string tone, five in all, forming an open chord. The heartbeat stops as the mane settles.",
+      "sound_design_notes": "Heartbeat slows under the two lines, with a pause between them. Each light leaves with one low string tone, five in all, forming an open chord. The heartbeat stops as the mane settles.",
       "continuity_checks": [
         "Exactly five lights, in order red, blue, white, green, gold.",
         "Veins dark by the end.",
-        "K'darr and scepter are out of frame.",
+        "SCEPTER: out of frame with K'darr; no staff visible.",
         "The mane stops drifting only at the end."
       ],
       "reference_requirements": [
@@ -364,7 +439,8 @@
       "subject_action": "Jake wakes with a lava-hilted sword in his hand, sees his way out, but turns back to stand between the fire and his neighbors' wall, and the sword absorbs the flames.",
       "lighting": "Warm amber firelight against near-black shadow, falling to a single crimson red glow from the hilt.",
       "voiceover_text": "",
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A small dark New York City apartment at night lit by warm amber firelight. Character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers, holding a straight broadsword with churning molten lava inside its hilt. Shot: Medium-wide. The open apartment door is at frame left, the couch in the center, the burning shared wall at frame right. Camera: Slow push-in toward the sword hilt. Action over 8 seconds: 0-1.5s: The firelight dips for half a second; Jake jolts up from a couch with the sword already in his hand as fire climbs the right-hand wall. 1.5-3.5s: He stumbles to the open front door at frame left, one step from safety, then looks back at the sound of thumping behind the burning wall. 3.5-5s: He turns away from the door and plants himself between the fire and the wall, sword raised in both hands. 5-8s: The flames bend and pour into the hilt until the room is dark; the lava inside churns crimson red and steam curls off his sleeves. Lighting: Warm amber firelight against near-black shadow, falling to a single crimson red glow from the hilt. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "dialogue": [],
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A small dark New York City apartment at night lit by warm amber firelight. In the first half second every light source in frame dips sharply together. Character: Jake Moreno, 21, lean, dark tousled hair, tired eyes, casual grey hoodie over a plain grey t-shirt, dark joggers, holding a straight broadsword with churning molten lava inside its hilt. Shot: Medium-wide. The open apartment door is at frame left, the couch in the center, the burning shared wall at frame right. Camera: Slow push-in toward the sword hilt. Action over 8 seconds: 0-1.5s: Jake jolts up from a couch with the sword already in his hand as fire climbs the right-hand wall. 1.5-3.5s: He stumbles to the open front door at frame left, one step from safety, then looks back at the sound of thumping behind the burning wall. 3.5-5s: He turns away from the door and plants himself between the fire and the wall, sword raised in both hands. 5-8s: The flames bend and pour into the hilt until the room is dark; the lava inside churns crimson red and steam curls off his sleeves. Lighting: Warm amber firelight against near-black shadow, falling to a single crimson red glow from the hilt. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "Jake Moreno"
       ],
@@ -374,7 +450,7 @@
         {
           "start_sec": 0,
           "end_sec": 1.5,
-          "action": "The firelight dips for half a second; Jake jolts up from a couch with the sword already in his hand as fire climbs the right-hand wall."
+          "action": "Jake jolts up from a couch with the sword already in his hand as fire climbs the right-hand wall."
         },
         {
           "start_sec": 1.5,
@@ -392,12 +468,12 @@
           "action": "The flames bend and pour into the hilt until the room is dark; the lava inside churns crimson red and steam curls off his sleeves."
         }
       ],
-      "sound_design_notes": "The shared pulse: every sound dips for half a second. Fire roar, muffled thumping from neighbors through the wall, then the roar sucked inward to a lava-to-steam hiss. Ends on his breathing.",
+      "sound_design_notes": "SHARED PULSE, identical in shots 07-11: all sound drops out for half a second under one low sub-bass thud. Fire roar, muffled thumping from neighbors through the wall, then the roar sucked inward to a lava-to-steam hiss. Ends on his breathing.",
       "continuity_checks": [
         "Lava stays inside the hilt, not on the blade.",
         "Sword is straight, not curved.",
         "Jake is unburned and his hoodie is unchanged.",
-        "Post adds the single 02:00 UTC super over the head."
+        "Post adds the only 02:00 UTC caption in the film over this shot."
       ],
       "reference_requirements": [
         "Jake: full body, face, exhausted and resolved expressions",
@@ -414,7 +490,8 @@
       "subject_action": "Adrian wakes to a trident hanging in a column of rain inside his bedroom; instead of seizing it he offers an open palm, and it lowers itself to him.",
       "lighting": "Cool silver-blue light carried by the rain, the room edges in deep shadow, cobalt blue accents on the trident.",
       "voiceover_text": "",
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A dark high-ceilinged bedroom in the old Vale Estate at night, cool silver-blue light on localized indoor rain. Character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot, with a dark-metal trident. Shot: Wide, symmetrical. The rain column and vertical trident stand in the center, Adrian enters from frame left, the bed and tall windows sit behind. Camera: Slow push-in along the center axis. Action over 8 seconds: 0-2s: The silver-blue light dips for half a second; a narrow column of rain falls from the dry ceiling around the hovering trident as Adrian rises from his bed. 2-4s: He walks to the edge of the rain, reaches as if to grab the shaft, and stops himself. 4-6s: He turns his hand over and holds it out, palm up and open, and waits. 6-8s: The trident lowers itself into his palm; every raindrop hangs motionless and glows cobalt blue. Lighting: Cool silver-blue light carried by the rain, the room edges in deep shadow, cobalt blue accents on the trident. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "dialogue": [],
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A dark high-ceilinged bedroom in the old Vale Estate at night, cool silver-blue light on localized indoor rain. In the first half second every light source in frame dips sharply together. Character: Adrian Vale, 23, composed, clean-cut short hair, plain dark navy sleepwear, barefoot, with a dark-metal trident. Shot: Wide, symmetrical. The rain column and vertical trident stand in the center, Adrian enters from frame left, the bed and tall windows sit behind. Camera: Slow push-in along the center axis. Action over 8 seconds: 0-2s: A narrow column of rain falls from the dry ceiling around the hovering trident as Adrian rises from his bed. 2-4s: He walks to the edge of the rain, reaches as if to grab the shaft, and stops himself. 4-6s: He turns his hand over and holds it out, palm up and open, and waits. 6-8s: The trident lowers itself into his palm; every raindrop hangs motionless and glows cobalt blue. Lighting: Cool silver-blue light carried by the rain, the room edges in deep shadow, cobalt blue accents on the trident. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "Adrian Vale"
       ],
@@ -424,7 +501,7 @@
         {
           "start_sec": 0,
           "end_sec": 2,
-          "action": "The silver-blue light dips for half a second; a narrow column of rain falls from the dry ceiling around the hovering trident as Adrian rises from his bed."
+          "action": "A narrow column of rain falls from the dry ceiling around the hovering trident as Adrian rises from his bed."
         },
         {
           "start_sec": 2,
@@ -442,7 +519,7 @@
           "action": "The trident lowers itself into his palm; every raindrop hangs motionless and glows cobalt blue."
         }
       ],
-      "sound_design_notes": "The shared pulse. Close indoor rain on floorboards with the rest of the room dry and quiet. All rain stops at once at 6s, leaving one low, soft tone.",
+      "sound_design_notes": "SHARED PULSE, identical in shots 07-11: all sound drops out for half a second under one low sub-bass thud. Close indoor rain on floorboards with the rest of the room dry and quiet. All rain stops at once at 6s, leaving one low, soft tone.",
       "continuity_checks": [
         "Rain falls only inside the central column.",
         "Trident has three prongs and points upward.",
@@ -461,10 +538,11 @@
       "duration_sec": 7,
       "shot_type": "Low-angle wide",
       "camera_movement": "Slow downward crane following the fall.",
-      "subject_action": "Ji-ho slips from a high training beam, lets a safety rope pass untouched and trusts the fall; the spinning twin-pronged blade raises a wind that sets him down.",
-      "lighting": "Cool window light sinking to eclipse-like dusk against warm interior lamps, with a thin emerald green edge on the wind.",
+      "subject_action": "Holding a climbing rope securely, Ji-ho lets go to catch a falling training partner; the spinning twin-pronged blade raises a wind that cushions them both.",
+      "lighting": "Cool morning window light swept into colorless gloom by a passing shadow, warm interior lamps, a thin emerald green edge on the wind, morning light returning at the end.",
       "voiceover_text": "",
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A wooden-floored martial-arts training hall in Seoul, cool window light against warm interior practical lamps. It is morning, but an unnatural supernatural dimming has briefly dropped the daylight to an eerie eclipse-like dusk. Character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers, with a spinning twin-pronged blade, two parallel steel prongs on a single grip. Shot: Low-angle wide. The beam is at the top of frame, one rope hangs at the right, tall windows stand behind. Camera: Slow downward crane following the fall. Action over 7 seconds: 0-1.5s: The window light and lamps dip for half a second; Ji-ho loses his footing on a high wooden beam and falls. 1.5-3s: A hanging rope passes within reach of his fingers; he opens his hand, lets it go by and breathes out. 3-5s: The twin-pronged blade spins flat beneath him, raising a clean spiral of emerald green wind that slows him. 5-7s: He hangs a hand-width above the floor, lands softly on one foot, and the blade spins to rest in his grip. Lighting: Cool window light sinking to eclipse-like dusk against warm interior lamps, with a thin emerald green edge on the wind. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "dialogue": [],
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A wooden-floored martial-arts training hall in Seoul, cool window light against warm interior practical lamps. In the first half second every light source in frame dips sharply together. It is morning. A brief unnatural shadow sweeps across the location and drops the daylight to a dim, colorless gloom. Character: Han Ji-ho, 22, lean martial-arts build, short black hair, white training shirt with grey sleeves, grey training trousers, with a spinning twin-pronged blade, two parallel steel prongs on a single grip. Shot: Low-angle wide. Two climbing ropes hang from the ceiling, tall windows stand behind. Only two people are in frame. Ji-ho is the clear focus; with him is an anonymous training partner in a plain all-white training uniform, seen only from behind, face never visible. Camera: Slow downward crane following the fall. Action over 7 seconds: 0-1.5s: An unnatural shadow sweeps across the bright windows; Ji-ho hangs safely from a climbing rope as the training partner beside him loses hold and drops. 1.5-3s: Ji-ho opens his hand, releases the rope and dives, catching the partner around the waist with one arm. 3-5s: The twin-pronged blade spins flat beneath them, raising a clean spiral of emerald green wind that slows them both. 5-7s: They land softly, Ji-ho's arm still shielding the partner; the blade settles into his free hand and morning light returns to the windows. Lighting: Cool morning window light swept into colorless gloom by a passing shadow, warm interior lamps, a thin emerald green edge on the wind, morning light returning at the end. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "Han Ji-ho"
       ],
@@ -474,33 +552,35 @@
         {
           "start_sec": 0,
           "end_sec": 1.5,
-          "action": "The window light and lamps dip for half a second; Ji-ho loses his footing on a high wooden beam and falls."
+          "action": "An unnatural shadow sweeps across the bright windows; Ji-ho hangs safely from a climbing rope as the training partner beside him loses hold and drops."
         },
         {
           "start_sec": 1.5,
           "end_sec": 3,
-          "action": "A hanging rope passes within reach of his fingers; he opens his hand, lets it go by and breathes out."
+          "action": "Ji-ho opens his hand, releases the rope and dives, catching the partner around the waist with one arm."
         },
         {
           "start_sec": 3,
           "end_sec": 5,
-          "action": "The twin-pronged blade spins flat beneath him, raising a clean spiral of emerald green wind that slows him."
+          "action": "The twin-pronged blade spins flat beneath them, raising a clean spiral of emerald green wind that slows them both."
         },
         {
           "start_sec": 5,
           "end_sec": 7,
-          "action": "He hangs a hand-width above the floor, lands softly on one foot, and the blade spins to rest in his grip."
+          "action": "They land softly, Ji-ho's arm still shielding the partner; the blade settles into his free hand and morning light returns to the windows."
         }
       ],
-      "sound_design_notes": "The shared pulse. A foot slip, then no sound at all as the rope passes. A rising circular rush of wind and the thin ring of spinning steel, settling into one soft footfall.",
+      "sound_design_notes": "SHARED PULSE, identical in shots 07-11: all sound drops out for half a second under one low sub-bass thud. A rope snaps taut and a short gasp. No sound as Ji-ho lets go. A rising circular rush of wind and the thin ring of spinning steel, settling into soft footfalls.",
       "continuity_checks": [
+        "Ji-ho's grip is visibly secure before he lets go.",
+        "His release and the catch must read as one deliberate choice.",
+        "Partner is an extra: seen from behind, no visible face, no reference sheet.",
         "Blade has exactly two parallel prongs.",
-        "His open hand beside the rope must read clearly.",
-        "Windows show unnatural dusk, not night.",
+        "Morning before and after the shadow; never night.",
         "Accent is emerald green only."
       ],
       "reference_requirements": [
-        "Ji-ho: full body, face, falling pose",
+        "Ji-ho: full body, face, catching pose",
         "Twin-pronged blade: still and spinning",
         "Training hall environment plate"
       ],
@@ -512,9 +592,19 @@
       "shot_type": "Wide",
       "camera_movement": "Slow push-in, held still on the impact frame.",
       "subject_action": "Rudrani's new hammers drag her toward a stranger's car; she wrenches the swing away and splits her own family's compound wall instead.",
-      "lighting": "Dusty eclipse-like dusk cut by hard white headlight glare, with radiant gold light inside the crack.",
+      "lighting": "Dusty morning light swept into colorless gloom by a passing shadow, hard white headlight glare, radiant gold light inside the crack, morning light returning at the end.",
       "voiceover_text": "RUDRANI: Stay in the car!",
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A narrow lane outside a walled family compound in Hyderabad, dusty exterior light cut by car headlight glare. It is morning, but an unnatural supernatural dimming has briefly dropped the daylight to an eerie eclipse-like dusk. Character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas, gripping two massive long-handled hammers, one in each hand. Shot: Wide. The compound wall fills frame left, Rudrani is centered, the stopped car with bright headlights is at frame right. Camera: Slow push-in, held still on the impact frame. Action over 8 seconds: 0-1.5s: The daylight and headlights dip for half a second; Rudrani staggers as the weight of the two hammers drags her forward. 1.5-3.5s: The hammers swing toward a stopped car at frame right; the driver's silhouette throws up both hands behind the glare. 3.5-5s: She digs in her heels, cries out and twists her whole body away from the car. 5-6s: Both hammers hit the compound wall at frame left; one held impact frame, then a radiant gold crack splits it from top to bottom. 6-8s: Dust rolls past; she spins to face the car, wide-eyed, and shouts to the driver. Lighting: Dusty eclipse-like dusk cut by hard white headlight glare, with radiant gold light inside the crack. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "dialogue": [
+        {
+          "speaker": "RUDRANI",
+          "text": "Stay in the car!",
+          "start_sec": 6.6,
+          "end_sec": 7.6,
+          "mouth": "turned away from camera, in dust",
+          "lip_sync_required": false
+        }
+      ],
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A narrow lane outside a walled family compound in Hyderabad, dusty exterior light cut by car headlight glare. In the first half second every light source in frame dips sharply together. It is morning. A brief unnatural shadow sweeps across the location and drops the daylight to a dim, colorless gloom. Character: Rudrani Varma, 19, expressive face, dark hair tied back, casual cream cotton kurta and loose grey pyjamas, gripping two massive long-handled hammers, one in each hand. Shot: Wide. The compound wall fills frame left, Rudrani is centered, the stopped car with bright headlights is at frame right. Camera: Slow push-in, held still on the impact frame. Action over 8 seconds: 0-1.5s: An unnatural shadow sweeps along the sunlit lane; Rudrani staggers as the weight of the two hammers drags her forward. 1.5-3.5s: The hammers swing toward a stopped car at frame right; the driver's silhouette throws up both hands behind the glare. 3.5-5s: She digs in her heels, cries out and twists her whole body away from the car. 5-6s: Both hammers hit the compound wall at frame left; one held impact frame, then a radiant gold crack splits it from top to bottom. 6-8s: Dust rolls past as the shadow lifts and morning light returns; she spins toward the car, her back to the camera. Lighting: Dusty morning light swept into colorless gloom by a passing shadow, hard white headlight glare, radiant gold light inside the crack, morning light returning at the end. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "Rudrani Varma"
       ],
@@ -524,7 +614,7 @@
         {
           "start_sec": 0,
           "end_sec": 1.5,
-          "action": "The daylight and headlights dip for half a second; Rudrani staggers as the weight of the two hammers drags her forward."
+          "action": "An unnatural shadow sweeps along the sunlit lane; Rudrani staggers as the weight of the two hammers drags her forward."
         },
         {
           "start_sec": 1.5,
@@ -544,15 +634,15 @@
         {
           "start_sec": 6,
           "end_sec": 8,
-          "action": "Dust rolls past; she spins to face the car, wide-eyed, and shouts to the driver."
+          "action": "Dust rolls past as the shadow lifts and morning light returns; she spins toward the car, her back to the camera."
         }
       ],
-      "sound_design_notes": "The shared pulse. Strained footsteps, an idling engine, a drop to silence before the hit, then a deep thunder crack and falling masonry. Her line, spoken 6.5 to 7.5s, is startled and very human.",
+      "sound_design_notes": "SHARED PULSE, identical in shots 07-11: all sound drops out for half a second under one low sub-bass thud. Strained footsteps, an idling engine, a drop to silence before the hit, then a deep thunder crack and falling masonry. Her line is startled and very human.",
       "continuity_checks": [
         "Exactly two hammers, one in each hand.",
         "The car and driver are untouched.",
         "The driver is only a silhouette.",
-        "Light is unnatural morning dusk, not night.",
+        "Morning before and after the shadow; never night.",
         "Accent is radiant gold only."
       ],
       "reference_requirements": [
@@ -570,7 +660,17 @@
       "subject_action": "Marcus's broom turns to ash and becomes a javelin of white light; seeing dying KRON kneel in the wet glass, he lowers the weapon and kneels to meet his eyes.",
       "lighting": "Damp slate-grey room with one stark pure white source, the javelin, reflecting in the rain-streaked glass.",
       "voiceover_text": "MARCUS: All right. I see you.",
-      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A narrow London kitchen with a full-height glazed garden door, damp rain-streaked slate tones, stark white light. Character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Shot: Medium-wide. Marcus is at frame left in side view, the full-height glass door at frame right, and KRON appears only inside the glass. Camera: Slow push-in toward the glass door. Action over 8 seconds: 0-2s: The kitchen light dips for half a second; Marcus, sweeping up a broken drinking glass, pauses and looks at his broom. 2-3.5s: The broom crumbles to ash in his hands and a javelin of pure white light remains in its place. 3.5-5.5s: In the rain-streaked glass door, where his reflection should be, a faint translucent vision of KRON kneels with bowed head. 5.5-8s: Marcus lowers the javelin to the floor beside him, goes down on one knee at eye level with the vision and speaks quietly. Lighting: Damp slate-grey room with one stark pure white source, the javelin, reflecting in the rain-streaked glass. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
+      "dialogue": [
+        {
+          "speaker": "MARCUS",
+          "text": "All right. I see you.",
+          "start_sec": 6.0,
+          "end_sec": 7.6,
+          "mouth": "turned toward the glass, away from camera",
+          "lip_sync_required": false
+        }
+      ],
+      "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: A narrow London kitchen with a full-height glazed garden door, damp rain-streaked slate tones, stark white light. In the first half second every light source in frame dips sharply together. Character: Marcus Cole, a detective in his 30s, unhurried, neat short hair, dark cardigan over a white collared shirt, dark trousers. Character: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins in crimson red, cobalt blue, pure white, emerald green and radiant gold, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon. Shot: Medium-wide. Marcus is at frame left in side view, the full-height glass door at frame right, and KRON appears only inside the glass. Camera: Slow push-in toward the glass door. Action over 8 seconds: 0-2s: Marcus, sweeping up a broken drinking glass, pauses and looks at his broom. 2-3.5s: The broom crumbles to ash in his hands and a javelin of pure white light remains in its place. 3.5-5.5s: In the rain-streaked glass door, where his reflection should be, a faint translucent vision of KRON kneels with bowed head. 5.5-8s: Marcus lowers the javelin to the floor beside him, goes down on one knee at eye level with the vision, his face turned to the glass and away from the camera. Lighting: Damp slate-grey room with one stark pure white source, the javelin, reflecting in the rain-streaked glass. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [
         "Marcus Cole",
         "KRON"
@@ -581,7 +681,7 @@
         {
           "start_sec": 0,
           "end_sec": 2,
-          "action": "The kitchen light dips for half a second; Marcus, sweeping up a broken drinking glass, pauses and looks at his broom."
+          "action": "Marcus, sweeping up a broken drinking glass, pauses and looks at his broom."
         },
         {
           "start_sec": 2,
@@ -596,10 +696,10 @@
         {
           "start_sec": 5.5,
           "end_sec": 8,
-          "action": "Marcus lowers the javelin to the floor beside him, goes down on one knee at eye level with the vision and speaks quietly."
+          "action": "Marcus lowers the javelin to the floor beside him, goes down on one knee at eye level with the vision, his face turned to the glass and away from the camera."
         }
       ],
-      "sound_design_notes": "The shared pulse. Rain on glass, a slow broom, glass fragments shifting. A soft fall of ash, and under the vision the ash wind from the Graveyard World. Line spoken 6 to 7.5s.",
+      "sound_design_notes": "SHARED PULSE, identical in shots 07-11: all sound drops out for half a second under one low sub-bass thud. Rain on glass, a slow broom, glass fragments shifting. A soft fall of ash, and under the vision the ash wind from the Graveyard World.",
       "continuity_checks": [
         "The broom becomes ash before the javelin is seen.",
         "KRON appears only in the glass, kneeling, translucent.",
@@ -622,6 +722,16 @@
       "subject_action": "Five small lights burn on Earth as a black tear in space opens above the planet and widens.",
       "lighting": "Desaturated slate-grey space, a thin daylight crescent, five tiny saturated lights, and a tear darker than the space around it.",
       "voiceover_text": "K'DARR (V.O.): Found you.",
+      "dialogue": [
+        {
+          "speaker": "K'DARR (V.O.)",
+          "text": "Found you.",
+          "start_sec": 4.8,
+          "end_sec": 5.8,
+          "mouth": "off screen",
+          "lip_sync_required": false
+        }
+      ],
       "video_prompt": "Modern crisp 2D anime cinema, clean dark cel linework with subtle variable weight, expressive readable keyframe acting, richly painted atmospheric background, strong separation between shadow and highlight, controlled composition, restrained elemental color accents. Setting: High orbit far above Earth's North Pole, desaturated slate-grey space, a thin crescent of daylight on one side of the globe and night on the other. Shot: Extreme wide. Earth sits in the lower half of frame, viewed from above the pole; the tear opens across the upper half. No characters or ships are visible. Camera: Very slow pull-back from Earth. Action over 7 seconds: 0-2s: Earth hangs in silence; five tiny separate lights, crimson red, cobalt blue, emerald green, radiant gold and pure white, burn on its surface. 2-4s: A thin jagged black line opens in space above the planet and the stars around it go out. 4-7s: The line widens steadily into an enormous tear; its shadow begins to fall across Earth and the five lights keep burning. Lighting: Desaturated slate-grey space, a thin daylight crescent, five tiny saturated lights, and a tear darker than the space around it. Hold one continuous take. No embedded text, no subtitles, no watermarks, no photorealism, no plastic 3D CGI skin, no blurry AI motion smear, no deformed anatomy, no extra limbs, no malformed hands or faces, no costume changes, no unexplained palette changes.",
       "characters": [],
       "location": "High orbit above the North Pole",
@@ -643,7 +753,7 @@
           "action": "The line widens steadily into an enormous tear; its shadow begins to fall across Earth and the five lights keep burning."
         }
       ],
-      "sound_design_notes": "Near-total silence and the five string tones from shot_06, very faint. A slow, deep fracture like glass under pressure. Line spoken 4.5 to 6s, then the sound cuts out into the credits.",
+      "sound_design_notes": "Near-total silence and the five string tones from shot_06, very faint. A slow, deep fracture like glass under pressure. After the line the sound cuts out into the credits.",
       "continuity_checks": [
         "Exactly five lights.",
         "Tear absorbs light and has no colored glow.",

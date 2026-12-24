@@ -1,7 +1,9 @@
 # KRON: The Last Light
 ## Episode 1: "The Graveyard World"
 
-Planned runtime 1:41.0 (101 seconds) at 24fps. Timecodes are final-film time (M:SS.s), including the title card and the two half-second dissolves. `shotlist.json` controls if anything differs.
+Planned runtime 1:43.0 (103 seconds) at 24fps. Timecodes are final-film time (M:SS.s), including the title card and the two half-second dissolves. `shotlist.json` controls if anything differs.
+
+No line needs lip sync: every speaker is off screen, turned away, or has the mouth hidden.
 
 ---
 
@@ -13,12 +15,12 @@ A black mirror of a floor. Dead starlight.
 
 VAELEN, blindfolded in bronze, holds up one hand. Iron filings turn around it. RYGOR grips his chained axe. Behind them K'ROLAK stands before a sealed dark-glass door, a wall with gauntlets.
 
-**VAELEN** *(quiet)*
+**VAELEN** *(quiet, behind his raised hand)*
 He will show mercy. He always does.
 
 Rygor's chain pulls taut.
 
-**RYGOR**
+**RYGOR** *(from shadow)*
 Then it is done.
 
 Every filing stops in the air at once.
@@ -50,50 +52,54 @@ The Graveyard World
 
 A bone-white moon, cracked wide enough to hold a sea. Beneath it, KRON and K'DARR face each other. Nothing moves but ash and KRON's slow crimson mane.
 
-K'darr lunges. KRON steps *into* it and catches the scepter one-handed.
+K'darr lunges. KRON steps *into* it and knocks the scepter aside with a bare forearm.
 
 Impact. Stillness.
 
-He tears the scepter away. It spins into the ash. One open palm drives the conqueror to his knee.
+The deflected tip drives into the ash. K'darr does not let go. One open palm on his shoulder takes the conqueror down to one knee, his hand still on the planted staff.
 
-*SOUND: Ash wind. Hard silence before the strike. One dry thunder crack. The staff thuds into ash.*
+*SOUND: Ash wind. Hard silence before the strike. One dry thunder crack. The scepter tip bites into ash.*
 
 ### 0:26.0–0:35.0 — shot_04 — EXT. ASH RIDGE
 
-KRON's fist stops a hand's width from K'darr's face. Slowly, it opens.
+KRON's fist stops a hand's width from K'darr, who kneels against the planted scepter. Slowly, the fist opens.
 
-**KRON**
+**KRON** *(in shadow, low)*
 Go. Let one thing here live.
-
-K'darr bows his head. His fingers creep toward the scepter.
 
 A sob, somewhere it should not be. KRON turns his back to look. A CHILD stands alone in the ash, crying.
 
-*SOUND: Wind thins under the line. Fingers through ash. The sob arrives before we see its source.*
+Behind him, K'darr's fingers close hard around the staff.
 
-### 0:35.0–0:43.0 — shot_05 — EXT. ASH RIDGE
+*SOUND: Wind thins under the line. The sob arrives before we see its source. A dry creak of fingers on the staff.*
+
+### 0:35.0–0:44.0 — shot_05 — EXT. ASH RIDGE
 
 KRON kneels and reaches out a hand.
 
-The child stops crying. Its brown eyes turn luminous, milky white: eyes we have seen before. Then it is only ash, falling.
+The child stops crying. Its brown eyes turn luminous, milky white. Then it is only ash, falling. KRON's hand hangs over empty ground.
 
-Behind him, K'darr rises.
+Behind him, within the staff's reach, K'darr rises and draws the scepter out of the ash.
 
-A single frame in black and white: the tall shape, the staff, KRON's mane between us and the blow. The moonlight shrinks away from it. KRON's head bows.
+Two silhouettes. One held frame, KRON's mane between us and the blow.
 
-**K'DARR** *(close to his ear)*
+KRON's eyes widen. His breath stops. His veins flicker, and the moonlight around him goes out.
+
+*SOUND: The sob cuts as the eyes change. Soft ash fall. Total silence. One thunder crack with no tail. A muffled heartbeat. No one speaks.*
+
+### 0:44.0–0:54.0 — shot_06 — EXT. ASH RIDGE
+
+KRON, alone in frame, on both knees, head bowed.
+
+**K'DARR (O.S.)**
 The light is mine now.
 
-*SOUND: The sob cuts as the eyes change. Total silence. One thunder crack with no tail. A muffled heartbeat.*
+A long breath.
 
-### 0:43.0–0:52.0 — shot_06 — EXT. ASH RIDGE
-
-KRON, alone in frame, on both knees. He lifts his head.
-
-**KRON**
+**KRON** *(head still bowed)*
 No. Theirs.
 
-He opens his arms. Red. Blue. White. Green. Gold. Five lights leave him one by one, and each vein goes dark behind its light. They streak for a pale blue point among the stars.
+He lifts his head and opens his arms. Red. Blue. White. Green. Gold. Five lights leave him one by one, and each vein goes dark behind its light. They streak for a pale blue point among the stars.
 
 Below, for the first time, his mane falls still.
 
@@ -103,9 +109,11 @@ Below, for the first time, his mane falls still.
 
 ## ACT II–III — 02:00 UTC
 
-*Five places, one instant. Each scene opens with the same half-second dip in every light and sound. A single post-production super, "02:00 UTC", appears over the head of shot_07 only.*
+*Five parallel events in one instant, shown one after another. Each opens on THE PULSE: in the same first half second, every light dips and all sound drops out under one low sub-bass thud. It is the same sound every time.*
 
-### 0:52.0–1:00.0 — shot_07 — INT. APARTMENT — NEW YORK
+*Only shot_07 carries the post-produced caption "02:00 UTC". No other city is captioned.*
+
+### 0:54.0–1:02.0 — shot_07 — INT. APARTMENT — NEW YORK
 
 JAKE MORENO jolts up from a couch with a broadsword in his hand and fire climbing the wall. The front door is open. One step and he is out.
 
@@ -119,7 +127,7 @@ The flames bend. They pour into the hilt until the room is dark, and lava churns
 
 *SOUND: Pulse. Fire roar, thumping. The roar sucked down into a lava-to-steam hiss. Breathing.*
 
-### 1:00.0–1:08.0 — shot_08 — INT. BEDROOM — VALE ESTATE
+### 1:02.0–1:10.0 — shot_08 — INT. BEDROOM — VALE ESTATE
 
 A column of rain falls from a dry ceiling. Inside it hangs a dark-metal trident.
 
@@ -131,34 +139,38 @@ The trident lowers itself to him. Every raindrop stops, and glows blue.
 
 *SOUND: Pulse. Close rain in a dry room. All of it stops at once.*
 
-### 1:08.0–1:15.0 — shot_09 — INT. TRAINING HALL — SEOUL
+### 1:10.0–1:17.0 — shot_09 — INT. TRAINING HALL — SEOUL
 
-Morning windows, gone dark as an eclipse. HAN JI-HO slips from the high beam.
+Bright morning windows. The pulse, and an unnatural shadow sweeps across them.
 
-A rope passes his fingers. He could take it. He opens his hand and breathes out.
+HAN JI-HO hangs from a climbing rope, his grip secure. Beside him a TRAINING PARTNER, seen only from behind, loses hold and drops.
 
-Below him a twin-pronged blade spins up a green spiral of wind. He stops a hand's width from the floor and lands on one foot, without a sound.
+Ji-ho opens his hand. He dives, and catches them with one arm.
 
-*THE CHOICE: He lets go.*
+Below, a twin-pronged blade spins up a green spiral of wind. It slows them both. They land softly, his arm still around his partner, the blade settling into his free hand. Morning comes back to the windows.
 
-*SOUND: Pulse. A foot slip. Nothing as the rope passes. Rising wind, ringing steel. One soft footfall.*
+*THE CHOICE: He was safe, and he let go.*
 
-### 1:15.0–1:23.0 — shot_10 — EXT. COMPOUND LANE — HYDERABAD
+*SOUND: Pulse. A rope snaps taut, a gasp. Nothing as he lets go. Rising wind, ringing steel. Soft footfalls.*
 
-Morning dust under a wrong, dim sky. Two enormous hammers drag RUDRANI VARMA toward a stopped car. Behind the headlights, a stranger throws up both hands.
+### 1:17.0–1:25.0 — shot_10 — EXT. COMPOUND LANE — HYDERABAD
+
+Morning sun on dust. The pulse, and an unnatural shadow sweeps along the lane. Two enormous hammers drag RUDRANI VARMA toward a stopped car. Behind the headlights, a stranger throws up both hands.
 
 She digs in, cries out, and hauls the whole swing the other way, into her own family's wall.
 
 Impact. Gold light splits it top to bottom.
 
-**RUDRANI** *(wheeling around, horrified)*
+The shadow lifts. Morning again.
+
+**RUDRANI** *(wheeling toward the car, her back to us, horrified)*
 Stay in the car!
 
 *THE CHOICE: Her own wall, not a stranger.*
 
 *SOUND: Pulse. Strained footsteps, idling engine. Silence. A deep thunder crack, falling masonry.*
 
-### 1:23.0–1:31.0 — shot_11 — INT. KITCHEN — LONDON
+### 1:25.0–1:33.0 — shot_11 — INT. KITCHEN — LONDON
 
 Rain on the glass door. MARCUS COLE sweeps up a broken tumbler, in no hurry. He looks at the broom.
 
@@ -168,14 +180,14 @@ In the wet glass, where his reflection should be, KRON kneels with his head bowe
 
 Marcus sets the javelin down. He lowers himself onto one knee until they are level.
 
-**MARCUS** *(gently)*
+**MARCUS** *(gently, face to the glass)*
 All right. I see you.
 
 *THE CHOICE: He puts the weapon down and pays attention.*
 
 *SOUND: Pulse. Rain, slow broom, glass fragments. A soft fall of ash. The Graveyard World's wind, inside the kitchen.*
 
-### 1:31.0–1:38.0 — shot_12 — EXT. HIGH ORBIT — EARTH
+### 1:33.0–1:40.0 — shot_12 — EXT. HIGH ORBIT — EARTH
 
 Five tiny lights on a sleeping, waking world.
 
@@ -188,9 +200,25 @@ Found you.
 
 *Half-second dissolve into credits.*
 
-### 1:37.5–1:41.0 — END CREDITS *(made in post)*
+### 1:39.5–1:43.0 — END CREDITS *(made in post)*
 
 KRON: THE LAST LIGHT — Episode 1, "The Graveyard World"
-Credit names to be supplied by the director.
+Credit names: PENDING.
 
 *SOUND: One slow heartbeat, or silence. Director's choice at the mix.*
+
+---
+
+## Dialogue audit
+
+| Shot | Line | Decision |
+|---|---|---|
+| 01 | Vaelen, Rygor | Kept. A beat separates them; mouths are hidden |
+| 04 | KRON | Kept. He speaks as his fist opens, before the sob |
+| 05 | K'darr | Removed. The strike now plays in silence |
+| 06 | K'darr (O.S.), KRON | K'darr's line moved here, off screen, so KRON answers after a pause |
+| 10 | Rudrani | Kept. Called with her back to camera, after the wall falls |
+| 11 | Marcus | Kept. Spoken toward the glass, after he kneels |
+| 12 | K'darr (V.O.) | Kept |
+
+Shots 02, 03, 05, 07, 08 and 09 are silent.

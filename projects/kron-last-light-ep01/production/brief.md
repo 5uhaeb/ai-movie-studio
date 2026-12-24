@@ -2,7 +2,7 @@
 
 - **Title:** KRON: The Last Light, Episode 1, "The Graveyard World"
 - **Format:** Mythic cosmic sci-fi anime teaser / condensed pilot
-- **Delivery:** 1920×1080, 16:9, constant 24fps. Allowed 90–120 seconds; planned 101.0 seconds.
+- **Delivery:** 1920×1080, 16:9, constant 24fps. Allowed 90–120 seconds; planned 103.0 seconds.
 - **Logline:** On a dead planet beneath a split moon, the lion-faced warrior KRON sacrifices his life to keep five elemental powers from the conqueror K'darr, scattering them to Earth, where five strangers wake at 02:00 UTC holding weapons that chose them for who they are.
 - **Style:** Modern crisp 2D anime. See `bible/continuity.md`. This overrides the starter's 15–30 second, 3D-style default.
 - **Theme:** Mercy costs KRON his life. Each person chosen repeats a piece of it.
