@@ -93,3 +93,7 @@ These do not block saving Phase 1. **Character references must be approved befor
 2. Director corrects the other full-body images using `production/reference-review.md` (Jake, Adrian, Ji-ho, Rudrani, Marcus, Jioraa, and KRON's face and veins).
 3. Director generates the remaining character references, starting with each FACE image, and approves them.
 4. Only then are narrative clips generated. Phase 3 needs separate approval.
+
+## Trailer v2 (2026-12-24)
+
+In progress. Real 3D models are being generated first, in the director's new suit colours; see `trailer/README.md`. Waiting for the director: the look test, the models, and how to render the film. Trailer v1 is unchanged.

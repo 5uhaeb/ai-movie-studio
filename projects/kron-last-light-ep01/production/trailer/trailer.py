@@ -566,9 +566,14 @@ def init(cache, fonts):
     E.CACHE, E.FONTS = Path(cache), Path(fonts)
 
 
+def SETUP():
+    pass
+
+
 def part(a):
     cache, fonts, lo, hi, path = a
     init(cache, fonts)
+    SETUP()
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                           '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '10', '-threads', '1',
                           '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', path], stdin=subprocess.PIPE)
@@ -580,7 +585,7 @@ def part(a):
     return path
 
 
-if __name__ == '__main__':
+def main():
     ap = argparse.ArgumentParser()
     for a in ('--cache', '--fonts', '--out'):
         ap.add_argument(a, required=True)
@@ -590,6 +595,7 @@ if __name__ == '__main__':
     o = ap.parse_args()
     if o.still:
         init(o.cache, o.fonts)
+        SETUP()
         for s in o.still:
             cv2.imwrite(f'{o.out}/f_{s:06.2f}.png', frame(round(s * FPS)))
     else:
@@ -606,3 +612,7 @@ if __name__ == '__main__':
         (tmp / 'list.txt').write_text(''.join(f"file '{d}'\n" for d in done))
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(tmp / 'list.txt'), '-c', 'copy', o.out], check=True)
         print(TOTAL, 'frames', TOTAL / FPS, 's')
+
+
+if __name__ == '__main__':
+    main()

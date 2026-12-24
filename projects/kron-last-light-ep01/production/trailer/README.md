@@ -19,3 +19,17 @@ Needs FFmpeg, Python with `opencv-python-headless`, `numpy` and `pillow`, the im
     python mix.py ../../audio/trailer mix.wav
 
 `audio/trailer/sync.json` holds each sound's hit point, from the `sync.at` values in sfx-kit's `sounds.json`.
+
+## Version 2, in progress: real 3D models
+
+The director asked (2026-12-24) for true 3D models first, new suit colours, voices from open-source tools and film-quality visuals.
+
+Suit colours: Jake red/gold, Adrian blue/gold, Ji-ho white/green, Marcus yellow/black, Rudrani brown/green. These replace the earlier armour colours.
+
+1. `recolor.py` repaints the armour cut-outs from `sprites.py`.
+2. `generate3d.py` turns each picture into a 3D shape with TripoSG (MIT). It runs on the CPU, about 3 to 5 minutes each.
+3. `texture3d.py` paints the art onto the shape and saves a GLB. The back is not in the art: it repeats the front pattern, with hair on the head.
+4. `look_test.py` lights and renders a model in Blender Cycles.
+5. `voices.py` speaks the lines with Kokoro (Apache 2.0). Casting is temporary. The Jake, Adrian and Ji-ho lines are new and not approved. "The light is mine now" and "Theirs" need another take.
+
+`models3d.py`, `render3d.py`, `trailer3d.py` and `mix3d.py` are an earlier relief-based animatic (timing, acting, lip movement, sound). It was not rendered in full. The models are not rigged yet.
