@@ -15,7 +15,7 @@
 ## Director decisions
 
 - Faces: option A for Jake, Adrian, Ji-ho, Rudrani and Marcus. Marcus is a Black man. Applied to the bible, `char_refs.txt` and shots 07–11.
-- K'darr has a less human face, long black hair and robes that dissolve into shadow. Applied to the bible, `char_refs.txt` and shots 03, 04 and 05.
+- K'darr has a less human face, long black hair and robes that fade into shadow. Applied to the bible, `char_refs.txt` and shots 03, 04 and 05.
 - KRON's face is more human than lion. Applied to the bible, `char_refs.txt` and shots 03, 04, 05, 06 and 11.
 - All [NEW] design proposals approved: KRON's vein map, height order, proportions, costume details, color values and weapon details. Applied to the bible, `char_refs.txt` and the shot prompts.
 
