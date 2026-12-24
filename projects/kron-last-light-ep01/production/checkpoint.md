@@ -4,7 +4,8 @@
 
 - Phase 1: APPROVED by the director at commit `7be881f47ab5058dcc0199dac55dfec570eed3e6`.
 - Phase 2: text preparation complete. Eight full-body references received and reviewed in `production/reference-review.md`; a second batch added Rygor (approved) and the images for K'darr's two forms; a third added K'rolak's five mask stages.
-- Nothing has been generated, submitted, rendered or spent. Work is on `claude/kron-ep01-phase1` only: not merged, no pull request.
+- Teaser trailer made at the director's request: `exports/kron-teaser-trailer-v1.mp4` (local, not in Git), rebuilt from `production/trailer/`. It is animated from the supplied stills and is not Episode 1 footage. See `production/trailer/README.md`.
+- No Episode 1 shot has been generated, no job submitted and nothing spent. Phase 3 has not started. Work is on `claude/kron-ep01-phase1` only: not merged, no pull request.
 
 ## Phase 2 text files
 

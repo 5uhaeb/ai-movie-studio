@@ -63,6 +63,18 @@ Use each with its image as the input, if the service supports image editing.
 
 Small differences between stages, to fix or avoid in the clip: his left hand is open in stages 1 and 4 and closed in 2, 3 and 5; the chain on his left wrist is missing in stage 3. Use stage 1 and stage 5 as the main references, or as the first and last frames if the service accepts them.
 
+## Review 4
+
+Five sheets, each showing everyday clothes beside elemental armor, received 2026-12-24. Used in the teaser trailer. **PENDING:** the locks and the 12 shots are unchanged, because Episode 1 as written has no armor.
+
+| Character | Everyday look against the lock | Armor and weapon, for the director to decide |
+|---|---|---|
+| Jake | Open hoodie, grey t-shirt and skin tone now match. Sneakers instead of bare feet; hoodie is charcoal; no stubble | Gold armor with orange light, red cloth, glowing gold broadsword |
+| Adrian | Hair and eyes now match. Pajamas still have light piping | Blue armor. The trident is gold; the lock says dark metal |
+| Ji-ho | Matches | White armor with green light. The weapon is one long grip with a curved blade at each end; the lock says two parallel prongs on one grip |
+| Rudrani | Braid and studs now match. Kurta is still blue and trousers navy; slip-on shoes | Gold armor, two glowing hammers |
+| Marcus | Reads younger than 38. Denim jacket, dark t-shirt, cargo trousers and boots instead of cardigan, white shirt and socks | Navy armor, spear. Its lightning is cyan and yellow; his power color is pure white. The trailer adds white lightning only |
+
 ## Not received yet
 
 Vaelen and the child. Also FACE, PROFILE, BACK and EXPRESSIONS images for everyone, plus the weapons and environments.
