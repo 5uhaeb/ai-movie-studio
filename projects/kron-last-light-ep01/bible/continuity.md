@@ -18,9 +18,10 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 ## 2. Characters
 
 ### KRON
-> LOCK KRON: KRON, a warrior with a siege-tower build, scarred lion-like face, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins, crimson red at the collarbone, cobalt blue along his left arm, pure white at the throat, emerald green along his right arm and radiant gold across the brow, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon
+> LOCK KRON: KRON, a warrior with a siege-tower build, scarred and mostly human face with lion-like features, heavy brow, broad flat nose, amber eyes, human mouth and jaw, bare skin with no muzzle, fur or whiskers, deep crimson mane drifting slowly as if underwater, dark weathered skin with five faint pulsing elemental veins, crimson red at the collarbone, cobalt blue along his left arm, pure white at the throat, emerald green along his right arm and radiant gold across the brow, wearing a sleeveless ash-grey war-wrap and a broad scuffed black-iron belt, bare arms, no weapon
 
 - [BRIEF] Build, face, mane, skin, five veins.
+- [DIRECTOR DECISION] The face is more human than lion: human structure, mouth and jaw, with a heavy brow and broad flat nose. The mane runs into a short crimson beard and covers his ears. Amber eyes are carried over from the first reference image.
 - [PROPOSED] War-wrap, belt, bare arms, and that he fights unarmed.
 - [PROPOSED] The veins go dark one at a time in shot 06 as each light leaves. The drifting mane falls still at his death. These are the only permitted changes to his look.
 
