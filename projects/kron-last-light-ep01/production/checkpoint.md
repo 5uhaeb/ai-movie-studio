@@ -83,6 +83,6 @@ These do not block saving Phase 1. **Character references must be approved befor
 
 ## Next action after approval
 
-1. Director corrects six full-body images using `production/reference-review.md` (Jake, Adrian, Ji-ho, Rudrani, Marcus, Jioraa) and approves or changes KRON and K'darr.
+1. Director corrects seven full-body images using `production/reference-review.md` (Jake, Adrian, Ji-ho, Rudrani, Marcus, Jioraa, and KRON's veins) and approves or changes K'darr and KRON's lion face.
 2. Director generates the remaining character references, starting with each FACE image, and approves them.
 3. Only then are narrative clips generated. Phase 3 needs separate approval.

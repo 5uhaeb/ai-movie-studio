@@ -19,13 +19,13 @@ Rudrani's blue matters most: cobalt blue is Adrian's power color, and hers is go
 
 ## Director decision
 
-Fix the images; the approved designs stay as they are. The director runs the corrections for Jake, Adrian, Ji-ho, Rudrani, Marcus and Jioraa, then sends the results for a second review. KRON and K'darr still need an explicit approval.
+Fix the images; the approved designs stay as they are. The director runs the corrections for Jake, Adrian, Ji-ho, Rudrani, Marcus and Jioraa, then sends the results for a second review. KRON's veins are to be toned down as well. K'darr, and KRON's lion face, still need an explicit approval.
 
 ## Correction prompts
 
 Use each with its image as the input, if the service supports image editing.
 
-**KRON (optional):** Keep everything the same. Make the glowing veins fainter and thinner. Remove the extra gold lines on his right arm and left cheek, leaving gold only across the brow.
+**KRON:** Keep the face, mane, body, clothes, pose, art style and background exactly the same. Change only the veins: make them thin, faint and softly lit beneath the skin, with no bright glow or halo. Keep crimson red at the collarbone, white at the throat, blue on the arm at the right of the image, green on the arm at the left of the image, and gold across the brow only. Remove the gold lines from the cheek and the yellow and tan lines from the green arm.
 
 **Jioraa:** Keep everything the same. Change only the eyes: fill both completely with uniform luminous milky white, with no iris, no pupil and no bright center.
 
