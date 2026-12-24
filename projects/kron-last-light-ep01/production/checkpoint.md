@@ -15,7 +15,7 @@
 ## Director decisions
 
 - Faces: option A for Jake, Adrian, Ji-ho, Rudrani and Marcus. Marcus is a Black man. Applied to the bible, `char_refs.txt` and shots 07–11.
-- K'rolak has a new look with a violet-lit helm that closes at the end of shot 01, plus a cannon and shield. It replaces the featureless helm. Final approval pending.
+- K'rolak has a new look with a violet-lit helm that closes at the end of shot 01, plus a cannon and shield. It replaces the featureless helm. Approved.
 - K'darr has two forms: long-haired mask by default; skull true form for one frame in shot 03 and from 4.5s in shot 05. The black-orb scepter from the approved direction is adopted.
 - K'darr's mask has a less human face, long black hair and robes that fade into shadow. Applied to the bible, `char_refs.txt` and shots 03, 04 and 05.
 - Rygor's look is approved from the supplied image; the bible, `char_refs.txt` and shot 01 now match it.

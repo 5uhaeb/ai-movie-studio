@@ -59,7 +59,7 @@ Use each with its image as the input, if the service supports image editing.
 
 ## Review 3
 
-**K'rolak:** five images, bare face to sealed helm. Adopted as his design, and as the mask-closing sequence at the end of shot 01. Waiting for the director's final approval.
+**K'rolak:** five images, bare face to sealed helm. Adopted as his design, and as the mask-closing sequence at the end of shot 01. **APPROVED** by the director, with the helm closing at the end of shot 01.
 
 Small differences between stages, to fix or avoid in the clip: his left hand is open in stages 1 and 4 and closed in 2, 3 and 5; the chain on his left wrist is missing in stage 3. Use stage 1 and stage 5 as the main references, or as the first and last frames if the service accepts them.
 
