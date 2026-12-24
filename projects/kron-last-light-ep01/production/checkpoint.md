@@ -15,7 +15,7 @@
 ## Director decisions
 
 - Faces: option A for Jake, Adrian, Ji-ho, Rudrani and Marcus. Marcus is a Black man. Applied to the bible, `char_refs.txt` and shots 07–11.
-- The [NEW] proposals in `char_refs.txt` have not been answered.
+- All [NEW] design proposals approved: KRON's vein map, height order, proportions, costume details, color values and weapon details. Applied to the bible, `char_refs.txt` and the shot prompts.
 
 ## Phase 2 corrections
 
@@ -83,6 +83,5 @@ These do not block saving Phase 1. **Character references must be approved befor
 
 ## Next action after approval
 
-1. Director accepts or changes the [NEW] proposals in Part 1 of `bible/char_refs.txt`. Any that change a lock require a new export with `validate_plan.py --sync`.
-2. Director generates the character references, starting with each FACE image, and approves them.
-3. Only then are narrative clips generated. Phase 3 needs separate approval.
+1. Director generates the character references, starting with each FACE image, and approves them.
+2. Only then are narrative clips generated. Phase 3 needs separate approval.

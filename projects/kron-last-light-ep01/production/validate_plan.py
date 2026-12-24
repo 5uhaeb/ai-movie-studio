@@ -23,9 +23,9 @@ LOCK = {'KRON': 'KRON', "K'darr": 'KDARR', 'Jioraa': 'JIORAA', "K'rolak": 'KROLA
 PLAN = [
     (['ENV_FLAGSHIP'], ['Vaelen', 'Rygor', "K'rolak"], ['filing']),
     (['ENV_SANCTUM'], ['Jioraa'], ['tear freezes']),
-    (['ENV_RIDGE'], ['KRON', "K'darr"], ['knocks the staff aside', 'keeps hold of the staff']),
-    (['ENV_RIDGE'], ['KRON', "K'darr", 'Child apparition'], ['opens the fist', 'crying child', 'planted']),
-    (['ENV_RIDGE'], ['KRON', "K'darr", 'Child apparition'], ['milky white', 'dissolves completely', 'draws the scepter tip out of the ash']),
+    (['ENV_RIDGE', 'HEIGHT'], ['KRON', "K'darr"], ['knocks the staff aside', 'keeps hold of the staff']),
+    (['ENV_RIDGE', 'HEIGHT'], ['KRON', "K'darr", 'Child apparition'], ['opens the fist', 'crying child', 'planted']),
+    (['ENV_RIDGE', 'HEIGHT'], ['KRON', "K'darr", 'Child apparition'], ['milky white', 'dissolves completely', 'draws the scepter tip out of the ash']),
     (['ENV_RIDGE'], ['KRON'], ['Five separate lights', 'Earth']),
     (['ENV_NYC', 'PULSE'], ['Jake Moreno'], ['pour into the hilt']),
     (['ENV_VALE', 'PULSE'], ['Adrian Vale'], ['column of rain', 'trident']),
@@ -131,7 +131,7 @@ def check(plan, movie, locks, folder=None):
     need(a['closing_pose'] == b['opening_pose'], 'shot_05 split poses do not match')
     need(not re.search(r'child', b['video_prompt'], re.I), 'shot_05b must not mention the child')
     for seg in (a, b):
-        for key in ['STYLE', 'NEGATIVE', 'ENV_RIDGE', *(LOCK[c] for c in seg['characters'])]:
+        for key in ['STYLE', 'NEGATIVE', 'ENV_RIDGE', 'HEIGHT', *(LOCK[c] for c in seg['characters'])]:
             need(locks[key].rstrip('.') in seg['video_prompt'], f'{seg["segment_id"]}: missing lock {key}')
     need([x['action'] for s in (a, b) for x in s['action_beats']] == [x['action'] for x in betrayal],
          'shot_05 split beats differ from the approved shot')
