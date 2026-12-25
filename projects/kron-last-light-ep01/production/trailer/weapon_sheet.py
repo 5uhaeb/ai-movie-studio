@@ -40,11 +40,11 @@ def chart(out):
     cv = np.full((H, W, 3), np.float32([.866, .851, .839]), np.float32); G = 1880
     for k in range(6):
         y = int(G - k * .5 * M); cv[y - 1:y + 2, 90:W - 60] = (.70, .68, .67)
-    P = [('jake_c', 1.80, 'JAKE', 'Sword, 1.35 m', 'Longer than the twin blade. Gold and dark red', 'handle, lava inside, bright silver blade.', [('sword', 330, 1)]),
-         ('adrian_c', 1.83, 'ADRIAN', 'Trident, 2.30 m', 'Thick and heavy.', 'Half a metre taller than he is.', [('trident', 350, 0)]),
-         ('jiho_c', 1.78, 'JI-HO', 'Twin blade, 1.24 m', 'Medium size. The ring and blades spin', 'like a fan round a still grip.', [('twinblade', 310, 0)]),
-         ('rudrani_c', 1.68, 'RUDRANI', 'Two hammers, 1.20 m each', 'Matching pair with heavy heads', 'and long handles.', [('hammer', 335, 0), ('hammer', -335, 0)]),
-         ('marcus_c', 1.85, 'MARCUS', 'Javelin, 2.40 m', 'Long and slim, with a narrow', 'head of white light.', [('javelin', 300, 0)])]
+    P = [('jake_c', 1.75, 'JAKE', 'Sword, 1.35 m', 'Longer than the twin blade. Gold and dark red', 'handle, lava inside, bright silver blade.', [('sword', 330, 1)]),
+         ('adrian_c', 1.78, 'ADRIAN', 'Trident, 2.30 m', 'Thick and heavy.', 'Half a metre taller than he is.', [('trident', 350, 0)]),
+         ('jiho_c', 1.73, 'JI-HO', 'Twin blade, 1.24 m', 'Medium size. The ring and blades spin', 'like a fan round a still grip.', [('twinblade', 310, 0)]),
+         ('rudrani_c', 1.65, 'RUDRANI', 'Two hammers, 1.20 m each', 'Matching pair with heavy heads', 'and long handles.', [('hammer', 335, 0), ('hammer', -335, 0)]),
+         ('marcus_c', 1.80, 'MARCUS', 'Javelin, 2.40 m', 'Long and slim, with a narrow', 'head of white light.', [('javelin', 300, 0)])]
     X = [390, 1060, 1740, 2720, 3440]
     for x, (who, tall, *_, arms) in zip(X, P):
         c = cv2.GaussianBlur(np.ones((60, 460), np.float32), (0, 0), 1)

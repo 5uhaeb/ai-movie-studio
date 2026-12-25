@@ -1,6 +1,6 @@
 # Hero key frame corrections
 
-For the director's image generator. Attach the frame being corrected and the weapon size chart (`exports/weapon-size-chart-v1.png`, local only) to each prompt. The original frames are not in Git.
+For the director's image generator. Attach the frame being corrected and the weapon size chart (`exports/weapon-size-chart-v2.png`, local only) to each prompt. The original frames are not in Git.
 
 ## Light at 02:00 UTC
 

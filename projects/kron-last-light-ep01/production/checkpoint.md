@@ -22,7 +22,7 @@
 - Rygor's look is approved from the supplied image; the bible, `char_refs.txt` and shot 01 now match it.
 - KRON's face is more human than lion. Applied to the bible, `char_refs.txt` and shots 03, 04, 05, 06 and 11.
 - All [NEW] design proposals approved: KRON's vein map, height order, proportions, costume details, color values and weapon details. Applied to the bible, `char_refs.txt` and the shot prompts.
-- Weapons redesigned from the director's notes on 2026-12-25: sword 1.35 m (gold handle blending into dark red, lava inside the handle only, silver blade that smokes when it first appears); twin blade 1.24 m on a ring that spins like a fan; two matching hammers 1.20 m; heavy trident 2.30 m; slim javelin 2.40 m. The exact lengths, and the assumed hero heights they were compared with, are proposals. The trident's gold follows the director's sheets. Applied to the bible, `char_refs.txt`, script and shots 07-11.
+- Weapons redesigned from the director's notes on 2026-12-25: sword 1.35 m (gold handle blending into dark red, lava inside the handle only, silver blade that smokes when it first appears); twin blade 1.24 m on a ring that spins like a fan; two matching hammers 1.20 m; heavy trident 2.30 m; slim javelin 2.40 m. The exact lengths are proposals. The size chart uses the heights in `bible/reference/chatgpt-master-prompt.md`: Jake 5'9" out of armour, the others estimated from him. The trident's gold follows the director's sheets. Applied to the bible, `char_refs.txt`, script and shots 07-11.
 - Light follows each place's local time. Seoul and Hyderabad are in morning light; the car in shot 10 has its headlights off. Corrections for the supplied key frames are in `production/keyframe-corrections.md`.
 - The 20-second scene render was stopped by the director at 32 of 473 frames. It uses the old weapons; do not resume it until the designs are settled.
 
@@ -106,3 +106,5 @@ Twelve new model sheets arrived on 2026-12-25: `bible/model-sheets/`. Its README
 ## Scene-still references (2026-12-25)
 
 Added `bible/reference/`: height lineup, weapon sheet and ChatGPT master prompt, built from the model sheets. The heights in that prompt are the director's latest and differ from the older order in `bible/char_refs.txt`, which is unchanged. No scene stills from this prompt have been generated or reviewed yet.
+
+That prompt and `bible/reference/weapon-sheet.jpg` still show the weapons from before the 2026-12-25 redesign (one hammer, amber sword, twin blade without its ring). They need the director's go-ahead to update.
