@@ -16,7 +16,7 @@ LINES = {
     'rygor': ('Then it is done.', {'am_fenrir': .6, 'am_onyx': .4}, .95, 'en-us', 'script, shot 01'),
     'kron1': ('Go.', {'am_onyx': .7, 'am_michael': .3}, .75, 'en-us', 'script, shot 04'),
     'kron2': ('Let one thing here live.', {'am_onyx': .7, 'am_michael': .3}, .9, 'en-us', 'script, shot 04'),
-    'kdarr1': ('The light is mine now.', {'bm_lewis': .6, 'bm_george': .4}, .95, 'en-gb', 'script, shot 06'),
+    'kdarr1': ('The light is mine now.', {'bm_george': .7, 'bm_fable': .3}, .88, 'en-gb', 'script, shot 06'),
     'kron3': ('No.', {'am_onyx': .7, 'am_michael': .3}, .75, 'en-us', 'script, shot 06'),
     'kron4': ('Theirs.', {'am_onyx': .7, 'am_michael': .3}, .72, 'en-us', 'script, shot 06'),
     'jake': ("I'm not leaving them.", {'am_puck': .6, 'am_michael': .4}, 1.0, 'en-us', 'NEW, trailer only'),
@@ -24,7 +24,7 @@ LINES = {
     'jiho': ("I've got you!", {'am_echo': .6, 'am_puck': .4}, 1.0, 'en-us', 'NEW, trailer only'),
     'rudrani': ('Stay in the car!', {'hf_alpha': .65, 'af_bella': .35}, 1.0, 'en-us', 'script, shot 10'),
     'marcus': ('All right. I see you.', {'bm_george': .5, 'bm_daniel': .5}, .98, 'en-gb', 'script, shot 11'),
-    'kdarr2': ('Found you.', {'bm_lewis': .6, 'bm_george': .4}, .85, 'en-gb', 'script, shot 12'),
+    'kdarr2': ('Found you.', {'bm_george': .7, 'bm_fable': .3}, .82, 'en-gb', 'script, shot 12'),
 }
 
 # pitch factor, then ffmpeg filters: bigger and darker for the warriors, a hollow space around K'darr
@@ -32,7 +32,7 @@ VOICE_FX = {
     'vaelen': (.94, 'aecho=0.9:0.6:60|113|190:0.22|0.16|0.10'),
     'rygor': (.86, 'bass=g=4:f=140,aecho=0.9:0.55:31|67:0.18|0.10'),
     'kron': (.90, 'bass=g=5:f=130,aecho=0.9:0.55:41|97|160:0.18|0.12|0.08'),
-    'kdarr': (.84, 'bass=g=5:f=120,chorus=0.7:0.8:28|41:0.35|0.28:0.25|0.4:1.6|2.1,aecho=0.9:0.65:73|149|277:0.30|0.22|0.15'),
+    'kdarr': (.86, 'bass=g=5:f=120,chorus=0.7:0.8:28|41:0.35|0.28:0.25|0.4:1.6|2.1,aecho=0.9:0.65:73|149|277:0.30|0.22|0.15'),
 }
 
 if __name__ == '__main__':
