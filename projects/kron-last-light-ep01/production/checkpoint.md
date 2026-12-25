@@ -99,3 +99,7 @@ These do not block saving Phase 1. **Character references must be approved befor
 In progress. All 17 real 3D models are made, in the director's new suit colours; see `trailer/README.md`. The director chose a free 20 second scene first. It is rigged, animated and mixed (`scene3d.py`, `finish3d.py`, `mix_scene.py`); its final render was stopped by the director on 2026-12-25 with 32 of 473 frames done. Trailer v1 is unchanged.
 
 Twelve new model sheets arrived on 2026-12-25: `bible/model-sheets/`. Its README lists where they differ from earlier decisions. Waiting for the director to settle those before any model is changed.
+
+## Scene-still references (2026-12-25)
+
+Added `bible/reference/`: height lineup, weapon sheet and ChatGPT master prompt, built from the model sheets. The heights in that prompt are the director's latest and differ from the older order in `bible/char_refs.txt`, which is unchanged. No scene stills from this prompt have been generated or reviewed yet.
