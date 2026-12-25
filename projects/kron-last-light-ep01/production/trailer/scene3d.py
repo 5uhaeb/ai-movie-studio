@@ -194,7 +194,7 @@ class Actor:
         L.new(math_(nt, 'ADD', math_(nt, 'MULTIPLY', worn, body), math_(nt, 'MULTIPLY', .62, math_(nt, 'SUBTRACT', 1., body))), p.inputs['Roughness'])
         if metal:
             L.new(math_(nt, 'MULTIPLY', math_(nt, 'MULTIPLY', ramp(nt, hs.outputs[2], .1, .3, .35, 1.), body), metal), p.inputs['Metallic'])
-        p.inputs['Specular IOR Level'].default_value = .35
+        L.new(math_(nt, 'ADD', math_(nt, 'MULTIPLY', body, .3), .08), p.inputs['Specular IOR Level'])
         b = N.new('ShaderNodeBump'); b.inputs['Distance'].default_value = .004
         L.new(math_(nt, 'MULTIPLY', body, .4), b.inputs['Strength']); L.new(hs.outputs[2], b.inputs['Height']); L.new(b.outputs[0], p.inputs['Normal'])
         p.inputs['Emission Strength'].default_value = 0
@@ -553,7 +553,7 @@ def portrait(name):
         cam = reset(.05, fog, [c * .4 for c in fog])
         ruins(40 + len(name), keep=1.8)
         a = Actor(name, 'suit', 1.88)
-        light((-1.9 * sd, -2.6, 2.7), (0, 0, 1.5), 1.2, 120, key); light((1.9 * sd, 1.8, 2.6), (0, 0, 1.4), .8, 190, rim); light((-1.9 * sd, 1.8, 2.3), (0, 0, 1.4), .7, 90, rim)
+        light((-1.9 * sd, -2.6, 2.7), (0, 0, 1.5), 1.2, 120, key); light((1.3 * sd, 3.2, 2.9), (0, 0, 1.4), .8, 420, rim); light((-1.1 * sd, 3.4, 2.7), (0, 0, 1.4), .7, 170, rim)
         es = embers(110, ((-2, 2), (-1.4, 5), (0, 3)), rim, 16, len(name))
         sm = wisps('smoke', [c * 4 for c in fog], [c * .6 for c in fog], 1., rise=.4, dense=.4, fire=False, scale=(2.6, 1))
         card((0, 3, 0), (9, 3), sm)
