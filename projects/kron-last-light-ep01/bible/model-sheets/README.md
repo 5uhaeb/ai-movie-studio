@@ -19,7 +19,7 @@ Supplied by the director on 2026-12-25. Stored in Git at the director's request.
 
 ## Differences from earlier decisions, for the director to settle
 
-Nothing in the bible, screenplay or shot list has been changed because of these sheets.
+The weapons have since been redesigned from the director's notes and applied to the bible, screenplay and shot list. Nothing else has been changed because of these sheets.
 
 | Subject | Sheets | Recorded earlier |
 |---|---|---|
@@ -28,7 +28,7 @@ Nothing in the bible, screenplay or shot list has been changed because of these 
 | Jake's armor | gold and bronze, red cloth | red and gold |
 | Adrian's armor | blue, silver trim | blue and gold |
 | Marcus's armor | navy and gold, purple cloth, blue lightning | yellow and black |
-| Rudrani's armor | gold and brown, one hammer | brown and green, two hammers in the 3D model |
+| Rudrani's armor | gold and brown, one hammer | brown and green; two hammers, confirmed by the director |
 | KRON | cream tunic with no glowing veins; also white and gold armor with a sword | grey tunic, faint veins, fights unarmed |
 | K'darr's skull | small points of light in the eyes | empty black sockets |
 | Violet light | also on K'darr's ships, fortress and army | K'rolak only |

@@ -1,6 +1,7 @@
 """Picture to 3D shape with TripoSG (MIT) on the CPU. generate3d.py OUT STEPS TOKENS name=image..."""
 import sys,time,types,os
-S=os.environ['KRON_WORK'].rstrip('/')+'/'   # holds tsg/ (TripoSG checkout) and w/tsg/ (its weights); sys.path.insert(0,S+'tsg')
+S=os.environ['KRON_WORK'].rstrip('/')+'/'   # holds tsg/ (TripoSG checkout) and w/tsg/ (its weights)
+sys.path.insert(0,S+'tsg')
 import numpy as np,torch,trimesh,cv2
 from PIL import Image
 torch.set_num_threads(4)

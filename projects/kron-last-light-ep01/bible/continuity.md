@@ -70,21 +70,21 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - His amber eyes are not a power color and never cast light. He and K'rolak both wear dark iron: Rygor is always bare-headed and strapped in brown leather; K'rolak is taller, carries violet light and a shield, and has no leather.
 
 ### Jake Moreno — NYC, 21
-> LOCK JAKE: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual unzipped grey hoodie over a plain grey t-shirt, dark joggers, barefoot, holding a straight double-edged steel broadsword with a dark iron crossguard and churning molten lava inside its hilt
+> LOCK JAKE: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual unzipped grey hoodie over a plain grey t-shirt, dark joggers, barefoot, holding a long straight double-edged sword, longer than any other hero's blade, with a plain shining silver blade, a gold guard and handle darkening into deep red, molten lava glowing only inside the handle, and a gold lion-head pommel
 
 - [BRIEF] Everything except the joggers [PROPOSED]. "Hoodie/t-shirt" is read as one over the other.
 - Lava is inside the **hilt**, never along the blade.
 
 ### Adrian Vale — Vale Estate, 23
-> LOCK ADRIAN: Adrian Vale, 23, composed, fair cool-toned skin, long oval face with a fine jaw, clean-cut short dark ash-blond hair in a neatly tapered side part, steady pale grey almond-shaped eyes, thin straight brows, narrow straight nose, plain dark navy sleepwear, barefoot, with a dark-metal trident, three straight prongs with the center one slightly longer
+> LOCK ADRIAN: Adrian Vale, 23, composed, fair cool-toned skin, long oval face with a fine jaw, clean-cut short dark ash-blond hair in a neatly tapered side part, steady pale grey almond-shaped eyes, thin straight brows, narrow straight nose, plain dark navy sleepwear, barefoot, with a thick, heavy gold trident half a metre taller than he is, three broad prongs with the center one longest
 
-- [BRIEF] Composed, clean-cut, dark sleepwear, dark-metal trident.
+- [BRIEF] Composed, clean-cut, dark sleepwear, heavy gold trident.
 - [PROPOSED] Navy, barefoot.
 
 ### Han Ji-ho — Seoul, 22
-> LOCK JIHO: Han Ji-ho, 22, lean martial-arts build, light warm-toned skin, oval face with a clean firm jaw, short black hair cropped and brushed up with forehead visible, bright direct dark brown monolid eyes, straight medium brows, straight nose with a soft bridge, white training shirt with grey sleeves, grey training trousers, barefoot, with a spinning twin-pronged blade, two parallel steel prongs on a single grip
+> LOCK JIHO: Han Ji-ho, 22, lean martial-arts build, light warm-toned skin, oval face with a clean firm jaw, short black hair cropped and brushed up with forehead visible, bright direct dark brown monolid eyes, straight medium brows, straight nose with a soft bridge, white training shirt with grey sleeves, grey training trousers, barefoot, with a medium-sized twin blade, two curved green-and-silver blades on opposite sides of a ring that spins like a fan around a still center grip
 
-- [BRIEF] Build, hair, white/grey shirt, spinning twin-pronged blade.
+- [BRIEF] Build, hair, white/grey shirt, spinning twin blade.
 - [PROPOSED] How white and grey are split, trousers, single grip.
 
 **Anonymous training partner (shot 09 only).** An extra, not a designed character. No name, reference sheet or visible face.
@@ -92,7 +92,7 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 > LOCK PARTNER: an anonymous training partner in a plain all-white training uniform, seen only from behind, face never visible
 
 ### Rudrani Varma — Hyderabad, 19
-> LOCK RUDRANI: Rudrani Varma, 19, medium-deep brown skin, expressive round face with full cheeks and a small firm chin, dark hair tied back in one thick loose braid with a few loose strands at the temples, large wide-set dark brown eyes, thick expressive brows, rounded nose, small plain gold stud earrings, casual plain cream cotton kurta, loose grey pyjamas and flat house sandals, gripping two massive long-handled hammers with blunt square dark-metal heads, one in each hand
+> LOCK RUDRANI: Rudrani Varma, 19, medium-deep brown skin, expressive round face with full cheeks and a small firm chin, dark hair tied back in one thick loose braid with a few loose strands at the temples, large wide-set dark brown eyes, thick expressive brows, rounded nose, small plain gold stud earrings, casual plain cream cotton kurta, loose grey pyjamas and flat house sandals, gripping two matching massive hammers with heavy blocky gold-banded dark-metal heads on long handles, one in each hand
 
 - [BRIEF] Everything except the garment colors [PROPOSED].
 
@@ -131,9 +131,9 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 
 > LOCK ENV_VALE: A dark high-ceilinged bedroom in the old Vale Estate at night, cool silver-blue light on localized indoor rain.
 
-> LOCK ENV_SEOUL: A wooden-floored martial-arts training hall in Seoul, cool window light against warm interior practical lamps.
+> LOCK ENV_SEOUL: A wooden-floored martial-arts training hall in Seoul, bright late-morning daylight from tall windows against warm interior practical lamps.
 
-> LOCK ENV_HYDERABAD: A narrow lane outside a walled family compound in Hyderabad, dusty exterior light cut by car headlight glare.
+> LOCK ENV_HYDERABAD: A narrow lane outside a walled family compound in Hyderabad, dusty golden early-morning sunlight, no artificial light.
 
 > LOCK ENV_LONDON: A narrow London kitchen with a full-height glazed garden door, damp rain-streaked slate tones, stark white light.
 
@@ -184,9 +184,9 @@ Its sound is identical in all five: everything drops out for half a second under
 
 | Bearer | Color | Element | Weapon | Choice that explains them |
 |---|---|---|---|---|
-| Jake | Crimson red | Fire / lava | Straight broadsword | Has a clear exit; turns back to protect the neighbors |
-| Adrian | Cobalt blue | Water | Dark-metal trident | Offers an open palm instead of grabbing |
-| Ji-ho | Emerald green | Wind | Twin-pronged blade | Releases his own secure grip to catch a falling training partner |
+| Jake | Crimson red | Fire / lava | Long straight sword | Has a clear exit; turns back to protect the neighbors |
+| Adrian | Cobalt blue | Water | Heavy gold trident | Offers an open palm instead of grabbing |
+| Ji-ho | Emerald green | Wind | Twin blade | Releases his own secure grip to catch a falling training partner |
 | Rudrani | Radiant gold | Force / earth | Two long-handled hammers | Turns the blow away from a stranger, into her own wall |
 | Marcus | Pure white | Light | Javelin of light | Lowers his weapon and kneels to meet a dying stranger's eyes |
 

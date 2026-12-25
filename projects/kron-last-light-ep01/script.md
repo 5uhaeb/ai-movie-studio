@@ -117,7 +117,7 @@ Below, for the first time, his mane falls still.
 
 ### 0:54.0–1:02.0 — shot_07 — INT. APARTMENT — NEW YORK
 
-JAKE MORENO jolts up from a couch with a broadsword in his hand and fire climbing the wall. The front door is open. One step and he is out.
+JAKE MORENO jolts up from a couch with a long silver sword smoking in his hand and fire climbing the wall. The front door is open. One step and he is out.
 
 Thumping, from behind the burning wall. Neighbors.
 
@@ -131,7 +131,7 @@ The flames bend. They pour into the hilt until the room is dark, and lava churns
 
 ### 1:02.0–1:10.0 — shot_08 — INT. BEDROOM — VALE ESTATE
 
-A column of rain falls from a dry ceiling. Inside it hangs a dark-metal trident.
+A column of rain falls from a dry ceiling. Inside it hangs a heavy gold trident taller than he is.
 
 ADRIAN VALE walks to the edge, reaches to take it, and stops. He turns his hand over. Open palm. He waits.
 
@@ -149,7 +149,7 @@ HAN JI-HO hangs from a climbing rope, his grip secure. Beside him a TRAINING PAR
 
 Ji-ho opens his hand. He dives, and catches them with one arm.
 
-Below, a twin-pronged blade spins up a green spiral of wind. It slows them both. They land softly, his arm still around his partner, the blade settling into his free hand. Morning comes back to the windows.
+Below, a twin blade spins like a fan, throwing up a green spiral of wind. It slows them both. They land softly, his arm still around his partner, the blade settling into his free hand. Morning comes back to the windows.
 
 *THE CHOICE: He was safe, and he let go.*
 
@@ -157,7 +157,7 @@ Below, a twin-pronged blade spins up a green spiral of wind. It slows them both.
 
 ### 1:17.0–1:25.0 — shot_10 — EXT. COMPOUND LANE — HYDERABAD
 
-Morning sun on dust. The pulse, and an unnatural shadow sweeps along the lane. Two enormous hammers drag RUDRANI VARMA toward a stopped car. Behind the headlights, a stranger throws up both hands.
+Morning sun on dust. The pulse, and an unnatural shadow sweeps along the lane. Two enormous hammers drag RUDRANI VARMA toward a stopped car. Behind the windshield, a stranger throws up both hands.
 
 She digs in, cries out, and hauls the whole swing the other way, into her own family's wall.
 
@@ -176,7 +176,7 @@ Stay in the car!
 
 Rain on the glass door. MARCUS COLE sweeps up a broken tumbler, in no hurry. He looks at the broom.
 
-It falls to ash in his hands. What remains is a javelin of pure white light.
+It falls to ash in his hands. What remains is a long, slim javelin of pure white light.
 
 In the wet glass, where his reflection should be, KRON kneels with his head bowed.
 

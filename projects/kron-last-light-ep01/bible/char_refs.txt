@@ -610,54 +610,54 @@ Save as: bible/ref_weapon_filings.png
 Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A few floating iron filings. About twenty small dark slivers in a loose ring as wide as a hand; no glow. Show the filings only. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ------------------------------------------------------------------------------
-BROADSWORD (Jake)
+SWORD (Jake)
 ------------------------------------------------------------------------------
-LOCKED: A straight broadsword with churning molten lava inside its hilt.
-DETAILS [LOCKED]: Plain steel double-edged blade, dark iron crossguard; crimson red lava visible through narrow openings in the grip. No lava on the blade.
+LOCKED: A long straight sword with molten lava inside its handle.
+DETAILS [LOCKED]: 1.35 m long, the longest hero blade; plain shining silver double-edged blade; gold guard and handle darkening into deep red; dark rock with glowing lava cracks visible inside the open handle; gold lion-head pommel. No lava on the blade.
 
 PROMPT
 Save as: bible/ref_weapon_broadsword.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A straight broadsword with churning molten lava inside its hilt. Plain steel double-edged blade, dark iron crossguard; crimson red lava visible through narrow openings in the grip. No lava on the blade. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A long straight sword with molten lava inside its handle. 1.35 m long, the longest hero blade; plain shining silver double-edged blade; gold guard and handle darkening into deep red; dark rock with glowing lava cracks visible inside the open handle; gold lion-head pommel. No lava on the blade. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ------------------------------------------------------------------------------
 TRIDENT (Adrian)
 ------------------------------------------------------------------------------
-LOCKED: A dark-metal trident.
-DETAILS [LOCKED]: Three straight prongs, the center one slightly longer; smooth dark shaft slightly taller than a man; thin cobalt blue reflections.
+LOCKED: A heavy gold trident.
+DETAILS [LOCKED]: 2.30 m long, half a metre taller than Adrian; thick heavy shaft with a blue wrapped grip; three broad prongs, the center one longest; small blue-green stones.
 
 PROMPT
 Save as: bible/ref_weapon_trident.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A dark-metal trident. Three straight prongs, the center one slightly longer; smooth dark shaft slightly taller than a man; thin cobalt blue reflections. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A heavy gold trident. 2.30 m long, half a metre taller than Adrian; thick heavy shaft with a blue wrapped grip; three broad prongs, the center one longest; small blue-green stones. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ------------------------------------------------------------------------------
-TWIN-PRONGED BLADE (Ji-ho)
+TWIN BLADE (Ji-ho)
 ------------------------------------------------------------------------------
-LOCKED: A twin-pronged blade, two parallel steel prongs on a single grip.
-DETAILS [LOCKED]: Two equal prongs as long as a forearm, dark wrapped grip, thin emerald green edge light. Exactly two prongs.
+LOCKED: A twin blade, two curved blades on opposite sides of a ring around a center grip.
+DETAILS [LOCKED]: 1.24 m tip to tip; two equal curved green-and-silver blades; the outer ring and blades spin like a fan while the inner ring and dark wrapped grip stay still. Exactly two blades.
 
 PROMPT
 Save as: bible/ref_weapon_twin_blade.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A twin-pronged blade, two parallel steel prongs on a single grip. Two equal prongs as long as a forearm, dark wrapped grip, thin emerald green edge light. Exactly two prongs. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A twin blade, two curved blades on opposite sides of a ring around a center grip. 1.24 m tip to tip; two equal curved green-and-silver blades; the outer ring and blades spin like a fan while the inner ring and dark wrapped grip stay still. Exactly two blades. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ------------------------------------------------------------------------------
 PAIR OF HAMMERS (Rudrani)
 ------------------------------------------------------------------------------
-LOCKED: Two massive long-handled hammers.
-DETAILS [LOCKED]: Identical pair; handles as long as a leg; blunt square dark-metal heads as wide as her shoulders; a thin radiant gold seam in each head.
+LOCKED: Two matching massive long-handled hammers.
+DETAILS [LOCKED]: Identical pair, 1.20 m each; long wrapped handles; heavy blocky dark-metal heads as wide as her shoulders, banded in gold, with thin radiant gold cracks.
 
 PROMPT
 Save as: bible/ref_weapon_hammers.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: Two massive long-handled hammers. Identical pair; handles as long as a leg; blunt square dark-metal heads as wide as her shoulders; a thin radiant gold seam in each head. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: Two matching massive long-handled hammers. Identical pair, 1.20 m each; long wrapped handles; heavy blocky dark-metal heads as wide as her shoulders, banded in gold, with thin radiant gold cracks. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ------------------------------------------------------------------------------
 JAVELIN OF LIGHT (Marcus)
 ------------------------------------------------------------------------------
 LOCKED: A javelin of pure white light.
-DETAILS [LOCKED]: A straight, slim, smooth shaft of solid white light as tall as a man, pointed at one end; crisp edges, no sparks, no other color.
+DETAILS [LOCKED]: 2.40 m long, taller than Marcus; slim straight shaft, narrow pointed head filled with solid white light, thin gold fittings; crisp edges, no sparks.
 
 PROMPT
 Save as: bible/ref_weapon_javelin.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A javelin of pure white light. A straight, slim, smooth shaft of solid white light as tall as a man, pointed at one end; crisp edges, no sparks, no other color. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A javelin of pure white light. 2.40 m long, taller than Marcus; slim straight shaft, narrow pointed head filled with solid white light, thin gold fittings; crisp edges, no sparks. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ELEMENTAL COLOR KEY (use the same five values everywhere)
   Jake crimson red #C1122F | Adrian cobalt blue #1746B0 | Ji-ho emerald green #119955
@@ -719,7 +719,7 @@ NOTE: The shadow crossing the windows belongs to the shot.
 
 PROMPT
 Save as: bible/ref_env_seoul.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: A wooden-floored martial-arts training hall in Seoul, cool window light against warm interior practical lamps. Two climbing ropes hang from a high ceiling, tall windows behind, bright ordinary morning daylight. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: A wooden-floored martial-arts training hall in Seoul, bright late-morning daylight from tall windows against warm interior practical lamps. Two climbing ropes hang from a high ceiling, tall windows behind, bright ordinary morning daylight. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ------------------------------------------------------------------------------
 HYDERABAD LANE (shots 10)
@@ -728,7 +728,7 @@ NOTE: The shadow and the split wall belong to the shot.
 
 PROMPT
 Save as: bible/ref_env_hyderabad.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: A narrow lane outside a walled family compound in Hyderabad, dusty exterior light cut by car headlight glare. Plain compound wall at frame left, open lane in the center, one parked car facing camera at frame right, bright ordinary morning daylight. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Richly painted anime background plate, no people: A narrow lane outside a walled family compound in Hyderabad, dusty golden early-morning sunlight, no artificial light. Plain compound wall at frame left, open lane in the center, one parked car facing camera at frame right, bright ordinary morning daylight. 16:9 wide frame. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ------------------------------------------------------------------------------
 LONDON KITCHEN (shots 11)

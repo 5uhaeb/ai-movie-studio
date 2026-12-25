@@ -35,3 +35,7 @@ Suit colours: Jake red/gold, Adrian blue/gold, Ji-ho white/green, Marcus yellow/
 `models3d.py`, `render3d.py`, `trailer3d.py` and `mix3d.py` are an earlier relief-based animatic (timing, acting, lip movement, sound). It was not rendered in full. The models are not rigged yet.
 
 All 17 models exist (2026-12-24) in `exports/models/` (not in Git). `models.csv` holds the painting settings. Seeds: 42, but 7 for `adrian_c` and `jiho_c`. The skull's smoke wisps were erased from its picture first, and it is painted with the extra `align` argument.
+
+## Hero weapons
+
+`weapons3d.py` builds the five weapons at real size in Blender (`views`, `spin` or `glb`). `weapon_sheet.py` then makes the size chart (`chart`) and the smoke and spin test (`motion`). Both need `KRON_WORK` set to the working folder. The sword's lion-head pommel is a 3D model made with `generate3d.py`; everything else is built in code. Outputs stay in `exports/`, outside Git.
