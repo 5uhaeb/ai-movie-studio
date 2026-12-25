@@ -26,12 +26,12 @@ If my words conflict with a reference, the reference wins. Invent no characters,
 
 HEIGHT AND BUILD (match the lineup whenever two characters share a frame)
 Scale feels like armoured Iron Man beside the Hulk: heroes are big and solid, giants are clearly bigger.
-Rygor 9'6": huge and heavy, low stance.
-K'rolak 9'0": broad chest and shoulders, lean waist, long legs.
-KRON 8'6": massive shoulders, thick neck, big hands.
-K'darr 8'6": eye to eye with KRON, long and solid, small head, not muscle-bound.
-Armoured heroes: Marcus 6'8", Adrian 6'7", Jake 6'6", Ji-ho 6'5", Rudrani 6'2", all powerful athletic builds.
-Out of armour, heroes are normal human size (Jake about 5'11").
+Rygor 9'0": huge and heavy, low stance.
+K'rolak 8'6": broad chest and shoulders, lean waist, long legs.
+KRON 8'0": massive shoulders, thick neck, big hands.
+K'darr 8'0": eye to eye with KRON, long and solid, small head, not muscle-bound.
+Armoured heroes: Marcus 6'2", Adrian 6'1", Jake 6'0", Ji-ho 5'11", Rudrani 5'8", all powerful athletic builds.
+Out of armour, heroes are normal human size (Jake about 5'9").
 A hero's head reaches a giant's chest, never his waist. Do not shrink heroes with wide-angle perspective.
 
 WEAPON LOCK (same shape, colour, length and number every time, one owner each)
