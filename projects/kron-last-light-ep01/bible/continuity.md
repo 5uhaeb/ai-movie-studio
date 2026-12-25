@@ -70,7 +70,7 @@ Motion grammar: slow push-in, held stillness, sudden kinetic release, one precis
 - His amber eyes are not a power color and never cast light. He and K'rolak both wear dark iron: Rygor is always bare-headed and strapped in brown leather; K'rolak is taller, carries violet light and a shield, and has no leather.
 
 ### Jake Moreno — NYC, 21
-> LOCK JAKE: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual unzipped grey hoodie over a plain grey t-shirt, dark joggers, barefoot, holding a long straight double-edged sword, longer than any other hero's blade, with a plain shining silver blade, a gold guard and handle darkening into deep red, molten lava glowing only inside the handle, and a gold lion-head pommel
+> LOCK JAKE: Jake Moreno, 21, lean, warm light-brown skin, long narrow face with a sharp jaw, dark tousled hair, tired heavy-lidded dark brown eyes with faint shadows beneath, straight thick brows, slightly crooked nose, light uneven stubble, casual unzipped grey hoodie over a plain grey t-shirt, dark joggers, barefoot, holding a long straight double-edged sword, longer than any other hero's blade, with a plain shining silver blade, a gold guard and handle darkening into deep red, molten lava glowing only inside the handle, and a plain faceted gold pommel
 
 - [BRIEF] Everything except the joggers [PROPOSED]. "Hoodie/t-shirt" is read as one over the other.
 - Lava is inside the **hilt**, never along the blade.

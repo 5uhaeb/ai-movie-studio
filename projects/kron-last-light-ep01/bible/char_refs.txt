@@ -613,11 +613,11 @@ Modern crisp 2D anime design art, clean dark cel linework with subtle variable w
 SWORD (Jake)
 ------------------------------------------------------------------------------
 LOCKED: A long straight sword with molten lava inside its handle.
-DETAILS [LOCKED]: 1.35 m long, the longest hero blade; plain shining silver double-edged blade; gold guard and handle darkening into deep red; dark rock with glowing lava cracks visible inside the open handle; gold lion-head pommel. No lava on the blade.
+DETAILS [LOCKED]: 1.35 m long, the longest hero blade; plain shining silver double-edged blade; gold guard and handle darkening into deep red; dark rock with glowing lava cracks visible inside the open handle; plain faceted gold pommel. No lava on the blade.
 
 PROMPT
 Save as: bible/ref_weapon_broadsword.png
-Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A long straight sword with molten lava inside its handle. 1.35 m long, the longest hero blade; plain shining silver double-edged blade; gold guard and handle darkening into deep red; dark rock with glowing lava cracks visible inside the open handle; gold lion-head pommel. No lava on the blade. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
+Modern crisp 2D anime design art, clean dark cel linework with subtle variable weight, clear separation between shadow and highlight. Prop design reference, object only: A long straight sword with molten lava inside its handle. 1.35 m long, the longest hero blade; plain shining silver double-edged blade; gold guard and handle darkening into deep red; dark rock with glowing lava cracks visible inside the open handle; plain faceted gold pommel. No lava on the blade. Full side view of the whole object on the left, close-up of its most important detail on the right. Plain light-grey background, soft even neutral light, no scenery. No hands, no people. No text, no labels, no watermarks, no photorealism, no plastic 3D CGI skin, no deformed anatomy, no extra limbs, no malformed hands or faces, no extra characters, no color swatches.
 
 ------------------------------------------------------------------------------
 TRIDENT (Adrian)

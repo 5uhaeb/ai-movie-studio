@@ -35,31 +35,38 @@ def fit(i, h):
     return cv2.resize(i, (round(i.shape[1] * h / i.shape[0]), round(h)), interpolation=cv2.INTER_AREA)
 
 
+PAINTED = dict(sword='sword_d', twinblade='twin_e', trident='trident_f', javelin='javelin_d', hammer='hammer_d')
+GLOW = dict(sword=(.10, .30, 1), twinblade=(.45, .95, .25), trident=(1, .75, .2), javelin=(1, 1, 1), hammer=(.1, .65, 1))    # element colours, BGR
+
+
 def chart(out):
     W, H, M = 3840, 2160, 640                            # pixels per metre
-    cv = np.full((H, W, 3), np.float32([.866, .851, .839]), np.float32); G = 1880
+    cv = np.full((H, W, 3), 0, np.float32); G = 1880
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); cv[:] = np.float32([.36, .29, .26]) * (1.45 - np.hypot((xx - W / 2) / W, (yy - 1000) / H)[..., None] * 1.25)
     for k in range(6):
-        y = int(G - k * .5 * M); cv[y - 1:y + 2, 90:W - 60] = (.70, .68, .67)
-    P = [('jake_c', 1.75, 'JAKE', 'Sword, 1.35 m', 'Longer than the twin blade. Gold and dark red', 'handle, lava inside, bright silver blade.', [('sword', 330, 1)]),
+        y = int(G - k * .5 * M); cv[y - 1:y + 2, 90:W - 60] += .07
+    P = [('jake_c', 1.75, 'JAKE', 'Sword, 1.35 m', 'Longer than the twin blade. Gold and dark red', 'handle, lava inside, silver blade.', [('sword', 330, 1)]),
          ('adrian_c', 1.78, 'ADRIAN', 'Trident, 2.30 m', 'Thick and heavy.', 'Half a metre taller than he is.', [('trident', 350, 0)]),
          ('jiho_c', 1.73, 'JI-HO', 'Twin blade, 1.24 m', 'Medium size. The ring and blades spin', 'like a fan round a still grip.', [('twinblade', 310, 0)]),
          ('rudrani_c', 1.65, 'RUDRANI', 'Two hammers, 1.20 m each', 'Matching pair with heavy heads', 'and long handles.', [('hammer', 335, 0), ('hammer', -335, 0)]),
          ('marcus_c', 1.80, 'MARCUS', 'Javelin, 2.40 m', 'Long and slim, with a narrow', 'head of white light.', [('javelin', 300, 0)])]
     X = [390, 1060, 1740, 2720, 3440]
     for x, (who, tall, *_, arms) in zip(X, P):
-        c = cv2.GaussianBlur(np.ones((60, 460), np.float32), (0, 0), 1)
         yy, xx = np.mgrid[G - 40:G + 60, x - 300:x + 300]; sh = np.exp(-(((xx - x) / 170) ** 2 + ((yy - G) / 16) ** 2))[..., None] * .35; cv[G - 40:G + 60, x - 300:x + 300] *= 1 - sh
-        put(cv, fit(rgba(S / f'cache/{who}.png'), tall * M), x, G + 8)
+        c = fit(rgba(S / f'cache/{who}.png'), tall * M); e = cv2.GaussianBlur(cv2.erode(c[..., 3], np.ones((5, 5), np.uint8)), (0, 0), .9)[..., None]
+        put(cv, c / np.maximum(c[..., 3:], .01) * e * (c[..., 3:] > .01), x, G + 8)     # trims the pale cut-out edge
         for n, dx, down in arms:
-            i = rgba(S / f'wp/{n}_front.png'); L = dict(sword=1.35, trident=2.30, twinblade=1.24, hammer=1.20, javelin=2.40)[n]
-            put(cv, fit(i[::-1, ::-1] if down else i, L * M), x + dx, G)
+            i = rgba(S / f'fx/u/{PAINTED[n]}_cut.png'); L = dict(sword=1.35, trident=2.30, twinblade=1.24, hammer=1.20, javelin=2.40)[n]
+            w = fit(i, L * M); g = np.pad(w[..., 3], 160); g = cv2.GaussianBlur(g, (0, 0), 46)[..., None] * np.float32(GLOW[n]) * .55
+            a, b = G + 160 - g.shape[0], x + dx - g.shape[1] // 2; e = b + g.shape[1]; cv[a:G + 160, b:min(e, W)] += g[:, :min(e, W) - b]
+            put(cv, w, x + dx, G)
     im = Image.fromarray((np.clip(cv[..., ::-1], 0, 1) * 255).astype(np.uint8)); d = ImageDraw.Draw(im); f = lambda s: ImageFont.truetype(FONT, s)
-    d.text((90, 50), 'HERO WEAPONS, TO SCALE', font=f(92), fill=(24, 24, 30))
+    d.text((90, 50), 'HERO WEAPONS, TO SCALE', font=f(92), fill=(245, 243, 238))
     for k in range(6):
-        d.text((24, G - k * .5 * M - 22), f'{k * .5:.1f} m', font=f(34), fill=(120, 122, 130))
+        d.text((24, G - k * .5 * M - 22), f'{k * .5:.1f} m', font=f(34), fill=(165, 170, 182))
     for x, (_, _, who, size, a, b, arms) in zip(X, P):
         cx = x + (170 if len(arms) == 1 else 0)
-        for k, (t, s, c) in enumerate(((who, 62, (24, 24, 30)), (size, 48, (150, 74, 20)), (a, 36, (70, 70, 80)), (b, 36, (70, 70, 80)))):
+        for k, (t, s, c) in enumerate(((who, 62, (245, 243, 238)), (size, 48, (255, 196, 92)), (a, 36, (205, 208, 216)), (b, 36, (205, 208, 216)))):
             d.text((cx, G + 40 + (0, 70, 130, 172)[k]), t, font=f(s), fill=c, anchor='ma')
     im.save(out)
 
@@ -92,8 +99,8 @@ def spin(t, turns, still):
     acc = 0; m = max(1, int(v / .8))
     for i in range(m):
         M = cv2.getRotationMatrix2D((540, 540), ang(t + i / m / 24), .92); acc = acc + cv2.warpAffine(turns, M, (1080, 1080), flags=cv2.INTER_LINEAR)
-    acc = np.pad(acc / m, ((0, 0), (420, 420), (0, 0))); f = acc[..., 3:]
-    cv = cv * (1 - f) + acc[..., :3] * (1 + .12 * k)
+    acc = np.pad(acc / m, ((0, 0), (420, 420), (0, 0))) * (1 + .9 * k); f = np.clip(acc[..., 3:], 0, 1)
+    cv = cv * (1 - f) + np.minimum(acc[..., :3], 1)
     M = np.float32([[.92, 0, 960 - 540 * .92], [0, .92, 540 - 540 * .92]]); s = cv2.warpAffine(still, M, (1920, 1080), flags=cv2.INTER_LINEAR)
     return cv * (1 - s[..., 3:]) + s[..., :3]
 
@@ -108,19 +115,23 @@ def smoke(t, sw, soft, hot):
         lift = sum(np.pad(soft[k:], ((0, k), (0, 0))) * (1 - k / 520) for k in (0, 60, 130, 210, 300)) * .52
         return np.clip(lift, 0, 1) * 1.25 + n - lo - (1 - f) * 1.2
     b = puff(1, 95, .80)
-    for lo, c, o in ((0, (.40, .34, .34), .55), (.16, (.62, .57, .57), .6), (.36, (.84, .81, .81), .6)):
-        q = (np.clip((b - lo) / .02, 0, 1) * o)[..., None]; cv = cv * (1 - q) + np.float32(c) * q
+    for lo, c, o in ((0, (.42, .37, .37), .34), (.14, (.60, .55, .55), .34), (.30, (.78, .74, .74), .34), (.5, (.90, .87, .87), .3)):
+        q = (np.clip((b - lo) / .11, 0, 1) * o)[..., None]; cv = cv * (1 - q) + np.float32(c) * q
     cv = cv * (1 - sw[..., 3:]) + sw[..., :3]
     g = np.exp(-((xx + yy * .6 - (t * 900 - 700)) / 34) ** 2)[..., None] * sw[..., 3:] * (sw[..., :3].min(-1, keepdims=True) > .35); cv += g * .8
     cv += hot * (.9 + .5 * np.sin(t * 6))
     a = puff(2, 130, 1.36)
-    for lo, c, o in ((0, (.66, .62, .62), .35), (.14, (.88, .86, .86), .35)):
-        q = (np.clip((a - lo) / .02, 0, 1) * o)[..., None]; cv = cv * (1 - q) + np.float32(c) * q
+    for lo, c, o in ((0, (.66, .62, .62), .22), (.14, (.88, .86, .86), .22)):
+        q = (np.clip((a - lo) / .09, 0, 1) * o)[..., None]; cv = cv * (1 - q) + np.float32(c) * q
     return cv
 
 
 def motion(out):
-    turns, still = rgba(S / 'wp/spin_turns.png'), rgba(S / 'wp/spin_still.png'); i = rgba(S / 'wp/sword_front.png')
+    w = rgba(S / 'fx/u/twin_e_cut.png'); h = 990; w = cv2.resize(w, (round(w.shape[1] * h / w.shape[0]), h), interpolation=cv2.INTER_AREA)
+    y, x = np.mgrid[:h, :w.shape[1]]; full = w[..., 3] > .5; mid = full[h // 2]; cx = (np.where(mid)[0].min() + np.where(mid)[0].max()) / 2      # the ring's centre
+    grip = (np.abs(x - cx) < 30) & (np.hypot(x - cx, y - h / 2) < 101); pad = lambda q: cv2.warpAffine(q, np.float32([[1, 0, 540 - cx], [0, 1, 540 - h / 2]]), (1080, 1080), flags=cv2.INTER_LINEAR)
+    turns, still = pad(w * ~grip[..., None]), pad(w * grip[..., None])
+    i = rgba(S / 'fx/u/sword_d_cut.png')[::-1, ::-1]; i = np.pad(cv2.resize(i, (round(i.shape[1] * 1080 / i.shape[0]), 1080), interpolation=cv2.INTER_AREA), ((60, 60), (60, 60), (0, 0)))
     M = cv2.getRotationMatrix2D((i.shape[1] / 2, i.shape[0] / 2), -66, 1.16); M[:, 2] += (960 - i.shape[1] / 2, 560 - i.shape[0] / 2); sw = cv2.warpAffine(i, M, (1920, 1080), flags=cv2.INTER_CUBIC).clip(0, 1)
     soft = cv2.GaussianBlur(sw[..., 3], (0, 0), 34); soft /= soft.max()
     red = sw[..., :3] * ((sw[..., 2] > .75) & (sw[..., 0] < .30) & (sw[..., 1] < .66) & (sw[..., 2] - sw[..., 1] > .28))[..., None]; hot = sum(cv2.GaussianBlur(red, (0, 0), s) * k for s, k in ((6, .7), (22, 1.1)))

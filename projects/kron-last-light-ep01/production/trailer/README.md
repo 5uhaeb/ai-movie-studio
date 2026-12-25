@@ -38,4 +38,13 @@ All 17 models exist (2026-12-24) in `exports/models/` (not in Git). `models.csv`
 
 ## Hero weapons
 
-`weapons3d.py` builds the five weapons at real size in Blender (`views`, `spin` or `glb`). `weapon_sheet.py` then makes the size chart (`chart`) and the smoke and spin test (`motion`). Both need `KRON_WORK` set to the working folder. The sword's lion-head pommel is a 3D model made with `generate3d.py`; everything else is built in code. Outputs stay in `exports/`, outside Git.
+The weapons are painted, not modelled. `paint.py` redraws the director's own weapon art, and edits key frames, with FLUX.2 klein 4B on the CPU. `upscale.py` enlarges the result with Real-ESRGAN, `cutout.py` removes the background, and `weapon_sheet.py` makes the size chart (`chart`) and the smoke and spin test (`motion`). All need `KRON_WORK` set to the working folder.
+
+| Tool | Licence |
+|---|---|
+| [FLUX.2 klein 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) | Apache 2.0 |
+| [Real-ESRGAN, anime 6B](https://github.com/xinntao/Real-ESRGAN) | BSD 3-Clause |
+
+A weapon takes about 2.5 minutes and a key frame about 6. The model lightens skin and hair when it brightens a scene; always compare with the original frame and restore it.
+
+An earlier Blender version of the weapons was rejected by the director for looking goofy and has been removed. Outputs stay in `exports/`, outside Git.

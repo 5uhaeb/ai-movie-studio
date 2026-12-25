@@ -1,6 +1,6 @@
 # Hero key frame corrections
 
-For the director's image generator. Attach the frame being corrected and the weapon size chart (`exports/weapon-size-chart-v2.png`, local only) to each prompt. The original frames are not in Git.
+These corrections have been made locally; see `exports/keyframes/`. Use the prompts below only to redo a frame in another image generator. Attach the frame being corrected and the weapon size chart (`exports/weapon-size-chart-v3.png`, local only) to each prompt. The original frames are not in Git.
 
 ## Light at 02:00 UTC
 
@@ -15,10 +15,10 @@ For the director's image generator. Attach the frame being corrected and the wea
 ## Prompts
 
 ### Jake, sword in the carpet
-Keep the room, night window, camera, Jake and his pose exactly as they are. Replace only the sword with the one on the size chart: 1.35 m long, about three quarters of Jake's height, planted point-down in the carpet. Plain shining silver double-edged blade in one solid piece, no split down the middle, no lava and no flames on the blade. Gold guard and handle darkening into deep red, glowing molten lava visible only inside the handle, gold lion-head pommel. Pale smoke curls up from the blade as if it has just arrived. Soft orange-red light on the carpet comes from the handle only. Crisp 2D anime, clean linework, no text.
+Keep the room, night window, camera, Jake and his pose exactly as they are. Replace only the sword with the one on the size chart: 1.35 m long, about three quarters of Jake's height, planted point-down in the carpet. Plain shining silver double-edged blade in one solid piece, no split down the middle, no lava and no flames on the blade. Gold guard and handle darkening into deep red, glowing molten lava visible only inside the handle, plain faceted gold pommel. Pale smoke curls up from the blade as if it has just arrived. Soft orange-red light on the carpet comes from the handle only. Crisp 2D anime, clean linework, no text.
 
 ### Jake, close-up of the grip
-Keep Jake's face, hand, camera and night window exactly as they are. Match the sword to the size chart: gold handle blending into dark red, molten lava glowing inside the open handle between his fingers, gold lion-head pommel, gold guard with dark red tips. Below the guard the blade is one solid piece of shining silver with no lava in it. A thin trail of smoke rises from the blade. Five correct fingers. Crisp 2D anime, clean linework, no text.
+Keep Jake's face, hand, camera and night window exactly as they are. Match the sword to the size chart: gold handle blending into dark red, molten lava glowing inside the open handle between his fingers, plain faceted gold pommel, gold guard with dark red tips. Below the guard the blade is one solid piece of shining silver with no lava in it. A thin trail of smoke rises from the blade. Five correct fingers. Crisp 2D anime, clean linework, no text.
 
 ### Adrian, floating trident
 Keep the room, rain, camera, Adrian and his open hand exactly as they are. Replace only the trident with the one on the size chart: 2.30 m long, clearly taller than Adrian by half a metre when both are measured from the floor, with a thick heavy shaft and three broad prongs, the center one longest. Blue wrapped grip, small blue-green stones. It hangs upright in the column of rain, just above the ripples. Crisp 2D anime, clean linework, no text.
